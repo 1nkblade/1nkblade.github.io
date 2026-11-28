@@ -1,253 +1,177 @@
 {
-  "generatedAt": "2026-11-28T07:50:30.295Z",
+  "generatedAt": "2026-11-28T20:04:38.779Z",
   "sourceCount": 4,
-  "successCount": 3,
+  "successCount": 2,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "CSS Tricks",
+      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "Scrape LinkedIn Jobs Without an Account - Salaries, Applicant Counts and Hiring Signals for Sales and Recruiting",
-      "link": "https://dev.to/rabah_karaouat_e35d5e348e/scrape-linkedin-jobs-without-an-account-salaries-applicant-counts-and-hiring-signals-for-sales-4gp9",
-      "pubDate": "2026-11-28T07:40:25.000Z",
-      "description": "<p>A job posting is one of the strongest public business signals there is. When a company posts \"Senior Data Engineer\", it has budget, a problem and a deadline. That's useful whether you are:</p> <ul> <li>a <strong>recruiter</strong> who wants to reach the hiring manager before 300 other agencies do",
+      "title": "I ran every example in a popular library's README. 11 of 25 worked.",
+      "link": "https://dev.to/szabolcskeri/i-ran-every-example-in-a-popular-librarys-readme-11-of-25-worked-4dkc",
+      "pubDate": "2026-11-28T20:01:04.000Z",
+      "description": "<p>Documentation rots quietly. Nobody gets a failing CI run when a README example stops matching the code. The first person to notice is a new user who copies the example, gets an error, and wonders what they did wrong.</p> <p>I wanted to know how bad it is on a mature, widely used project. So I too",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Almost Is the Most Expensive Word in Any Startup",
-      "link": "https://dev.to/sergheipogor/almost-is-the-most-expensive-word-in-any-startup-a94",
-      "pubDate": "2026-11-28T07:40:15.000Z",
-      "description": "<p>Almost done. Almost launched. Almost profitable.</p> <p>If you've built anything, you know these phrases. You've probably said them in a standup, to a cofounder, or to yourself at midnight. I've said all three. They sound like you're nearly there. Very often they mean you're stuck and comfortable",
+      "title": "Stream Live Data from NIST NVD Latest Cybersecurity CVEs JSON API into Claude MCP &amp; n8n (Zero Browser Overhead)",
+      "link": "https://dev.to/furkanorbeyi/stream-live-data-from-nist-nvd-latest-cybersecurity-cves-json-api-into-claude-mcp-n8n-zero-pbl",
+      "pubDate": "2026-11-28T20:00:41.000Z",
+      "description": "<p>AI agents and n8n workflows constantly need fresh, structured data — without spinning up heavy headless browsers that burn RAM and compute budgets.</p> <p>Here is how to connect <strong>NIST NVD Latest Cybersecurity CVEs JSON API</strong> (<code>https://services.nvd.nist.gov/rest/json/cves/2.0?re",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Amazon Product Research with Real Demand Data - Monthly Sales, BSR, Reviews and Price in One Spreadsheet",
-      "link": "https://dev.to/rabah_karaouat_e35d5e348e/amazon-product-research-with-real-demand-data-monthly-sales-bsr-reviews-and-price-in-one-di8",
-      "pubDate": "2026-11-28T07:39:28.000Z",
-      "description": "<p>Every Amazon seller asks the same three questions before launching a product:</p> <ol> <li> <strong>Is there demand?</strong> How many units sell per month?</li> <li> <strong>How hard is the competition?</strong> How many reviews do the top listings have?</li> <li> <strong>Where does it rank?</st",
+      "title": "Stream Live Data from Hugging Face Top AI Models &amp; Downloads API into Claude MCP &amp; n8n (Zero Browser Overhead)",
+      "link": "https://dev.to/furkanorbeyi/stream-live-data-from-hugging-face-top-ai-models-downloads-api-into-claude-mcp-n8n-zero-5910",
+      "pubDate": "2026-11-28T20:00:27.000Z",
+      "description": "<p>AI agents and n8n workflows constantly need fresh, structured data — without spinning up heavy headless browsers that burn RAM and compute budgets.</p> <p>Here is how to connect <strong>Hugging Face Top AI Models &amp; Downloads API</strong> (<code>https://huggingface.co/api/models?sort=downloads",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Difflin: a zero-dependency text/JSON diff engine (LCS) that runs entirely in your browser",
-      "link": "https://dev.to/bi_quang_f7db903e86c1505/difflin-a-zero-dependency-textjson-diff-engine-lcs-that-runs-entirely-in-your-browser-36fb",
-      "pubDate": "2026-11-28T07:38:41.000Z",
-      "description": "<p>Every time I need to compare two JSON payloads or two config files, I end up pasting internal data into some random diff website. That is a bad trade: convenience in exchange for shipping logs and API responses to a third party.</p> <p>So I built <strong>Difflin</strong>: a diff tool with no back",
+      "title": "A cultivation idle rpg grows a third resource",
+      "link": "https://dev.to/idlecultivation/a-cultivation-idle-rpg-grows-a-third-resource-3139",
+      "pubDate": "2026-11-28T20:00:08.000Z",
+      "description": "<p>Development covered <strong>9 Oct 2026 to 9 Oct 2026</strong> (commit dates).</p> <p>Thirty commits on the Roblox Edition, and the two that matter most do not look related: the game gained a third pool to spend, and it gained the manners to leave you alone while you are not spending anything. Bot",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Docker Image with JDK 8 for Legacy CI Builds",
-      "link": "https://dev.to/noah_1/docker-image-with-jdk-8-for-legacy-ci-builds-4942",
-      "pubDate": "2026-11-28T07:37:27.000Z",
-      "description": "<p>Legacy Java 8 services still need to compile and test, but the base images many pipelines inherited are no longer maintained. A Docker image with JDK 8 for a legacy CI build should be small, pinned, and predictable: an explicit <code>JAVA_HOME</code>, a known JDK patch level, a non-root user, and",
+      "title": "TOGAF. Princípios e exceções que continuam úteis quando o prazo aperta",
+      "link": "https://dev.to/sophie-pyxis/togaf-principios-e-excecoes-que-continuam-uteis-quando-o-prazo-aperta-3e8j",
+      "pubDate": "2026-11-28T20:00:00.000Z",
+      "description": "<p><em>Vitral monumental de referência modernista soviética. Duas pessoas observam um conjunto de símbolos de arquitetura, cubos transparentes e um cronômetro. A cena reúne o prazo da liberação e os critérios que eu usaria para aceitar a exceção.</em></p> <p><em>Parte 6 de 10 da série TOGAF. capacid",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Zero Crypto APIs MCP Body Matches and the Streamable HTTP Endpoint Behind Them",
-      "link": "https://dev.to/sorrelthorncroft/zero-crypto-apis-mcp-body-matches-and-the-streamable-http-endpoint-behind-them-51f7",
-      "pubDate": "2026-11-28T07:37:09.000Z",
-      "description": "<h1> Zero Crypto APIs MCP Body Matches and the Streamable HTTP Endpoint Behind Them </h1> <p>A package body search is a narrow way to find a server that may not reveal its package name. Crypto APIs publishes several MCP packages, but the network service is identified by its route and behavior as muc",
+      "title": "Telling a media server what this device can decode",
+      "link": "https://dev.to/yonto/telling-a-media-server-what-this-device-can-decode-55jl",
+      "pubDate": "2026-11-28T20:00:00.000Z",
+      "description": "<p>A media server can do a lot of work for a weak client. If a TV box has no decoder for a file, Jellyfin, Plex and Emby can convert it while you watch: a different codec, a smaller picture, HDR tone-mapped down for a screen that cannot show it. But the server only does that when the client tells it",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "The Chip Ban Became a Compute Ban",
-      "link": "https://dev.to/rpgbyters/the-chip-ban-became-a-compute-ban-4cem",
-      "pubDate": "2026-11-28T07:36:17.000Z",
-      "description": "<h1> The Chip Ban Became a Compute Ban </h1> <p>Yesterday afternoon, Nvidia told its manufacturing partners to stop shipping AI servers to Malaysia, Singapore, Thailand and Indonesia. Dell and Supermicro have told buyers in those four countries that Nvidia will not authorise their orders. That is th",
+      "title": "Herding cats? Run parallel agent teams with Epics and Kiro Crew",
+      "link": "https://dev.to/robert_willson/herding-cats-run-parallel-agent-teams-with-epics-and-kiro-crew-m19",
+      "pubDate": "2026-11-28T20:00:00.000Z",
+      "description": "<p>Kiro's spec-driven development gives you everything to build a feature: requirements, a design and a task list you can track. Building a whole product with a crew of agents is a different job. Animates, what I'm creating for this year's Kiroween Hackathon, passed forty specs in three weeks, and a",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "GigaChat Omni vs SaluteSpeech: API Pricing and Call Costs",
-      "link": "https://dev.to/altrouter/gigachat-omni-vs-salutespeech-api-pricing-and-call-costs-5fei",
-      "pubDate": "2026-11-28T07:35:19.000Z",
-      "description": "<p>Setting up call analytics for a new business entity hits an unexpected roadblock: buying standard minute bundles in SaluteSpeech is no longer possible. The classic pipeline pairing standalone ASR with a text LLM breaks down at the billing stage.</p> <p>This guide examines the unit economics of sw",
+      "title": "Knuth's moratorium on error reports: what his page says, why repeats cost time, and what curl and the Linux kernel did",
+      "link": "https://dev.to/axrisi/knuths-moratorium-on-error-reports-what-his-page-says-why-repeats-cost-time-and-what-curl-and-2p9a",
+      "pubDate": "2026-11-28T20:00:00.000Z",
+      "description": "<p>Donald Knuth's Moratorium page says that LLMs have made his readers so productive that error reports for his books arrive faster than he can read them, and that he will not look at any report submitted after November 25, 2026 until he has posted an updated list of known errors. This is what the p",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Structured Data for Local Schools: A Hands-On Guide to EducationalOrganization, Course and FAQ Schema",
-      "link": "https://dev.to/brilliant_dental/structured-data-for-local-schools-a-hands-on-guide-to-educationalorganization-course-and-faq-i83",
-      "pubDate": "2026-11-28T07:34:48.000Z",
-      "description": "<p>If you build websites for small, local schools (a trade school, a career program, a community music academy), you will eventually be asked to \"add schema.\" Usually that request comes with a screenshot of a competitor's search result and a vague hope that some markup will produce stars, carousels,",
+      "title": "I built a self-hosted WebRTC SFU with host-safety gates for scale tests",
+      "link": "https://dev.to/kneerose/i-built-a-self-hosted-webrtc-sfu-with-host-safety-gates-for-scale-tests-258l",
+      "pubDate": "2026-11-28T19:59:27.000Z",
+      "description": "<p>I’ve spent too long guessing why my browser demo wasn’t streaming. The useful answer came from actually running the publisher and viewer.</p> <p>With Hami Media on a loopback server, I opened the streamer and viewer examples in two browser tabs and clicked <strong>Go Live</strong>. No token was c",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "AI Agents Will Surprise Us Vertically Before They Become Generally…",
-      "link": "https://dev.to/rpgbyters/ai-agents-will-surprise-us-vertically-before-they-become-generally-3jp7",
-      "pubDate": "2026-11-28T07:34:11.000Z",
-      "description": "<h2> TL;DR </h2> <p>The next major capability surprise from AI will not be a single machine that works like a person across every domain. It will be thousands of narrow agents doing serious work at once: fixing software, reconciling claims, discovering algorithms, operating equipment, and producing ",
+      "title": "Aave V3 vs Aave V3 Forks: What Actually Differs",
+      "link": "https://dev.to/earlene_feil/aave-v3-vs-aave-v3-forks-what-actually-differs-3p82",
+      "pubDate": "2026-11-28T19:56:30.000Z",
+      "description": "<p>Aave V3 forks share the lending mechanics in the code they copy, but can behave differently because each fork has its own governance, oracle, asset listings, risk settings and later upgrades. A fork starts from a code snapshot; Aave’s subsequent changes reach it only if its own governance adopts ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "link": "https://unkernel.dev",
-      "pubDate": "2026-11-28T03:19:20.000Z",
-      "description": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 172 # Comments: 22",
+      "title": "5.0 Earthquake West of LA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "pubDate": "2026-11-28T17:53:53.000Z",
+      "description": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 47 # Comments: 8",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Atari Homebrew Awards Cancelled",
-      "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-      "pubDate": "2026-11-28T02:03:25.000Z",
-      "description": "Article URL: https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/ Comments URL: https://news.ycombinator.com/item?id=50673688 Points: 176 # Comments: 172",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "pubDate": "2026-11-28T17:53:02.000Z",
+      "description": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 262 # Comments: 49",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "pubDate": "2026-11-27T23:06:29.000Z",
-      "description": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 314 # Comments: 129",
+      "title": "Patrick Collison you are WRONG about street furniture!!!",
+      "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+      "pubDate": "2026-11-28T17:49:13.000Z",
+      "description": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 78 # Comments: 58",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "link": "https://tabernet.es/",
-      "pubDate": "2026-11-27T23:00:30.000Z",
-      "description": "Article URL: https://tabernet.es/ Comments URL: https://news.ycombinator.com/item?id=50672521 Points: 93 # Comments: 33",
+      "title": "The race is not inevitable",
+      "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
+      "pubDate": "2026-11-28T17:45:23.000Z",
+      "description": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 101 # Comments: 69",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "link": "https://progrium.github.io/9ux/",
-      "pubDate": "2026-11-27T21:48:14.000Z",
-      "description": "Article URL: https://progrium.github.io/9ux/ Comments URL: https://news.ycombinator.com/item?id=50672008 Points: 114 # Comments: 27",
+      "title": "Computer Disease",
+      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "pubDate": "2026-11-28T17:12:25.000Z",
+      "description": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 107 # Comments: 40",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "link": "https://sessiongraph.ai/",
-      "pubDate": "2026-11-27T21:07:34.000Z",
-      "description": "Article URL: https://sessiongraph.ai/ Comments URL: https://news.ycombinator.com/item?id=50671651 Points: 46 # Comments: 23",
+      "title": "1984 Hosting services are currently being brought back online",
+      "link": "https://1984.hosting/",
+      "pubDate": "2026-11-28T17:11:34.000Z",
+      "description": "Article URL: https://1984.hosting/ Comments URL: https://news.ycombinator.com/item?id=50679698 Points: 14 # Comments: 4",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "link": "https://github.com/skeeto/prospero",
-      "pubDate": "2026-11-27T20:23:14.000Z",
-      "description": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 56 # Comments: 20",
+      "title": "The Last Thing They Said",
+      "link": "https://socialhome.network/content/31594834",
+      "pubDate": "2026-11-28T16:20:35.000Z",
+      "description": "Article URL: https://socialhome.network/content/31594834 Comments URL: https://news.ycombinator.com/item?id=50679130 Points: 34 # Comments: 9",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "link": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "pubDate": "2026-11-27T19:42:25.000Z",
-      "description": "Article URL: https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform Comments URL: https://news.ycombin",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "pubDate": "2026-11-28T15:55:54.000Z",
+      "description": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 308 # Comments: 113",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "The AT&T Unix PC (3B1) VM",
-      "link": "https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/",
-      "pubDate": "2026-11-27T19:40:33.000Z",
-      "description": "Article URL: https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/ Comments URL: https://news.ycombinator.com/item?id=50670841 Points: 78 # Comments: 13",
+      "title": "Physics Breakthrough Simulator",
+      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "pubDate": "2026-11-28T14:52:45.000Z",
+      "description": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 121 # Comments: 37",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Michael Nielsen took down his book on neural nets",
-      "link": "https://neuralnetworksanddeeplearning.com/",
-      "pubDate": "2026-11-27T19:31:01.000Z",
-      "description": "Article URL: https://neuralnetworksanddeeplearning.com/ Comments URL: https://news.ycombinator.com/item?id=50670757 Points: 495 # Comments: 306",
+      "title": "Google will soon share Android developers' addresses publicly",
+      "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+      "pubDate": "2026-11-28T14:23:44.000Z",
+      "description": "Article URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/ Comments URL: https://news.ycombinator.com/item?id=50678026 Points: 106 # Comments: 70",
       "source": "Hacker News",
       "category": "Tech News"
-    },
-    {
-      "title": "Using light-dark() without getting caught out",
-      "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
-      "pubDate": "2026-11-27T16:01:31.000Z",
-      "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well. Using light-dark() without getting caught out originally handwritte",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
-      "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
-      "pubDate": "2026-11-25T15:32:42.000Z",
-      "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out. We’re going full 2013-meets-2026 with an art-directed piece that … RSS Club: Preview Art-Directed Scrollytelling Article originally handwri",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Style Queries as Conditional Modifiers",
-      "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
-      "pubDate": "2026-11-25T14:06:34.000Z",
-      "description": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up. Style Queries as Conditional Modifiers originally handwritten ",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Using Fallbacks for a Robust Front-End",
-      "link": "https://css-tricks.com/using-frontend-fallbacks/",
-      "pubDate": "2026-11-23T14:21:44.000Z",
-      "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users. Using Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Dev Material Archive",
-      "link": "https://css-tricks.com/dev-material-archive/",
-      "pubDate": "2026-11-23T14:18:50.000Z",
-      "description": "A new resource resurrecting lost web-dev articles and posts: This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to … Dev Material Archive originally handwritten and published with l",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Andy Clarke answers six questions about Standout Designs for the Web",
-      "link": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
-      "pubDate": "2026-11-20T15:03:47.000Z",
-      "description": "Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites. The book draws … Andy Clarke answers six questions a",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "scroll-state()",
-      "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
-      "pubDate": "2026-11-19T14:57:54.000Z",
-      "description": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior. scroll-state() originally handwritten and published with love on CSS-Tricks. You should re",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "When Everything Has Changed, What Do We Do Next?",
-      "link": "https://css-tricks.com/when-everything-has-changed/",
-      "pubDate": "2026-11-18T14:55:21.000Z",
-      "description": "It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is … When Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Trick",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Staggering Scroll-Driven Animations with animation-range-start",
-      "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
-      "pubDate": "2026-11-16T16:47:05.000Z",
-      "description": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value. Staggering Scroll-Driven Animations with anima",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "10 Big Ol&#8217; 2027 Black Friday Deals",
-      "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
-      "pubDate": "2026-11-13T14:05:24.000Z",
-      "description": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business. 10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
     }
   ]
 }
