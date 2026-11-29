@@ -1,177 +1,253 @@
 {
-  "generatedAt": "2026-11-29T07:28:49.142Z",
+  "generatedAt": "2026-11-29T20:31:36.153Z",
   "sourceCount": 4,
-  "successCount": 2,
+  "successCount": 3,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
-    },
-    {
-      "source": "CSS Tricks",
-      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "If someone finds a hole in your AI-built app, can they tell you",
-      "link": "https://dev.to/proofforge_live/if-someone-finds-a-hole-in-your-ai-built-app-can-they-tell-you-57b2",
-      "pubDate": "2026-11-29T07:23:03.000Z",
-      "description": "<p>A researcher finds a hole in your app. Maybe a public storage bucket, maybe an open admin route. They want to tell you before they tell anyone else.</p> <p>They look for a security contact. There is none. No email on the site, no page, nothing. So they post it publicly, or they give up and you ne",
+      "title": "How to Compare Two PDFs for Differences Locally (Word Redline + Pixel Diff Without Cloud Uploads)",
+      "link": "https://dev.to/ezrawinslow/how-to-compare-two-pdfs-for-differences-locally-word-redline-pixel-diff-without-cloud-uploads-41aa",
+      "pubDate": "2026-11-29T20:21:22.000Z",
+      "description": "<p>When a vendor, landlord, or counterparty emails back a revised PDF saying \"just a few minor edits,\" checking the changes usually forces an awkward trade-off: pay <code>$239.88/year</code> for Adobe Acrobat Pro, manually squint at two windows side by side, or upload confidential NDAs and financial",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "3 Zero-Tracking Browser Calculators I Built for Trade Contractors (Retainage, Markup vs Margin, 10-Day Demand)",
-      "link": "https://dev.to/_6f680fd7c7a0b9d8261722/3-zero-tracking-browser-calculators-i-built-for-trade-contractors-retainage-markup-vs-margin-46hl",
-      "pubDate": "2026-11-29T07:22:58.000Z",
-      "description": "<p>Most small contractors, electricians, plumbers, and remodelers still lose thousands of dollars a year to three avoidable math and paperwork traps:</p> <ol> <li> <strong>Confusing Material Markup with Gross Profit Margin</strong> (thinking a 25% markup gives a 25% margin—it only gives 20%).</li> <",
+      "title": "Cache Stampedes in Node.js: Request Coalescing, Redis Locks, and Stale-While-Revalidate for Hot Keys — Field Notes",
+      "link": "https://dev.to/ahmed_mahmoud360/cache-stampedes-in-nodejs-request-coalescing-redis-locks-and-stale-while-revalidate-for-hot-3eca",
+      "pubDate": "2026-11-29T20:20:36.000Z",
+      "description": "<blockquote> <p><strong>Headline:</strong> A cache stampede happens when a popular cache key expires and every concurrent request misses at the same moment and recomputes the same value against the database. In Node.js I prevent it in layers: coalesce identical in-flight loads inside each process, t",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Build Once. The Next Worktree Builds in 0.6 Seconds.",
-      "link": "https://dev.to/alex09x/build-once-the-next-worktree-builds-in-06-seconds-15i0",
-      "pubDate": "2026-11-29T07:21:22.000Z",
-      "description": "<p>You open a second worktree to review a branch, to give an agent its own checkout, or to keep<br> a build running while you edit. The code is the same as in the checkout next to it, and so<br> are the dependencies. But the new worktree has its own empty target directory, so its first<br> build com",
+      "title": "Harness Engineering: Making a Probabilistic Model Safe for Production (with the Claude Agent SDK)",
+      "link": "https://dev.to/anjaiahspr/harness-engineering-making-a-probabilistic-model-safe-for-production-with-the-claude-agent-sdk-1o17",
+      "pubDate": "2026-11-29T20:20:02.000Z",
+      "description": "<p>Most AI agent demos fall apart the moment they touch production. I spent the last few weeks figuring out why — and built a working harness on top of the <strong>Claude Agent SDK</strong> to fix it.</p> <blockquote> <p>Every layer below exists as runnable code. The SDK claims were verified against",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "I'm building an AI website builder for local shops, alone, from Pakistan",
-      "link": "https://dev.to/360store/im-building-an-ai-website-builder-for-local-shops-alone-from-pakistan-5ag9",
-      "pubDate": "2026-11-29T07:20:57.000Z",
-      "description": "<p><a href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs048mbbyx7x8lpd3457z.png\" class=\"article-body-image-wrapper\"><img src=\"https://media2.dev.to/dynamic/image/",
+      "title": "Semantic SQL in Practice: Jev, Databricks AI Functions, and Snowflake Cortex",
+      "link": "https://dev.to/anjaiahspr/semantic-sql-in-practice-jev-databricks-ai-functions-and-snowflake-cortex-d7",
+      "pubDate": "2026-11-29T20:19:32.000Z",
+      "description": "<p>Traditional SQL is excellent at filtering structured data.<br> </p> <div class=\"highlight js-code-highlight\"> <pre class=\"highlight sql\"><code><span class=\"k\">SELECT</span> <span class=\"o\">*</span> <span class=\"k\">FROM</span> <span class=\"n\">support_tickets</span> <span class=\"k\">WHERE</span> <sp",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Docs that get quoted: AEO without the snake oil",
-      "link": "https://dev.to/revercue/docs-that-get-quoted-aeo-without-the-snake-oil-851",
-      "pubDate": "2026-11-29T07:20:02.000Z",
-      "description": "<p>A support doc I wrote got quoted back to a customer last month, and the quote was wrong. Not maliciously: the model had lifted one accurate sentence from a section about the old behaviour, dropped the heading that said \"before v2\", and presented it as current. The page was correct. The quote was ",
+      "title": "Web Scraping problems and their solutions",
+      "link": "https://dev.to/ricardo_borges/web-scraping-problems-and-their-solutions-2g55",
+      "pubDate": "2026-11-29T20:19:20.000Z",
+      "description": "<p>So recently I decided to build <a href=\"https://www.remoto.fyi/?utm_source=devto&amp;utm_medium=social&amp;utm_content=post_format\" rel=\"noopener noreferrer\">my own jobs aggregator</a>, I thought: If all job posts in ATSs are open and public, I could easily scrape them, right? No. At least not “e",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How to read Claude Code's session logs (and the 4 traps that inflate your token count)",
-      "link": "https://dev.to/nova_studio_127963f255de4/how-to-read-claude-codes-session-logs-and-the-4-traps-that-inflate-your-token-count-33ei",
-      "pubDate": "2026-11-29T07:20:01.000Z",
-      "description": "<p>Claude Code keeps a full log of every session on your disk. If you want to know how many tokens you've used, which model they went to, or what a session cost at API prices, everything you need is in there. The format has a few traps that make naive totals wrong, sometimes several times too high.<",
+      "title": "Building a tutor catalog for Azerbaijan: Telegram moderation, profiles that never expire, and search without sign-up",
+      "link": "https://dev.to/faridhajizada/building-a-tutor-catalog-for-azerbaijan-telegram-moderation-profiles-that-never-expire-and-5be9",
+      "pubDate": "2026-11-29T20:19:02.000Z",
+      "description": "<p>In Azerbaijan, most people still find a tutor through friends or through ads on classifieds sites. Prices aren't clear upfront, it's hard to check a teacher's experience, and getting in touch turns into a long chat. In summer 2025 our team started building <a href=\"https://tutor.az\" rel=\"noopener",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Your sitemap is lying to Google — a 30-minute audit",
-      "link": "https://dev.to/revercue/your-sitemap-is-lying-to-google-a-30-minute-audit-2i0d",
-      "pubDate": "2026-11-29T07:19:22.000Z",
-      "description": "<p>A sitemap is the one file on your site that is allowed to be wrong for months. Nothing breaks. No user sees it. The build passes. It just quietly tells every crawler a story about your site that stopped being true in March.</p> <p>I audited one last week: 148 URLs, three duplicates, two pages tha",
+      "title": "From PDFs to RAG: A Governed Document Ingestion Pipeline with Databricks AI Functions",
+      "link": "https://dev.to/anjaiahspr/from-pdfs-to-rag-a-governed-document-ingestion-pipeline-with-databricks-ai-functions-2fko",
+      "pubDate": "2026-11-29T20:18:48.000Z",
+      "description": "<p>A RAG system is only as useful as the documents it can understand.</p> <p>That sounds obvious, but document ingestion is where many enterprise search projects become complicated. PDFs have tables and page structure. DOCX files contain headings and lists. HTML has navigation and markup mixed with ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Your next customer is a retrieval step: a developer's guide to GEO",
-      "link": "https://dev.to/revercue/your-next-customer-is-a-retrieval-step-a-developers-guide-to-geo-1lbh",
-      "pubDate": "2026-11-29T07:18:36.000Z",
-      "description": "<p>The first reader of your product page is no longer a person scrolling. It is a retrieval step: a query, an index, a handful of fetched pages, and a model that writes an answer and cites three of them.</p> <p>You have seen this from the consumer side. You ask which invoicing tool handles multi-cur",
+      "title": "What MCP servers can do beyond tool calls",
+      "link": "https://dev.to/neelagiri65/what-mcp-servers-can-do-beyond-tool-calls-1keh",
+      "pubDate": "2026-11-29T20:18:29.000Z",
+      "description": "<p>A recent thread on r/mcp asked whether, two years in, anyone uses MCP for more than basic tool calling. Most replies said no. Plain tool calls work in every client, so that is what people build. A few went further and called MCP an API wrapper with extra steps.</p> <p>I think that undersells it. ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Reading Failure Numbers Without Frightening Yourself",
-      "link": "https://dev.to/swipe-again/reading-failure-numbers-without-frightening-yourself-5dff",
-      "pubDate": "2026-11-29T07:18:11.000Z",
-      "description": "<p>Every subscription operator eventually meets the statistics, usually late at night, usually in the middle of a churn scare. A fifth of churn is involuntary. Failed payments eat a startling share of renewals. Recovery rates vary by multiples depending on method. The numbers are real, but they arri",
+      "title": "n8n vs Make vs Zapier: Which Automation Tool Fits a Small Business?",
+      "link": "https://dev.to/mahir_munajj_7bd48b14897d/n8n-vs-make-vs-zapier-which-automation-tool-fits-a-small-business-5h0i",
+      "pubDate": "2026-11-29T20:18:10.000Z",
+      "description": "<p><em>Originally published at <a href=\"https://mahirmunaj.com/guides/n8n-vs-make-vs-zapier\" rel=\"noopener noreferrer\">mahirmunaj.com</a>.</em></p> <p>I build automations for small businesses in the US, UK and Europe, and the first question is almost always the same: <strong>Zapier, Make or n8n?</st",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Zero-Cloud Invoicing: Eliminating SaaS Liabilities via Local Architecture",
-      "link": "https://dev.to/ruslanower/zero-cloud-invoicing-eliminating-saas-liabilities-via-local-architecture-2i8a",
-      "pubDate": "2026-11-29T07:18:08.000Z",
-      "description": "<p>Every time a contractor types a client’s billing address, phone number, and line-item pricing into a typical web application, that data embarks on an unnecessary journey. It leaves the local device, crosses the public internet, lands on a third-party multi-tenant server, and gets written to a man",
+      "title": "I've been building WinAnd: An attempt to run Android apps natively on Windows",
+      "link": "https://dev.to/mubarrat/ive-been-building-winand-an-attempt-to-run-android-apps-natively-on-windows-1abg",
+      "pubDate": "2026-11-29T20:16:52.000Z",
+      "description": "<p>I've been working on something called <strong>WinAnd</strong>, and I thought it was time to share it with other developers.</p> <p>The idea started with a question:</p> <p><em>What if we could run Android applications on Windows without booting a Linux kernel, starting a virtual machine, or emula",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-      "pubDate": "2026-11-29T05:43:28.000Z",
-      "description": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 25 # Comments: 5",
+      "title": "A curated selection of Arc-inspired browsers",
+      "link": "https://arclikes.com",
+      "pubDate": "2026-11-29T18:35:45.000Z",
+      "description": "Article URL: https://arclikes.com Comments URL: https://news.ycombinator.com/item?id=50690694 Points: 21 # Comments: 14",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "An Update from Lapham's Quarterly",
-      "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
-      "pubDate": "2026-11-29T05:08:56.000Z",
-      "description": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points: 26 # Comments: 0",
+      "title": "Why I can't sell you a €1 email inbox",
+      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "pubDate": "2026-11-29T18:35:02.000Z",
+      "description": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 267 # Comments: 110",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-      "link": "https://github.com/petabyt/clanker-rkqemu",
-      "pubDate": "2026-11-29T04:52:21.000Z",
-      "description": "Article URL: https://github.com/petabyt/clanker-rkqemu Comments URL: https://news.ycombinator.com/item?id=50685105 Points: 21 # Comments: 5",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "pubDate": "2026-11-29T18:28:11.000Z",
+      "description": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 51 # Comments: 3",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Hacker Laws",
-      "link": "https://github.com/dwmkerr/hacker-laws",
-      "pubDate": "2026-11-29T03:42:13.000Z",
-      "description": "Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: 19 # Comments: 2",
+      "title": "Have You Tried Using Your Agent?",
+      "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+      "pubDate": "2026-11-29T18:04:50.000Z",
+      "description": "Article URL: https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/ Comments URL: https://news.ycombinator.com/item?id=50690417 Points: 19 # Comments: 9",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "link": "https://www.attentionshoppers.net/",
-      "pubDate": "2026-11-29T02:24:23.000Z",
-      "description": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 214 # Comments: 59",
+      "title": "Underrated reasons to be thankful VI",
+      "link": "https://dynomight.net/thanks-6/",
+      "pubDate": "2026-11-29T18:03:47.000Z",
+      "description": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 37 # Comments: 3",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "pubDate": "2026-11-29T01:14:32.000Z",
-      "description": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 64 # Comments: 24",
+      "title": "Microplastics in household dust",
+      "link": "https://idw-online.de/en/news881452",
+      "pubDate": "2026-11-29T17:48:42.000Z",
+      "description": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 49 # Comments: 74",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Cryptography Incident Review Group",
-      "link": "https://cirg.org/",
-      "pubDate": "2026-11-29T01:10:45.000Z",
-      "description": "Article URL: https://cirg.org/ Comments URL: https://news.ycombinator.com/item?id=50683945 Points: 56 # Comments: 20",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "pubDate": "2026-11-29T17:26:09.000Z",
+      "description": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 100 # Comments: 49",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Lua as a Query Language",
-      "link": "https://remy.wang/blog/lua-ql.html",
-      "pubDate": "2026-11-29T00:09:06.000Z",
-      "description": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 60 # Comments: 17",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "link": "https://arxiv.org/abs/2611.27425",
+      "pubDate": "2026-11-29T17:12:02.000Z",
+      "description": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 146 # Comments: 56",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "link": "https://github.com/Zabaca/peat",
-      "pubDate": "2026-11-28T22:39:20.000Z",
-      "description": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 70 # Comments: 13",
+      "title": "If you want failover to work well, use it often",
+      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "pubDate": "2026-11-29T17:02:54.000Z",
+      "description": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 153 # Comments: 37",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "PocketBase has moved off GitHub",
-      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "pubDate": "2026-11-28T22:12:15.000Z",
-      "description": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 289 # Comments: 122",
+      "title": "Spectral imaging through time – Elad Orbach",
+      "link": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+      "pubDate": "2026-11-29T16:37:15.000Z",
+      "description": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 16 # Comments: 2",
       "source": "Hacker News",
       "category": "Tech News"
+    },
+    {
+      "title": "Using light-dark() without getting caught out",
+      "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+      "pubDate": "2026-11-27T16:01:31.000Z",
+      "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well. Using light-dark() without getting caught out originally handwritte",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
+      "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
+      "pubDate": "2026-11-25T15:32:42.000Z",
+      "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out. We’re going full 2013-meets-2026 with an art-directed piece that … RSS Club: Preview Art-Directed Scrollytelling Article originally handwri",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Style Queries as Conditional Modifiers",
+      "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
+      "pubDate": "2026-11-25T14:06:34.000Z",
+      "description": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up. Style Queries as Conditional Modifiers originally handwritten ",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Using Fallbacks for a Robust Front-End",
+      "link": "https://css-tricks.com/using-frontend-fallbacks/",
+      "pubDate": "2026-11-23T14:21:44.000Z",
+      "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users. Using Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Dev Material Archive",
+      "link": "https://css-tricks.com/dev-material-archive/",
+      "pubDate": "2026-11-23T14:18:50.000Z",
+      "description": "A new resource resurrecting lost web-dev articles and posts: This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to … Dev Material Archive originally handwritten and published with l",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Andy Clarke answers six questions about Standout Designs for the Web",
+      "link": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
+      "pubDate": "2026-11-20T15:03:47.000Z",
+      "description": "Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites. The book draws … Andy Clarke answers six questions a",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "scroll-state()",
+      "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
+      "pubDate": "2026-11-19T14:57:54.000Z",
+      "description": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior. scroll-state() originally handwritten and published with love on CSS-Tricks. You should re",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "When Everything Has Changed, What Do We Do Next?",
+      "link": "https://css-tricks.com/when-everything-has-changed/",
+      "pubDate": "2026-11-18T14:55:21.000Z",
+      "description": "It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is … When Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Trick",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Staggering Scroll-Driven Animations with animation-range-start",
+      "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
+      "pubDate": "2026-11-16T16:47:05.000Z",
+      "description": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value. Staggering Scroll-Driven Animations with anima",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "10 Big Ol&#8217; 2027 Black Friday Deals",
+      "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
+      "pubDate": "2026-11-13T14:05:24.000Z",
+      "description": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business. 10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
     }
   ]
 }
