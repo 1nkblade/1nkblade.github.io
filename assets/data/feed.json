@@ -1,177 +1,253 @@
 {
-  "generatedAt": "2026-12-06T07:35:42.731Z",
+  "generatedAt": "2026-12-06T20:32:27.787Z",
   "sourceCount": 4,
-  "successCount": 2,
+  "successCount": 3,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
-    },
-    {
-      "source": "CSS Tricks",
-      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "One Tap Step at a Time: What a 2.5% Tap Change Does to Secondary Voltage",
-      "link": "https://dev.to/gridcircuits/one-tap-step-at-a-time-what-a-25-tap-change-does-to-secondary-voltage-51gd",
-      "pubDate": "2026-12-06T07:32:08.000Z",
-      "description": "<p>Most distribution transformers change their ratio in small, fixed steps. A common step size is 2.5% of the winding voltage, and the tap changer usually offers a handful of steps above and below the nominal position. The arithmetic of one step is simple, but it is worth doing once slowly, because ",
+      "title": "How to Pick an AI Model per Feature: Cost, Task Complexity and What the Model Can Really Do",
+      "link": "https://dev.to/isaque_silvachaves/how-to-pick-an-ai-model-per-feature-cost-task-complexity-and-what-the-model-can-really-do-2jdo",
+      "pubDate": "2026-12-06T20:25:00.000Z",
+      "description": "<p>Most teams pick one model for the whole product, and they pick it once. Usually it is the model of the first prototype. Sometimes it is the most expensive model, because \"quality matters\". Sometimes it is the cheapest one, because the bill came in.</p> <p>All three choices skip the same question:",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Matching a profile to its proxy",
-      "link": "https://dev.to/zero_heartbeat_06a3625d7a/matching-a-profile-to-its-proxy-42lj",
-      "pubDate": "2026-12-06T07:31:16.000Z",
-      "description": "<p>A browser profile tells a site two stories about where it is. One comes from the network: the IP address the request arrives from, and what public databases say about that address's country and city. The other comes from the browser: the time zone behind every clock and date on the page, the lang",
+      "title": "OAuth Email Verification Needs a Trust Boundary",
+      "link": "https://dev.to/sophiax99/oauth-email-verification-needs-a-trust-boundary-kei",
+      "pubDate": "2026-12-06T20:23:23.000Z",
+      "description": "<p>OAuth makes sign-in easier, but it does not automatically make email verification trustworthy. A typical flow has an authorization request, a callback, a new account, and a verification message. If those steps are only loosely connected, an attacker or a flaky test can make the system believe tha",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Browser fingerprints: why consistency beats randomness",
-      "link": "https://dev.to/zero_heartbeat_06a3625d7a/browser-fingerprints-why-consistency-beats-randomness-39e4",
-      "pubDate": "2026-12-06T07:30:41.000Z",
-      "description": "<p>Every time a page loads, it can ask the browser a long list of questions. Which browser are you, and which version? What size is the screen, and how much of it is free? Which graphics card draws the page? Which fonts are installed? What time is it where you are, and which languages do you read? N",
+      "title": "How to Charge Local Delivery by Distance From Your Store on a Wix Site (2026)",
+      "link": "https://dev.to/kayabyte/how-to-charge-local-delivery-by-distance-from-your-store-on-a-wix-site-2026-3d20",
+      "pubDate": "2026-12-06T20:23:14.000Z",
+      "description": "<p>Full disclosure: I work on Kayabyte, which makes the Shipping Rate Rules app mentioned below.</p> <p>If you run a shop that delivers locally, such as a bakery, a florist, a plant nursery or a furniture store with its own van, you probably have the same pricing question: a customer two kilometres ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Why I Built an AI Operations Notebook for Linux Servers",
-      "link": "https://dev.to/laolupaojiao/why-i-built-an-ai-operations-notebook-for-linux-servers-3012",
-      "pubDate": "2026-12-06T07:30:40.000Z",
-      "description": "<blockquote> <p>“The database host is running low on disk. Is it still growing? What should I check before touching anything?”</p> </blockquote> <p>When I’m managing several Linux servers, the answer to a question like that is usually split across a dashboard, an inspection report, and someone’s SSH",
+      "title": "Building Flutter &amp; Kotlin Mobile Apps as a CSE Student: Behind Caloriq, CRConnect &amp; EduTrack",
+      "link": "https://dev.to/shaddhow/building-flutter-kotlin-mobile-apps-as-a-cse-student-behind-caloriq-crconnect-edutrack-144l",
+      "pubDate": "2026-12-06T20:22:56.000Z",
+      "description": "<p>Hi! I'm <strong>Mahabub Shaddhow</strong> (Mahabub-A-Khoda Shaddha), a Computer Science &amp; Engineering (CSE) student at Bangladesh University of Business and Technology (BUBT) and a mobile application developer based in Dhaka, Bangladesh.</p> <p>Over the past year, I've been focusing on buildi",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How encrypted sync and hand-over work",
-      "link": "https://dev.to/zero_heartbeat_06a3625d7a/how-encrypted-sync-and-hand-over-work-57mn",
-      "pubDate": "2026-12-06T07:30:39.000Z",
-      "description": "<p>A browser profile is a lot of state: cookies and logins, local storage and IndexedDB, open tabs, extension settings, the proxy, the device identity. Moving that state between computers safely is harder than it sounds. Copy a profile folder while the browser is running and you get a broken copy. O",
+      "title": "SMS Sender Registration in Go: 4 Login Compliance Decisions Explained",
+      "link": "https://dev.to/godfreysterling1574/sms-sender-registration-in-go-4-login-compliance-decisions-explained-m9a",
+      "pubDate": "2026-12-06T20:20:01.000Z",
+      "description": "<p>Reducing integration effort is useful only if a B2B SaaS team can reconstruct what happened to its compliance notice and the login challenge protecting access to it. TL;DR: for US/EU SMS 2FA login provider selection, evaluate sender registration and country-specific origination requirements befor",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "I built a free MCP server that calculates Japanese marketplace fees, because sellers keep getting their profit wrong",
-      "link": "https://dev.to/algoent/i-built-a-free-mcp-server-that-calculates-japanese-marketplace-fees-because-sellers-keep-getting-45i6",
-      "pubDate": "2026-12-06T07:30:16.000Z",
-      "description": "<p>I'm Kenta, a solo maker in Japan. I sell spreadsheet tools for people who run small shops and side businesses, and I keep running into the same conversation: a seller tells me an item \"made money,\" and when we open a calculator together, it didn't.</p> <p>The problem is boring, which is exactly w",
+      "title": "I built Fluidus: an open-source, end-to-end encrypted messenger that runs in your terminal with TUI.",
+      "link": "https://dev.to/viren_sahti_507b5b0480f8e/i-built-fluidus-an-open-source-end-to-end-encrypted-messenger-that-runs-in-your-terminal-with-tui-1ljp",
+      "pubDate": "2026-12-06T20:19:39.000Z",
+      "description": "",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Automating profiles with the local API",
-      "link": "https://dev.to/zero_heartbeat_06a3625d7a/automating-profiles-with-the-local-api-322g",
-      "pubDate": "2026-12-06T07:30:05.000Z",
-      "description": "<p>Once you have more than a handful of profiles, the work inside them starts to repeat. Check the orders in twelve shops every morning. Post the same announcement on five client accounts. Run a test suite from eight locations. PassKeel gives you three ways to automate that work, and they share one ",
+      "title": "Cutting a 60-second vertical video down to 30: what we remove first",
+      "link": "https://dev.to/clickpopai/cutting-a-60-second-vertical-video-down-to-30-what-we-remove-first-4bm7",
+      "pubDate": "2026-12-06T20:18:53.000Z",
+      "description": "<p>Disclosure up front: we build ClickPop, an AI video studio. One edit we make all the time is taking a rough 60-second cut and getting it under 30 seconds without losing the point. Here's the order we cut things in. None of it depends on a particular tool.</p> <h2> Why shorter usually wins </h2> <",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Understanding HTTP Status Codes",
-      "link": "https://dev.to/devopsdrops/understanding-http-status-codes-3n58",
-      "pubDate": "2026-12-06T07:28:35.000Z",
-      "description": "<h2> HTTP Errors Decoded: How DevOps Engineers Debug Web Application Failures </h2> <p>HTTP status codes are one of the most important tools for understanding how web applications communicate. Every time a browser loads a page, an API request is made, or a service communicates with another system, H",
+      "title": "I built a JSON viewer for people who don't read JSON",
+      "link": "https://dev.to/polina-prokofieva/i-built-a-json-viewer-for-people-who-dont-read-json-1md7",
+      "pubDate": "2026-12-06T20:18:32.000Z",
+      "description": "<p>Most JSON viewers are made for developers. They show the data exactly as it is: raw keys like <code>created_at</code>, <code>null</code>, <code>true</code>, deeply nested arrays. That's great for debugging. It's less great when the people looking at the page are support agents, managers or custom",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How DNS Actually Works",
-      "link": "https://dev.to/devopsdrops/how-dns-actually-works-ig",
-      "pubDate": "2026-12-06T07:28:32.000Z",
-      "description": "<h2> What is DNS and How Does It Actually Work? </h2> <p>DNS (Domain Name System) is one of the most important technologies that powers the internet. Every time you visit a website, send an email, or connect to an online service, DNS is usually involved behind the scenes.</p> <p>At its simplest, DNS",
+      "title": "I Built 5 Free Browser Calculators for Local LLM VRAM, RAM Offloading &amp; Multi-GPU PCIe Limits",
+      "link": "https://dev.to/abdulrahman_maslmany/i-built-5-free-browser-calculators-for-local-llm-vram-ram-offloading-multi-gpu-pcie-limits-346e",
+      "pubDate": "2026-12-06T20:17:54.000Z",
+      "description": "<p>Every developer setting up a local AI workstation runs into the same trap at least once:</p> <p>You download a <strong>14B <code>Q4_K_M</code> GGUF</strong> file (~8.4 GiB on disk), look at your 8GB or 12GB GPU, assume it will fit—and immediately hit either a CUDA Out-of-Memory crash or a 3 token",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "CLAUDE.md 처음 쓸 때 넣을 것 5가지, 뺄 것 4가지",
-      "link": "https://dev.to/astralgeek/claudemd-ceoeum-sseul-ddae-neoheul-geos-5gaji-bbael-geos-4gaji-553d",
-      "pubDate": "2026-12-06T07:27:45.000Z",
-      "description": "<p><code>CLAUDE.md</code> 는 매 턴마다 컨텍스트에 실립니다. 한 줄을 늘릴 때마다 그 비용을 계속 내는 셈이고, 길어질수록 모델도 대충 읽습니다. 그래서 <strong>짧고 항상 맞는 파일</strong>이 길고 대체로 맞는 파일보다 낫습니다.</p> <h2> 넣을 것 </h2> <ol> <li> <strong>스택 한 줄</strong> — <code>Python 3.12, FastAPI, SQLite, pytest</code> </li> <li> <strong>정확한 명령어</strong> — 설치/실행/테",
+      "title": "EmbeddingGemma 2 on the Free GPU Inside a Ryzen Laptop",
+      "link": "https://dev.to/gde/embeddinggemma-2-on-the-free-gpu-inside-a-ryzen-laptop-och",
+      "pubDate": "2026-12-06T20:17:41.000Z",
+      "description": "<p>A Ryzen laptop has a GPU built into its processor, and EmbeddingGemma 2 is a great match for it. The model is small enough to live in the GPU's memory and does its work in one large batch per input, which is what a GPU is for. On the integrated Radeon of a Ryzen 5 7530U, through llama.cpp's Vulka",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Minisign 2 Is Here",
-      "link": "https://00f.net/2026/12/04/minisign2/",
-      "pubDate": "2026-12-06T06:49:14.000Z",
-      "description": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 4 # Comments: 0",
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "pubDate": "2026-12-06T18:38:33.000Z",
+      "description": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 16 # Comments: 20",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-      "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-      "pubDate": "2026-12-06T06:12:48.000Z",
-      "description": "Article URL: https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 Comments URL: https://news.ycombinator.com/item?id=50781441 Points: 3 # Comments: 0",
+      "title": "How fast can you break an elliptic curve?",
+      "link": "https://ecdlp.live/",
+      "pubDate": "2026-12-06T17:44:04.000Z",
+      "description": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 126 # Comments: 30",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "pubDate": "2026-12-06T05:37:18.000Z",
-      "description": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 54 # Comments: 13",
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "link": "https://opsh.dev/",
+      "pubDate": "2026-12-06T17:20:26.000Z",
+      "description": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 20 # Comments: 11",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-      "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-      "pubDate": "2026-12-06T05:32:56.000Z",
-      "description": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 9 # Comments: 3",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "pubDate": "2026-12-06T17:08:35.000Z",
+      "description": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 62 # Comments: 18",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Pioneer Head Unit Animations",
-      "link": "https://github.com/youxufkhan/carozerra",
-      "pubDate": "2026-12-06T05:08:43.000Z",
-      "description": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 13 # Comments: 4",
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "link": "https://artie.com/careers",
+      "pubDate": "2026-12-06T17:04:06.000Z",
+      "description": "Article URL: https://artie.com/careers Comments URL: https://news.ycombinator.com/item?id=50785408 Points: 0 # Comments: 0",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "New York court bars Kalshi from offering sports bets to users under 21",
-      "link": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
-      "pubDate": "2026-12-06T04:38:39.000Z",
-      "description": "Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/ Comments URL: https://news.ycombinator.com/item?id=50781026 Points: 48 # Comments: 8",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "pubDate": "2026-12-06T16:38:31.000Z",
+      "description": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 51 # Comments: 36",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "pubDate": "2026-12-06T04:03:56.000Z",
-      "description": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 164 # Comments: 36",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "link": "https://cactuscompute.com/blog/mirage",
+      "pubDate": "2026-12-06T16:35:19.000Z",
+      "description": "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 40 # Comments: 10",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Time to Replace the Managers with AI?",
-      "link": "https://openexecutive.ai",
-      "pubDate": "2026-12-06T03:58:28.000Z",
-      "description": "Article URL: https://openexecutive.ai Comments URL: https://news.ycombinator.com/item?id=50780803 Points: 20 # Comments: 17",
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "pubDate": "2026-12-06T16:32:32.000Z",
+      "description": "Article URL: https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326 Comments URL: https://news.ycombinator.com/item?id=50785118 Points: 82 # Comments: 31",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Practical Quantum Safe Bitcoin",
-      "link": "https://github.com/EspressoSystems/PQSB",
-      "pubDate": "2026-12-06T03:01:19.000Z",
-      "description": "Article URL: https://github.com/EspressoSystems/PQSB Comments URL: https://news.ycombinator.com/item?id=50780464 Points: 34 # Comments: 19",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "pubDate": "2026-12-06T16:20:37.000Z",
+      "description": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 256 # Comments: 41",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "pubDate": "2026-12-06T02:30:00.000Z",
-      "description": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 57 # Comments: 4",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "pubDate": "2026-12-06T16:04:41.000Z",
+      "description": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 598 # Comments: 225",
       "source": "Hacker News",
       "category": "Tech News"
+    },
+    {
+      "title": "Strings in text-overflow: A Win for Truncated Text!",
+      "link": "https://css-tricks.com/css-text-overflow-strings/",
+      "pubDate": "2026-12-04T14:58:11.000Z",
+      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "translate3d()",
+      "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
+      "pubDate": "2026-12-03T16:26:16.000Z",
+      "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Expanded Font Fallbacks",
+      "link": "https://css-tricks.com/expanded-font-fallbacks/",
+      "pubDate": "2026-12-02T15:03:43.000Z",
+      "description": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right? @font-face { font-family: \"NewFont\"; src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\") tech(variations); font-display: swap; font-weight: 200 700; } It’s declare",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "alpha()",
+      "link": "https://css-tricks.com/almanac/functions/a/alpha/",
+      "pubDate": "2026-12-01T17:39:54.000Z",
+      "description": "The CSS alpha() function takes a relative color and adds transparency to it. alpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+      "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+      "pubDate": "2026-11-30T14:51:09.000Z",
+      "description": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements. CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten a",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Using light-dark() without getting caught out",
+      "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+      "pubDate": "2026-11-27T16:01:31.000Z",
+      "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well. Using light-dark() without getting caught out originally handwritte",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
+      "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
+      "pubDate": "2026-11-25T15:32:42.000Z",
+      "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out. We’re going full 2013-meets-2026 with an art-directed piece that … RSS Club: Preview Art-Directed Scrollytelling Article originally handwri",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Style Queries as Conditional Modifiers",
+      "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
+      "pubDate": "2026-11-25T14:06:34.000Z",
+      "description": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up. Style Queries as Conditional Modifiers originally handwritten ",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Using Fallbacks for a Robust Front-End",
+      "link": "https://css-tricks.com/using-frontend-fallbacks/",
+      "pubDate": "2026-11-23T14:21:44.000Z",
+      "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users. Using Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Dev Material Archive",
+      "link": "https://css-tricks.com/dev-material-archive/",
+      "pubDate": "2026-11-23T14:18:50.000Z",
+      "description": "A new resource resurrecting lost web-dev articles and posts: This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to … Dev Material Archive originally handwritten and published with l",
+      "source": "CSS Tricks",
+      "category": "Frontend"
     }
   ]
 }
