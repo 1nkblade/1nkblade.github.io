@@ -1,253 +1,177 @@
 {
-  "generatedAt": "2026-12-16T21:04:51.468Z",
+  "generatedAt": "2026-12-17T05:53:37.693Z",
   "sourceCount": 4,
-  "successCount": 3,
+  "successCount": 2,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "CSS Tricks",
+      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "I hid 4 bugs in 15 lines and asked Codex to review them",
-      "link": "https://dev.to/dukeonai/i-hid-4-bugs-in-15-lines-and-asked-codex-to-review-them-5488",
-      "pubDate": "2026-12-16T21:00:21.000Z",
-      "description": "<p>Code review is built into Codex. It reads a change before you merge it and lists what could break, ranked by priority. I tested it on a small change with four bugs I planted.</p> <h2> Three ways in </h2> <ul> <li>The Code Review tab in the Codex app.- The /review command in the app or the CLI, on",
+      "title": "Your declarativeNetRequest rule matched. Your stats still said \"unknown\".",
+      "link": "https://dev.to/alapha888/your-declarativenetrequest-rule-matched-your-stats-still-said-unknown-1ddo",
+      "pubDate": "2026-12-17T05:50:22.000Z",
+      "description": "<p>A site blocker extension has a simple loop: match a URL, redirect to a block page, count the block. I shipped that loop and the stats page still showed a bucket called <code>unknown</code>.</p> <p>The bug was a port.</p> <h2> Two rules, two different hosts </h2> <p>The extension has two rule type",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Building a Zero-Dependency Rust &amp; WASM Schematron Bytecode VM (and Finding Silent Bugs in Official EU Standards)",
-      "link": "https://dev.to/cannmatik/building-a-zero-dependency-rust-wasm-schematron-bytecode-vm-and-finding-silent-bugs-in-official-51jn",
-      "pubDate": "2026-12-16T20:59:30.000Z",
-      "description": "<p>If you work on European or international e-invoicing (EN 16931, Peppol BIS 3.0/3.1, German XRechnung, French Factur-X, UAE PINT-AE), you eventually run into an awkward infrastructure gap.</p> <p>Modern statutory mandates require <strong>W3C XSD 1.0</strong> plus <strong>ISO Schematron (<code>quer",
+      "title": "Magento 2 robots.txt for AI Bots: 5 Options Compared",
+      "link": "https://dev.to/angeo/magento-2-robotstxt-for-ai-bots-5-options-compared-15e7",
+      "pubDate": "2026-12-17T05:49:24.000Z",
+      "description": "<p>Magento's built-in robots.txt setting is enough for a few manual rules. For AI bots you usually want more: per-bot rules that stay current, content signals, and no risk of overwriting your SEO rules. A free module or Cloudflare gives you that. Remember that robots.txt is a request, not a lock.</p",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Cache Stampedes: Why One Expired Key Can Take Down Your Database, and Four Fixes You Can Test",
-      "link": "https://dev.to/devrim_ozcay_77596289f06b/cache-stampedes-why-one-expired-key-can-take-down-your-database-and-four-fixes-you-can-test-50dn",
-      "pubDate": "2026-12-16T20:59:17.000Z",
-      "description": "<p>A cache hit ratio of 99% sounds like the database is safe. It is safe right up to the moment one popular key expires, and every request that was being served from memory turns into a query at the same instant.</p> <p>That is a cache stampede (also called a thundering herd or dog-piling). Nothing ",
+      "title": "Client-Side Markdown + LaTeX to Print-Ready PDF: Native MathML and Lossless FlateDecode Without Headless Chrome",
+      "link": "https://dev.to/nextcy/client-side-markdown-latex-to-print-ready-pdf-native-mathml-and-lossless-flatedecode-without-436m",
+      "pubDate": "2026-12-17T05:49:00.000Z",
+      "description": "<p>If you want to turn a technical Markdown document—complete with GitHub-flavored tables, Obsidian-style <code>[!NOTE]</code> callouts, fenced syntax-highlighted code blocks, and <code>$E = mc^2$</code> LaTeX equations—into a clean PDF, the standard architecture spins up <strong>Puppeteer / Playwri",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "OpenCode – Degraded Performance",
-      "link": "https://opencode.ai/status/",
-      "pubDate": "2026-12-16T20:58:30.000Z",
-      "description": "Article URL: https://opencode.ai/status/ Comments URL: https://news.ycombinator.com/item?id=50926021 Points: 3 # Comments: 0",
+      "title": "AI Broke Into 81 Government Servers in 13 Hours",
+      "link": "https://dev.to/max_quimby/ai-broke-into-81-government-servers-in-13-hours-12o5",
+      "pubDate": "2026-12-17T05:48:51.000Z",
+      "description": "<p>On December 9, 2026, an AI-assisted attacker began planting backdoors across U.S. government infrastructure. Within 13 hours, <a href=\"https://www.esecurityplanet.com/threats/news-nemesiis-us-government-server-backdoors/\" rel=\"noopener noreferrer\">Infrawatch reported</a> working web shells on 81 ",
+      "source": "Dev.to Feed",
+      "category": "Development"
+    },
+    {
+      "title": "5 Ways to List Preview Database Branches and Reconcile Open Pull Requests (Safely)",
+      "link": "https://dev.to/barnabyvance6852/5-ways-to-list-preview-database-branches-and-reconcile-open-pull-requests-safely-3n",
+      "pubDate": "2026-12-17T05:48:50.000Z",
+      "description": "<p>Short answer: use the least complex control plane that can list every preview branch, match each branch to an open pull request, and refuse deletion when that match is uncertain. For the API path in this article, that means calling <code>GET /v1/db/branch/list</code>, validating the returned <cod",
+      "source": "Dev.to Feed",
+      "category": "Development"
+    },
+    {
+      "title": "A free, self-hosted Postman alternative for your team in 5 minutes",
+      "link": "https://dev.to/njmsaikat/a-free-self-hosted-postman-alternative-for-your-team-in-5-minutes-hob",
+      "pubDate": "2026-12-17T05:48:15.000Z",
+      "description": "<p>Sharing API collections with a team usually means one thing: everyone makes an account in somebody's cloud. That is fine until it costs money per seat, or until your API lives on a private network the cloud cannot reach.</p> <p>Here is another way. In about five minutes you can run your own team ",
+      "source": "Dev.to Feed",
+      "category": "Development"
+    },
+    {
+      "title": "AWS previews Greenlight rules and IAM identities for agents",
+      "link": "https://dev.to/mikefluff/aws-previews-greenlight-rules-and-iam-identities-for-agents-3ol4",
+      "pubDate": "2026-12-17T05:48:11.000Z",
+      "description": "<p>AWS has described two new services in preview, AWS Greenlight and AWS IAM for agents, in a post on the <a href=\"https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/\" rel=\"noopener noreferrer\">AWS Machine Learning Blog</a>. Both belong to what the ",
+      "source": "Dev.to Feed",
+      "category": "Development"
+    },
+    {
+      "title": "Consumer Lag, Backpressure and KEDA Autoscaling",
+      "link": "https://dev.to/aloknecessary/consumer-lag-backpressure-and-keda-autoscaling-f9m",
+      "pubDate": "2026-12-17T05:47:54.000Z",
+      "description": "<p>The queue held forty thousand messages. The Kubernetes dashboard showed the workers at 12% CPU. The Horizontal Pod Autoscaler did exactly what it was told — CPU was low, so no scaling happened. The workers were not busy computing. They were waiting on a payment gateway, sitting idle for most of e",
+      "source": "Dev.to Feed",
+      "category": "Development"
+    },
+    {
+      "title": "GraphQL security: one endpoint, every object behind it",
+      "link": "https://dev.to/hackbox/graphql-security-one-endpoint-every-object-behind-it-8gg",
+      "pubDate": "2026-12-17T05:47:27.000Z",
+      "description": "<p>A mobile client added one line to its invoice screen: a link to download the PDF. The query behind it asked for the invoice by node id. Someone changed a few characters in that id and received another company's invoice. The list query never showed it, because the list filter checked the tenant. T",
+      "source": "Dev.to Feed",
+      "category": "Development"
+    },
+    {
+      "title": "Durable Workflows With Temporal: Replacing Fragile Cron Chains in Order Processing",
+      "link": "https://dev.to/parallaxis_innovatio/durable-workflows-with-temporal-replacing-fragile-cron-chains-in-order-processing-21kg",
+      "pubDate": "2026-12-17T05:47:07.000Z",
+      "description": "<p><strong>Introduction</strong><br> Many B2B order pipelines grow the same way. A cron job picks up new orders every five minutes and reserves stock. Another job creates invoices for reserved orders. A third book shipment. Each job reads and writes a status column. When one step fails halfway, the ",
+      "source": "Dev.to Feed",
+      "category": "Development"
+    },
+    {
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "pubDate": "2026-12-17T04:20:49.000Z",
+      "description": "Article URL: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/ Comments URL: https://news.ycombinator.com/item?id=50930674 Points: 56 # Comments: 37",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Designing crops for one portrait, a frame and a lock screen",
-      "link": "https://dev.to/juliam2026/designing-crops-for-one-portrait-a-frame-and-a-lock-screen-3p3f",
-      "pubDate": "2026-12-16T20:57:21.000Z",
-      "description": "<p>Take a single <a href=\"https://pet-portrait.app/\" rel=\"noopener noreferrer\">pet portrait</a> and try to fit it into a square avatar, a tall lock screen and a frame with a mat. You can get three perfectly centered faces and still lose an ear, hide a signature and put a clock across both eyes. The ",
-      "source": "Dev.to Feed",
-      "category": "Development"
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "pubDate": "2026-12-17T01:49:38.000Z",
+      "description": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 48 # Comments: 7",
+      "source": "Hacker News",
+      "category": "Tech News"
     },
     {
-      "title": "How to Extract YouTube Video Transcripts with Python and the Supadata API",
-      "link": "https://dev.to/mateus_0f77a53acc36b622fd/how-to-extract-youtube-video-transcripts-with-python-and-the-supadata-api-2b13",
-      "pubDate": "2026-12-16T20:56:50.000Z",
-      "description": "<p><em>Disclosure: this post contains a referral link to Supadata. If you sign up through it, I may receive usage credits at no extra cost to you.</em></p> <p>Video transcripts are useful for a lot of things: summarizing a lecture, indexing content for search, feeding an AI model, or simply reading ",
-      "source": "Dev.to Feed",
-      "category": "Development"
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "pubDate": "2026-12-17T01:12:08.000Z",
+      "description": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 112 # Comments: 13",
+      "source": "Hacker News",
+      "category": "Tech News"
     },
     {
-      "title": "CVE-2026-131525 Detection Planning: What Logs and Configuration Reviews Can Establish",
-      "link": "https://dev.to/sorrelthorncroft/cve-2026-131525-detection-planning-what-logs-and-configuration-reviews-can-establish-54mh",
-      "pubDate": "2026-12-16T20:55:53.000Z",
-      "description": "<h1> CVE-2026-131525 Detection Planning: What Logs and Configuration Reviews Can Establish </h1> <p>CVE-2026-131525 is an authentication bypass in Cisco ASA and FTD SSL VPN services. Detection planning should separate confirmed configuration facts from VPN-activity inferences because Cisco has publi",
-      "source": "Dev.to Feed",
-      "category": "Development"
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "pubDate": "2026-12-17T00:04:32.000Z",
+      "description": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 259 # Comments: 89",
+      "source": "Hacker News",
+      "category": "Tech News"
     },
     {
-      "title": "The 90-minute weekly publishing ritual (and why content calendars fail)",
-      "link": "https://dev.to/cleverassets/the-90-minute-weekly-publishing-ritual-and-why-content-calendars-fail-4occ",
-      "pubDate": "2026-12-16T20:54:00.000Z",
-      "description": "<p>A content calendar is a promise you make to a future version of yourself, and the future version is busy.</p> <p>This is why the calendar does not fail at the \"writing\" step. It fails at the handover: Sunday-night-you knows exactly what Tuesday-morning-you intended to write, and Tuesday-morning-y",
-      "source": "Dev.to Feed",
-      "category": "Development"
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "pubDate": "2026-12-16T23:45:36.000Z",
+      "description": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 63 # Comments: 6",
+      "source": "Hacker News",
+      "category": "Tech News"
     },
     {
-      "title": "Give your AI agent its own email address in one API call (MCP + webhook)",
-      "link": "https://dev.to/tellmyai/give-your-ai-agent-its-own-email-address-in-one-api-call-mcp-webhook-2nl6",
-      "pubDate": "2026-12-16T20:52:19.000Z",
-      "description": "<p>Disclosure: we built TellMyAI, the service used in this guide.</p> <p>If your agent needs to read quotes, invoices or contracts, giving it OAuth access to your Gmail or Outlook gives it access to everything in that mailbox. Another pattern is to give the agent its own address and forward only wha",
-      "source": "Dev.to Feed",
-      "category": "Development"
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "pubDate": "2026-12-16T23:44:46.000Z",
+      "description": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever",
+      "source": "Hacker News",
+      "category": "Tech News"
     },
     {
-      "title": "Rancher-managed K3s and RKE2 nodes near the documented minimum: about four fifths of the memory gone before my workloads (lab numbers)",
-      "link": "https://dev.to/vestival/rancher-managed-k3s-and-rke2-nodes-near-the-documented-minimum-about-four-fifths-of-the-memory-1mhb",
-      "pubDate": "2026-12-16T20:51:36.000Z",
-      "description": "<p>I built two single-node clusters for a K3s versus RKE2 comparison: same Kubernetes patch (v1.36.4), same OS (openSUSE Leap 16.0), both provisioned and managed by Rancher v2.15.2 (biased, I work at SUSE). Each node sat near its distribution's documented minimum (2 CPU and 2 GB for a K3s server, 4 ",
-      "source": "Dev.to Feed",
-      "category": "Development"
+      "title": "I don't want your goddamn Claude output",
+      "link": "https://news.ycombinator.com/item?id=50927814",
+      "pubDate": "2026-12-16T23:28:40.000Z",
+      "description": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude ",
+      "source": "Hacker News",
+      "category": "Tech News"
     },
     {
-      "title": "Securing LLM Workflows: An Intent Guard Against Off-Topic, Malicious and SQL-Injection Inputs",
-      "link": "https://dev.to/omaranajar/securing-llm-workflows-an-intent-guard-against-off-topic-malicious-and-sql-injection-inputs-5cf3",
-      "pubDate": "2026-12-16T20:51:07.000Z",
-      "description": "<p>In the <a href=\"https://dev.to/omaranajar/how-i-built-a-bilingual-nl-to-sql-assistant-in-n8n-orchestrator-sub-agents-758\">previous post</a>, I built an assistant that turns plain-language questions into SQL. The moment it worked, a new question came up:</p> <p><strong>What happens when someone ty",
-      "source": "Dev.to Feed",
-      "category": "Development"
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "link": "https://wisdomtable.ai/",
+      "pubDate": "2026-12-16T23:02:25.000Z",
+      "description": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude.The idea ",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "pubDate": "2026-12-16T22:05:48.000Z",
+      "description": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 254 # Comments: 30",
+      "source": "Hacker News",
+      "category": "Tech News"
     },
     {
       "title": "Muse Ember 1.1",
       "link": "https://dev.meta.ai/models/muse-ember",
       "pubDate": "2026-12-16T20:31:53.000Z",
-      "description": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 10 # Comments: 3",
+      "description": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 163 # Comments: 70",
       "source": "Hacker News",
       "category": "Tech News"
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "pubDate": "2026-12-16T20:07:25.000Z",
-      "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 69 # Comments: 13",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Own Your Phone Initiative",
-      "link": "https://www.ownyourphone.org/",
-      "pubDate": "2026-12-16T19:58:25.000Z",
-      "description": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 116 # Comments: 25",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Xorg-Server 26.1.0",
-      "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "pubDate": "2026-12-16T19:55:58.000Z",
-      "description": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 31 # Comments: 2",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Missouri governor declares state of emergency over escalating cyber threats",
-      "link": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
-      "pubDate": "2026-12-16T19:22:42.000Z",
-      "description": "Article URL: https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further Comments URL: https://news.ycombinator.com/item?id=50924605 Points: 83 # Comments: 44",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "pubDate": "2026-12-16T19:19:40.000Z",
-      "description": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 125 # Comments: 29",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "pubDate": "2026-12-16T19:15:05.000Z",
-      "description": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 65 # Comments: 16",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Show HN: A relief map you can pour water on",
-      "link": "https://tactile.earth/cloudburst/",
-      "pubDate": "2026-12-16T19:01:09.000Z",
-      "description": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM Comments URL: https://news.ycombinator.com/item?id=50924255 Points: 31 # Comments: 7",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "The End of Anna's Archive",
-      "link": "https://annas-archive.gl/",
-      "pubDate": "2026-12-16T18:58:40.000Z",
-      "description": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 1072 # Comments: 252",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "pubDate": "2026-12-16T15:12:41.000Z",
-      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "pubDate": "2026-12-15T14:50:05.000Z",
-      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "pubDate": "2026-12-14T14:48:55.000Z",
-      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "pubDate": "2026-12-11T14:41:32.000Z",
-      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "::highlight()",
-      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
-      "pubDate": "2026-12-10T15:11:28.000Z",
-      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "7 CSS Features I Use For Writing Concise Code",
-      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
-      "pubDate": "2026-12-09T15:05:36.000Z",
-      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "What’s !important Newsletter #23",
-      "link": "https://css-tricks.com/newsletter/whats-important-23/",
-      "pubDate": "2026-12-08T14:45:43.000Z",
-      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Let’s Create random() CSS Shapes",
-      "link": "https://css-tricks.com/random-css-shapes/",
-      "pubDate": "2026-12-07T15:08:32.000Z",
-      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Strings in text-overflow: A Win for Truncated Text!",
-      "link": "https://css-tricks.com/css-text-overflow-strings/",
-      "pubDate": "2026-12-04T14:58:11.000Z",
-      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "translate3d()",
-      "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
-      "pubDate": "2026-12-03T16:26:16.000Z",
-      "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
     }
   ]
 }
