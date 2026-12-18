@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:25:07.164Z",
+  "generatedAt": "2026-12-18T12:47:38.467Z",
   "sourceCount": 4,
   "successCount": 3,
   "errors": [
@@ -10,162 +10,162 @@
   ],
   "items": [
     {
-      "title": "What MCP Tools Does a Digital Employee Need?",
-      "link": "https://dev.to/joinwell52/what-mcp-tools-does-a-digital-employee-need-3868",
-      "pubDate": "2026-12-18T05:17:57.000Z",
-      "description": "<p><em>Starting with a Windows workstation: how AI can use the software a company already has</em></p> <p>Give a new colleague a Windows computer and the right accounts, and they can look up an order in business software or find a contract in a shared folder. A digital employee may explain every ste",
+      "title": "Power BI on 182 million rows in ClickHouse: Import vs DirectQuery vs eMondrian live, benchmarked",
+      "link": "https://dev.to/sergeisemenkov/power-bi-on-182-million-rows-in-clickhouse-import-vs-directquery-vs-emondrian-live-benchmarked-1lno",
+      "pubDate": "2026-12-18T12:46:30.000Z",
+      "description": "<p><strong>How should a Power BI report work with a large ClickHouse table?</strong> Power BI gives three options:</p> <ul> <li> <strong>Import</strong> copies the data into the Power BI model.</li> <li> <strong>DirectQuery</strong> turns each visual into SQL against ClickHouse.</li> <li> <strong>A ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "I Traced My Subscription Audit Agent—and Found Two Failures the Final Report Could Hide",
-      "link": "https://dev.to/miao_ai_builder/i-traced-my-subscription-audit-agent-and-found-two-failures-the-final-report-could-hide-57ki",
-      "pubDate": "2026-12-18T05:17:34.000Z",
-      "description": "<h2> What I Built </h2> <p><strong>Subscription Sentinel</strong> audits a subscription CSV and produces an evidence-backed review report. It normalizes weekly, monthly, quarterly and annual prices, groups totals by currency, and flags two kinds of candidates for human review:</p> <ul> <li>non-essen",
+      "title": "RCA-KIT",
+      "link": "https://dev.to/s_yogeswaran/rca-kit-27f9",
+      "pubDate": "2026-12-18T12:45:23.000Z",
+      "description": "<h1> I Built an AI Agent Workflow for Spring Boot Production Debugging — Here's What I Learned </h1> <p>Production bugs are rarely as simple as finding an error message and changing a line of code.</p> <p>When something goes wrong in a production application, developers need to understand the issue,",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "copilot can click the app it broke now, screenshots are receipts",
-      "link": "https://dev.to/juniorsir/copilot-can-click-the-app-it-broke-now-screenshots-are-receipts-56i7",
-      "pubDate": "2026-12-18T05:17:09.000Z",
-      "description": "<p>this is the part of coding agents i actually wanted tbh. github added computer use to copilot cloud sessions on dec 16, so it can run, test and debug the app in a cloud sandbox and share screenshots and videos of what happened.</p> <p>an agent that can click the app it broke changes debugging for",
+      "title": "A valid LDraw file is not a valid LEGO set: what the Mistral 5 benchmark revealed",
+      "link": "https://dev.to/resk/a-valid-ldraw-file-is-not-a-valid-lego-set-what-the-mistral-5-benchmark-revealed-334l",
+      "pubDate": "2026-12-18T12:45:20.000Z",
+      "description": "<p>A model can produce an LDraw file that parses and still build something that is not a valid LEGO set. That gap is the interesting part of a construction benchmark.</p> <p>We just ran the latest Mistral models on LFORLA's LEGO Set Build benchmark. Mistral 5 Flash scored 98.7, Mistral Large 4.0 sco",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "PostGIS ST_Intersects vs ST_Contains vs ST_Within vs ST_Touches: a Truth Table and 1.1M Real Points",
-      "link": "https://dev.to/geoapihub/postgis-stintersects-vs-stcontains-vs-stwithin-vs-sttouches-a-truth-table-and-11m-real-points-3h3d",
-      "pubDate": "2026-12-18T05:17:05.000Z",
-      "description": "<p>Two squares share one edge. Do they intersect? <strong>Yes.</strong> Do they touch? <strong>Yes.</strong> Do they overlap? <strong>No.</strong> Does one contain the other? <strong>No.</strong></p> <p>Four PostGIS functions, four different answers, for the same two shapes. This post is the written",
+      "title": "The second project: what Muninn taught me, applied to a family recipe book",
+      "link": "https://dev.to/wpcortes75/the-second-project-what-muninn-taught-me-applied-to-a-family-recipe-book-1gl",
+      "pubDate": "2026-12-18T12:45:05.000Z",
+      "description": "<p><em>Same stack, same AI pair programmer, a much shorter path from PRD to production. Here is what changed in the process, and what did not.</em></p> <h2> Introduction </h2> <p>In the <a href=\"https://dev.to/wpcortes75/building-muninn-one-memory-for-every-ai-app-you-use-17oo\">first article</a> of ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Cloud API or on-premises? A practical checklist before you pick a WhatsApp provider",
-      "link": "https://dev.to/mohamedfares/cloud-api-or-on-premises-a-practical-checklist-before-you-pick-a-whatsapp-provider-ii3",
-      "pubDate": "2026-12-18T05:16:56.000Z",
-      "description": "<p>Every team that decides to send WhatsApp messages from its own systems ends up in the same conversation: do we go with Meta's Cloud API directly, or with a provider that runs the infrastructure for us?</p> <p>The honest answer is that the choice is less about features and more about who owns thre",
+      "title": "What I'd tell anyone building a recovery vault on Solana",
+      "link": "https://dev.to/jrdbacosta/what-id-tell-anyone-building-a-recovery-vault-on-solana-akh",
+      "pubDate": "2026-12-18T12:44:41.000Z",
+      "description": "<p>I'm João Costa (<a href=\"https://x.com/jrdbacosta\" rel=\"noopener noreferrer\">@jrdbacosta</a>), and I built DeadBolt solo. It's an open-source, non-custodial recovery and panic vault on Solana. It is live on devnet, not mainnet.</p> <p>If you're about to build something like it, this is what I'd t",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Self-hosted PaaS in 2026: Coolify vs Dokploy vs CapRover vs Dokku vs Kamal (and Shipsho)",
-      "link": "https://dev.to/shipsho/self-hosted-paas-in-2026-coolify-vs-dokploy-vs-caprover-vs-dokku-vs-kamal-and-shipsho-pp4",
-      "pubDate": "2026-12-18T05:16:40.000Z",
-      "description": "<p><em>Disclosure: I work on Shipsho, one of the six tools below. I've tried to describe the other five as their own sites and repositories do, with links, and to say where each one is the better pick. Facts checked on 18 December 2026.</em></p> <p>If you rent a VPS from Hetzner, DigitalOcean or any",
+      "title": "How to make your Shopify store readable by AI shopping assistants",
+      "link": "https://dev.to/zorquo/how-to-make-your-shopify-store-readable-by-ai-shopping-assistants-502e",
+      "pubDate": "2026-12-18T12:44:40.000Z",
+      "description": "<p>AI assistants such as ChatGPT, Perplexity, Copilot and Google's AI results are increasingly used to find and compare products. They don't browse a store the way a person does. They work from the data a store publishes: identifiers, prices, availability, brand, shipping and returns, and the text o",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "ASUS GPU Tweak III Exposed a Command-Injection Path Through a Local HTTP Service",
-      "link": "https://dev.to/ioneyrezende/asus-gpu-tweak-iii-exposed-a-command-injection-path-through-a-local-http-service-2287",
-      "pubDate": "2026-12-18T05:16:16.000Z",
-      "description": "<h1> ASUS GPU Tweak III Exposed a Command-Injection Path Through a Local HTTP Service </h1> <p>ASUS GPU Tweak III is a desktop utility used to tune graphics-card clocks, voltages, fans, and profiles. CVE-2026-114203 describes an operating-system command injection in that product: a crafted request t",
+      "title": "We benchmarked Mistral 5 Flash and 5 Nano on LEGO Set Build: scores, builds and failures",
+      "link": "https://dev.to/resk/we-benchmarked-mistral-5-flash-and-5-nano-on-lego-set-build-scores-builds-and-failures-4hmc",
+      "pubDate": "2026-12-18T12:44:29.000Z",
+      "description": "<p>Mistral released Mistral 5 Flash and Mistral 5 Nano as previews on 17 December 2026. We put the new models, along with Mistral Large 4.0, Mistral Small 2603 and Magistral Medium, through LFORLA's LEGO Set Build benchmark.</p> <p>All five ran the same 8 written briefs, used the same closed catalog",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Convert a String to JSON in Java - Jackson 2 vs Jackson 3 vs Gson vs org.json (7 Differences I Tested)",
-      "link": "https://dev.to/mariabk003ms/convert-a-string-to-json-in-java-jackson-2-vs-jackson-3-vs-gson-vs-orgjson-7-differences-i-1i16",
-      "pubDate": "2026-12-18T05:15:20.000Z",
-      "description": "<p>Java has no built-in JSON parser, so \"convert a string to JSON\" always means picking a library. For a normal string, the four common choices all work:<br> </p> <div class=\"highlight js-code-highlight\"> <pre class=\"highlight java\"><code><span class=\"kt\">String</span> <span class=\"n\">text</span> <s",
+      "title": "Azure Weekly: HorizonDB Goes GA and Storage Gets Agent-Ready",
+      "link": "https://dev.to/htekdev/azure-weekly-horizondb-goes-ga-and-storage-gets-agent-ready-2fdn",
+      "pubDate": "2026-12-18T12:44:27.000Z",
+      "description": "<p>Microsoft just put vector search, embeddings, and LLM calls <em>inside</em> a PostgreSQL engine and called it generally available. Pair that with a storage overhaul aimed squarely at agents, and this week's theme is clear: Azure is rebuilding its data layer around AI workloads, not bolting AI ont",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "12V/24V Dash Cam Hardwire Kit Low-Voltage Cutoff Engineering for Commercial Fleets",
-      "link": "https://dev.to/dingweifeng_oem/12v24v-dash-cam-hardwire-kit-low-voltage-cutoff-engineering-for-commercial-fleets-5bh5",
-      "pubDate": "2026-12-18T05:14:45.000Z",
-      "description": "<p>When commercial fleet operators, private-label automotive brands, or vehicle upfitters deploy parking-mode dash cameras at scale, the most frequent field complaint is rarely video resolution—it is a drained starter battery after an overnight or weekend park.</p> <p>Whether a vehicle runs on a <st",
+      "title": "CVE-2026-128988: falha crítica no escape de comandos do PHP exige condições específicas",
+      "link": "https://dev.to/guiadeti/cve-2026-128988-falha-critica-no-escape-de-comandos-do-php-exige-condicoes-especificas-1oc6",
+      "pubDate": "2026-12-18T12:44:07.000Z",
+      "description": "<h2> Falha crítica no escape de comandos do PHP </h2> <p>A CVE-2026-128988 é uma falha crítica no mecanismo de escape de comandos do PHP, publicada em 17 de dezembro de 2026 e classificada com pontuação 9,2 na escala CVSS 4.0. O alerta também é identificado como GHSA-8w5p-3fr7-83xp, e o código afeta",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "My agent fixed the pagoda, then undid its own fix. One Sentry span showed why.",
-      "link": "https://dev.to/dng_nguyn/my-agent-fixed-the-pagoda-then-undid-its-own-fix-one-sentry-span-showed-why-3711",
-      "pubDate": "2026-12-18T05:14:43.000Z",
-      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/sentry-2026-12-02\">Sentry Agent Tracing Challenge</a></em></p> <p><a href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.",
+      "title": "Why a 500 MB audio file can need 12 GB in a browser",
+      "link": "https://dev.to/audioeditdesk/why-a-500-mb-audio-file-can-need-12-gb-in-a-browser-2c2b",
+      "pubDate": "2026-12-18T12:43:52.000Z",
+      "description": "<p>You want the last 20 seconds of a long interview. The file picker accepts the MP3, the tab starts drawing a waveform, and the editor runs out of memory before you can move the playhead. Where did the memory go?</p> <p>Start with a much smaller file. An hour of stereo MP3 at 128 kbps takes about <",
       "source": "Dev.to Feed",
       "category": "Development"
+    },
+    {
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "pubDate": "2026-12-18T12:01:11.000Z",
+      "description": "Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "pubDate": "2026-12-18T11:30:32.000Z",
+      "description": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 119 # Comments: 71",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "link": "https://www.fredrin.com",
+      "pubDate": "2026-12-18T08:48:20.000Z",
+      "description": "Article URL: https://www.fredrin.com Comments URL: https://news.ycombinator.com/item?id=50948678 Points: 27 # Comments: 18",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "pubDate": "2026-12-18T08:44:07.000Z",
+      "description": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 143 # Comments: 47",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "link": "https://github.com/jonathanmuller/NoModem",
+      "pubDate": "2026-12-18T05:40:48.000Z",
+      "description": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 334 # Comments: 88",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "link": "https://github.com/web-casa/divemakeup",
+      "pubDate": "2026-12-18T05:30:04.000Z",
+      "description": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 155 # Comments: 74",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "link": "https://meet.hn",
+      "pubDate": "2026-12-18T04:55:30.000Z",
+      "description": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 511 # Comments: 178",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "link": "https://www.gr.inc/releases/relic",
+      "pubDate": "2026-12-18T04:32:10.000Z",
+      "description": "Article URL: https://www.gr.inc/releases/relic Comments URL: https://news.ycombinator.com/item?id=50946994 Points: 73 # Comments: 30",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "My first hardware project in Shenzhen",
+      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "pubDate": "2026-12-18T03:26:32.000Z",
+      "description": "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 122 # Comments: 56",
+      "source": "Hacker News",
+      "category": "Tech News"
     },
     {
       "title": "Formally Verifying Signal's Security at the Machine-Code Level",
       "link": "https://arxiv.org/abs/2612.26424",
       "pubDate": "2026-12-18T02:53:49.000Z",
-      "description": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 29 # Comments: 3",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "GCC, Clang and Rust string sorting is quadratically slow",
-      "link": "https://github.com/tczajka/slow-sort",
-      "pubDate": "2026-12-18T02:14:33.000Z",
-      "description": "Article URL: https://github.com/tczajka/slow-sort Comments URL: https://news.ycombinator.com/item?id=50946046 Points: 15 # Comments: 6",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Mathocalypse Tracker",
-      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "pubDate": "2026-12-18T00:33:39.000Z",
-      "description": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 102 # Comments: 83",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "link": "https://www.pi.website/blog/pi1",
-      "pubDate": "2026-12-18T00:32:18.000Z",
-      "description": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 74 # Comments: 19",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "link": "https://github.com/FedNazar/KittenRed",
-      "pubDate": "2026-12-17T22:46:15.000Z",
-      "description": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 62 # Comments: 16",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "link": "https://www.workatastartup.com/jobs/131519",
-      "pubDate": "2026-12-17T21:00:10.000Z",
-      "description": "Article URL: https://www.workatastartup.com/jobs/131519 Comments URL: https://news.ycombinator.com/item?id=50942629 Points: 0 # Comments: 0",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "pubDate": "2026-12-17T20:44:55.000Z",
-      "description": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 318 # Comments: 93",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "link": "https://blog.magnolia-ca.eu/hello/",
-      "pubDate": "2026-12-17T20:30:57.000Z",
-      "description": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 222 # Comments: 33",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "link": "https://whiteboard.build/",
-      "pubDate": "2026-12-17T19:35:30.000Z",
-      "description": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Mojo v1.3.0",
-      "link": "https://mojolang.org/releases/v1.3.0/",
-      "pubDate": "2026-12-17T19:02:31.000Z",
-      "description": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 124 # Comments: 44",
+      "description": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 128 # Comments: 27",
       "source": "Hacker News",
       "category": "Tech News"
     },
