@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:10:21.179Z",
+  "generatedAt": "2026-12-19T17:06:32.346Z",
   "sourceCount": 4,
   "successCount": 3,
   "errors": [
@@ -10,84 +10,148 @@
   ],
   "items": [
     {
-      "title": "We Price the One-Time Purchase at 1.2 to 2.5 Times the Annual Subscription",
-      "link": "https://dev.to/sidegiants/we-price-the-one-time-purchase-at-12-to-25-times-the-annual-subscription-57ok",
-      "pubDate": "2026-12-19T12:05:15.000Z",
-      "description": "<p>For a utility app built by one person, a fairly safe setup is to show a subscription and a one-time purchase side by side. The subscription price acts as the anchor that makes the one-time purchase look like a good deal, and most buyers end up taking the one-time option. Set the one-time price be",
+      "title": "Two Different ệ's: Unicode Normalization in Vietnamese Slugs and Search",
+      "link": "https://dev.to/jadeitevn/two-different-es-unicode-normalization-in-vietnamese-slugs-and-search-2a5",
+      "pubDate": "2026-12-19T17:03:26.000Z",
+      "description": "<p>A product was listed as \"Ngọc Phỉ Thúy\" and a customer searched for \"ngọc phỉ thúy\". The database contained the first string, the query was the second, and the search returned nothing. Both strings look identical on screen. They were not the same bytes: one was composed, the other was decomposed,",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Constrained Decoding for LLMs: Valid JSON Is Not Correct JSON",
-      "link": "https://dev.to/aiexplore369zoho/constrained-decoding-for-llms-valid-json-is-not-correct-json-3kph",
-      "pubDate": "2026-12-19T12:05:02.000Z",
-      "description": "<blockquote> <p><strong>TL;DR —</strong> Grammar-constrained decoding makes LLM output syntactically valid by masking illegal tokens at every step. That removes parse errors but not wrong answers, and it can distort the model's distribution. Treat the schema as part of the prompt, and keep semantic ",
+      "title": "Volumetric Weight Ate the Margin: Computing Chargeable Weight Before Courier APIs Quote",
+      "link": "https://dev.to/jadeitesourcing/volumetric-weight-ate-the-margin-computing-chargeable-weight-before-courier-apis-quote-33mm",
+      "pubDate": "2026-12-19T17:03:23.000Z",
+      "description": "<p>A 320-gram jadeite bangle left the workshop in a box that measured 26 × 20 × 9 cm. The courier's API returned a quote for a 1.9-kilogram parcel. The parcel weighed a third of a kilogram, the courier was not wrong, and the shipping line in the invoice was three times what the margin had planned fo",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "The quiet ones are the ones that bite — silent retries with no terminal state",
-      "link": "https://dev.to/imapphelp/the-quiet-ones-are-the-ones-that-bite-silent-retries-with-no-terminal-state-2aok",
-      "pubDate": "2026-12-19T12:04:57.000Z",
-      "description": "<p>I had a background retry loop that was supposed to flush failed jobs on a five-minute cadence. It worked beautifully on day one. By week three I noticed the dead-letter count was growing but the retry count never matched — roughly 0.6 retries per failed job, not the 3 I configured. The loop was s",
+      "title": "Your CDN Is Still Serving Yesterday's Price: Cache-Control, ETags and the Stale-While-Revalidate Trap",
+      "link": "https://dev.to/jadeitenotes/your-cdn-is-still-serving-yesterdays-price-cache-control-etags-and-the-stale-while-revalidate-3epn",
+      "pubDate": "2026-12-19T17:03:20.000Z",
+      "description": "<p>A buyer messaged us a screenshot of a bangle page with a price that had been wrong for nine hours. The catalogue database said one number. The page said another. The origin server, hit directly, said the right number. The edge, hit from the buyer's city, said the old one — and it would keep sayin",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Does Block Puzzle Torture Have an Ending? Inside Levels 1–18, Bin Mode, and the Endless Loop",
-      "link": "https://dev.to/nitortian/does-block-puzzle-torture-have-an-ending-inside-levels-1-18-bin-mode-and-the-endless-loop-25n2",
-      "pubDate": "2026-12-19T12:04:24.000Z",
-      "description": "<p>If you have seen viral clips of expressive clay-like puzzle blocks panicking when a pair of scissors approaches them, you have probably come across <strong>Block Puzzle</strong> by Hyeomgyu Arcade — widely known online as <a href=\"https://puzzleblocktorturegame.com/\" rel=\"noopener noreferrer\">Puz",
+      "title": "Why local-first PDF tools are a better default for small document jobs",
+      "link": "https://dev.to/amir_ali/why-local-first-pdf-tools-are-a-better-default-for-small-document-jobs-5ea",
+      "pubDate": "2026-12-19T17:02:52.000Z",
+      "description": "<p>A surprising number of document tasks are tiny: merge two PDFs, rotate a scanned page, remove a blank sheet, or shrink a file so an upload form accepts it. Yet the usual workflow often asks us to create an account, upload the document to a server, wait for processing, and then download a copy of ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Hibr: like Ollama, but for OCR – local, multi-engine optical character recognition",
-      "link": "https://dev.to/alaae_eldeen/hibr-like-ollama-but-for-ocr-local-multi-engine-optical-character-recognition-19jo",
-      "pubDate": "2026-12-19T12:04:04.000Z",
-      "description": "<p>Every time I needed OCR, I lost a day before reading a single page.</p> <p>Tesseract has one install and one output format. PaddleOCR has another. EasyOCR, Surya and docTR each want their own<br> dependencies, and some of them fight each other. The newest and best OCR models (GLM-OCR, DeepSeek-OC",
+      "title": "I built a self-hosted photo booth for weddings — here's what breaks at 2 AM on weak 4G",
+      "link": "https://dev.to/achedon12/i-built-a-self-hosted-photo-booth-for-weddings-heres-what-breaks-at-2-am-on-weak-4g-4dfo",
+      "pubDate": "2026-12-19T17:02:45.000Z",
+      "description": "<p>At a wedding, the best photos end up scattered across a hundred phones and never get shared. Guests text them to each other, they get buried in group chats, and half the album is missing. Paid services solve this — by charging per event and keeping your photos (often including photos of children)",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "I Am the API Between My Agent and Yours",
-      "link": "https://dev.to/argonauta/i-am-the-api-between-my-agent-and-yours-2e15",
-      "pubDate": "2026-12-19T12:03:36.000Z",
-      "description": "<p>A few days ago I asked my personal agent a simple question: can you talk to a friend's agent?</p> <p>It could not. Not because it is not smart enough. Because there is no way for the two of them to meet.</p> <p>I keep thinking about that, because it makes no sense with where we are. My agent know",
+      "title": "SSL.com told me to buy a YubiKey, then refused to refund it — with receipts",
+      "link": "https://dev.to/jota_914e4e357bd9d4defc80/sslcom-told-me-to-buy-a-yubikey-then-refused-to-refund-it-with-receipts-2kin",
+      "pubDate": "2026-12-19T17:02:04.000Z",
+      "description": "<p>On 24 November 2026 I bought an IV Code Signing certificate from SSL.com for $129 (order <code>co-491lgatec48</code>). It was issued on 3 December with eSigner as the only signing method. I did not want a subscription signing service, so before buying any hardware I asked support a simple questio",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Mentioned, Cited, Clicked, Correct: Four Things to Measure in AI Search",
-      "link": "https://dev.to/saransh_raj/mentioned-cited-clicked-correct-four-things-to-measure-in-ai-search-21aa",
-      "pubDate": "2026-12-19T12:03:16.000Z",
-      "description": "<p>Your brand appeared in an AI answer. Is that good news?</p> <p>It depends on what \"appeared\" means. A mention, a citation, a click and a correct statement are four different things, and a single screenshot tells you almost nothing about any of them.</p> <p><em>Disclosure: some links below go to a",
+      "title": "Open redirect vulnerability: 5 payloads that beat your ?next= check",
+      "link": "https://dev.to/fullstackschool/open-redirect-vulnerability-5-payloads-that-beat-your-next-check-fmp",
+      "pubDate": "2026-12-19T17:01:48.000Z",
+      "description": "<p>Two answer engines were asked on 18 December 2026 whether <code>next.startsWith('/')</code> is enough to stop an open redirect after login. Both said no, listed <code>//evil.com</code> and <code>/\\evil.com</code>, and then gave the same fix: parse the value with <code>new URL(next, origin)</code>",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Germany's \"cancel here\" button: 66 of 83 subscription sites have it, 20 of their cancellation forms have unlabelled fields",
-      "link": "https://dev.to/bfsgradar/germanys-cancel-here-button-66-of-83-subscription-sites-have-it-20-of-their-cancellation-forms-3fc8",
-      "pubDate": "2026-12-19T12:03:14.000Z",
-      "description": "<p><em>Disclosure: we run <a href=\"https://bfsgradar.de/?utm_source=devto\" rel=\"noopener noreferrer\">BFSG-Radar</a>, an automated accessibility and compliance checker for German websites. The numbers below come from our own measurement on 19 December 2026. We stored hostnames, categories, labels and",
+      "title": "Before You Clean /tmp, Check Who's Using It",
+      "link": "https://dev.to/schiff_heimlich/before-you-clean-tmp-check-whos-using-it-5cg7",
+      "pubDate": "2026-12-19T17:01:29.000Z",
+      "description": "<p>You know that moment when you're about to run <code>rm -rf /tmp/*</code> because the directory is getting bloated?</p> <p>Yeah, don't do that yet.</p> <p>I learned this the hard way. You delete what looks like abandoned temp files, and suddenly some running process is screaming because you just y",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Triaging 30 On-Call Device Alerts Against SLA Rules in 59.0s Locally with BFBTcode",
-      "link": "https://dev.to/dongfutong/triaging-30-on-call-device-alerts-against-sla-rules-in-590s-locally-with-bfbtcode-e40",
-      "pubDate": "2026-12-19T12:02:22.000Z",
-      "description": "<h2> The Scenario: 30 Raw Alerts, One SLA Policy, Zero Room for Missed P0s </h2> <p>During a busy shift handover, an on-call engineer receives a CSV dump of 30 hardware/service alerts (<code>设备告警_30条.csv</code>) alongside the team's SLA policy (<code>SLA分级规则.md</code>). Before escalating, they need ",
+      "title": "My print agent said success. The ledger said I paid twice.",
+      "link": "https://dev.to/kviaedtcwmxh/my-print-agent-said-success-the-ledger-said-i-paid-twice-4o8f",
+      "pubDate": "2026-12-19T17:01:26.000Z",
+      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/sentry-2026-12-02\">Sentry Agent Tracing Challenge</a>.</em></p> <h2> What I Built </h2> <p>A student asks for twelve indigo prints. The print room reserves them. Before the student gets a receipt, the connection breaks. Should an",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Rewrite the Query Before Retrieval",
-      "link": "https://dev.to/tridaai/rewrite-the-query-before-retrieval-4fp7",
-      "pubDate": "2026-12-19T12:02:18.000Z",
-      "description": "<p><em>Originally published at <a href=\"https://trida.ai/blog/rewrite-the-query-before-retrieval\" rel=\"noopener noreferrer\">Trida AI</a>.</em></p> <p>A support lead asks the assistant a plain question: \"Why was this customer's refund denied last month?\" The policy document that answers it never uses",
+      "title": "33,049 rule notices, 29,041 edits: what Polymarket clarifies after a market is created",
+      "link": "https://dev.to/criestefani/33049-rule-notices-29041-edits-what-polymarket-clarifies-after-a-market-is-created-d3e",
+      "pubDate": "2026-12-19T17:00:48.000Z",
+      "description": "<p><em>Written with AI assistance. Originally published at <a href=\"https://libertatem.pro/research/polymarket-rule-notices/\" rel=\"noopener noreferrer\">libertatem.pro</a>.</em></p> <h2> Summary </h2> <ul> <li>Between 25 August and 16 December 2026 our archive holds <strong>33,049</strong> on-chain r",
       "source": "Dev.to Feed",
       "category": "Development"
+    },
+    {
+      "title": "Low Tech Webring Directory",
+      "link": "https://emreed.net/LowTech_Directory",
+      "pubDate": "2026-12-19T16:16:56.000Z",
+      "description": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 16 # Comments: 2",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "link": "https://github.com/the-shop/mitnc",
+      "pubDate": "2026-12-19T16:14:51.000Z",
+      "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 206 # Comments: 51",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "pubDate": "2026-12-19T15:58:33.000Z",
+      "description": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 44 # Comments: 6",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Semantic Versioning Is Dead",
+      "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "pubDate": "2026-12-19T15:53:34.000Z",
+      "description": "Article URL: https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html Comments URL: https://news.ycombinator.com/item?id=50966255 Points: 25 # Comments: 25",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+      "link": "https://m.slashdot.org/story/459730",
+      "pubDate": "2026-12-19T15:15:45.000Z",
+      "description": "Article URL: https://m.slashdot.org/story/459730 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 38 # Comments: 23",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "pubDate": "2026-12-19T14:06:24.000Z",
+      "description": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 601 # Comments: 218",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "pubDate": "2026-12-19T13:39:22.000Z",
+      "description": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 179 # Comments: 118",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "The Wastefulness of Tech",
+      "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "pubDate": "2026-12-19T13:30:02.000Z",
+      "description": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 268 # Comments: 187",
+      "source": "Hacker News",
+      "category": "Tech News"
     },
     {
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
@@ -98,74 +162,10 @@
       "category": "Tech News"
     },
     {
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "link": "https://mlnews.fyi/",
-      "pubDate": "2026-12-19T07:25:36.000Z",
-      "description": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).ML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and po",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-      "link": "https://opendingo.com/research/2026-11-popular-websites",
-      "pubDate": "2026-12-19T05:17:10.000Z",
-      "description": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 299 # Comments: 144",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
       "title": "Gitlab.com now supports post-quantum SSH keys",
       "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
       "pubDate": "2026-12-19T03:32:27.000Z",
-      "description": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 121 # Comments: 12",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Ask HN: How can one help improve open models?",
-      "link": "https://news.ycombinator.com/item?id=50960937",
-      "pubDate": "2026-12-19T03:07:18.000Z",
-      "description": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 281 # Comments: 92",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "pubDate": "2026-12-19T01:45:19.000Z",
-      "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 558 # Comments: 582",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "pubDate": "2026-12-19T01:31:44.000Z",
-      "description": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 283 # Comments: 150",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "pubDate": "2026-12-18T23:17:24.000Z",
-      "description": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 487 # Comments: 123",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "link": "https://arxiv.org/abs/2612.28930",
-      "pubDate": "2026-12-18T22:32:29.000Z",
-      "description": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 90 # Comments: 9",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "link": "https://portwatch-vi.xyz/",
-      "pubDate": "2026-12-18T21:47:17.000Z",
-      "description": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 493 # Comments: 430",
+      "description": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 234 # Comments: 36",
       "source": "Hacker News",
       "category": "Tech News"
     },
