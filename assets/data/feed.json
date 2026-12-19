@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:59:42.917Z",
+  "generatedAt": "2026-12-19T05:14:38.403Z",
   "sourceCount": 4,
   "successCount": 3,
   "errors": [
@@ -10,162 +10,162 @@
   ],
   "items": [
     {
-      "title": "How to Connect Meta Muse, Gemini Agent (Agent Tab), and ChatGPT Through One Shared MCP Server",
-      "link": "https://dev.to/offhandapp/how-to-connect-meta-muse-gemini-agent-agent-tab-and-chatgpt-through-one-shared-mcp-server-1170",
-      "pubDate": "2026-12-18T21:58:46.000Z",
-      "description": "<p><em>Built by the Offhand team.</em></p> <p>Yes. Connect Meta Muse, Gemini (the Agent tab at gemini.google.com/agent, or a Custom app) and ChatGPT to the same MCP server, <a href=\"https://offhandapp.com/mcp\" rel=\"noopener noreferrer\">Offhand</a> at <code>https://offhandapp.com/mcp</code>, and any ",
+      "title": "What Actually Happens When an ATS Reads Your Resume",
+      "link": "https://dev.to/yanting_zheng/what-actually-happens-when-an-ats-reads-your-resume-oad",
+      "pubDate": "2026-12-19T05:10:48.000Z",
+      "description": "<p>A friend sent me her resume last month. Clean two-column layout, a skills bar chart, contact details in the header. It looked better than most templates I see. She had sent it to about 40 jobs and heard nothing back.</p> <p>I pasted the PDF into a plain text editor. This is what came out:<br> </p",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Hands-On Teardown: On-Device Chord Extraction, Viterbi Smoothing, and Guided Tempo Loops in StemChordAI on iOS",
-      "link": "https://dev.to/leotechstack/hands-on-teardown-on-device-chord-extraction-viterbi-smoothing-and-guided-tempo-loops-in-5028",
-      "pubDate": "2026-12-18T21:58:32.000Z",
-      "description": "<p><a href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8fvn3ijp4gfea2a6ghyo.jpg\" class=\"article-body-image-wrapper\"><img src=\"https://media2.dev.to/dynamic/image/",
+      "title": "Logging and alerting for WhatsApp delivery failures",
+      "link": "https://dev.to/mohamedfares/logging-and-alerting-for-whatsapp-delivery-failures-516l",
+      "pubDate": "2026-12-19T05:10:31.000Z",
+      "description": "<p>A WhatsApp message that never arrives is the quietest failure in the stack. The API returns 200, the dashboard says sent, the order moves on, and the customer waits for a delivery update that will never come.</p> <p>Logging and alerting are what turn that silence into a signal. Here is the minimu",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "What Are the Standards for AI Agent Communication Protocols?",
-      "link": "https://dev.to/kami_butt_69b922ade8de012/what-are-the-standards-for-ai-agent-communication-protocols-1gg3",
-      "pubDate": "2026-12-18T21:56:51.000Z",
-      "description": "<p>The agent protocol wars are mostly over, and the winners won by being boring in the right places. MCP owns agent-to-tool. A2A owns agent-to-agent. Everything else is either merged, draft-stage, or answering a different question while wearing a confusingly similar acronym.</p> <p>That last part is",
+      "title": "ClawBack: an OpenClaw agent that proves your backups actually come back",
+      "link": "https://dev.to/alokinamdar/clawback-an-openclaw-agent-that-proves-your-backups-actually-come-back-40ee",
+      "pubDate": "2026-12-19T05:10:29.000Z",
+      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/openclaw-2026-12-16\">OpenClaw Challenge: Round 2</a>.</em></p> <h2> What it does </h2> <p>Every night a backup job says \"saved\". Almost nobody checks whether the files actually come back, until the day they need them.</p> <p><str",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "The JSON error position is where the parser gave up, not where the bug is",
-      "link": "https://dev.to/jsoneditorfree/the-json-error-position-is-where-the-parser-gave-up-not-where-the-bug-is-k6l",
-      "pubDate": "2026-12-18T21:55:51.000Z",
-      "description": "<p><code>Expected ',' or ']' after array element in JSON at position 42</code> looks precise. You go to position 42, and the character there is fine. The parser is not wrong, though: it reports where it could no longer continue, and the mistake is at that point or somewhere before it.</p> <p>Here is",
+      "title": "What Building Three Solana Apps on CoinGecko's Onchain API Taught Me About Pool Traps, Wallet Data, and Credit Budgets",
+      "link": "https://dev.to/once_uponatime_605d2ba9/what-building-three-solana-apps-on-coingeckos-onchain-api-taught-me-about-pool-traps-wallet-data-p0j",
+      "pubDate": "2026-12-19T05:10:07.000Z",
+      "description": "<p><em>Field notes, exact endpoints, and architecture lessons from shipping Poolwise, POD, and Wump in two weeks.</em></p> <p>Over the last two weeks, I built and shipped three free, non-custodial Solana apps for the Superteam × CoinGecko Long Tail hackathon:</p> <ul> <li> <strong>Poolwise</strong> ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How to protect your code from prompt injection in AI coding agents",
-      "link": "https://dev.to/codelevel/how-to-protect-your-code-from-prompt-injection-in-ai-coding-agents-lj",
-      "pubDate": "2026-12-18T21:54:58.000Z",
-      "description": "<p>In a 5&nbsp;December note, Palo Alto Networks' Unit 42 <a href=\"https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-05-AI-agent-targeted-index.md-files.txt\" rel=\"noopener noreferrer\">reported 531&nbsp;domains</a> serving the same prompt injection at <code>/index.md</c",
+      "title": "LinkPi ENC1 upgrade.php Command Injection: Root Access Before Authentication",
+      "link": "https://dev.to/bianliang/linkpi-enc1-upgradephp-command-injection-root-access-before-authentication-11oi",
+      "pubDate": "2026-12-19T05:09:38.000Z",
+      "description": "<h1> LinkPi ENC1 upgrade.php Command Injection: Root Access Before Authentication </h1> <p>Compact video encoders are often installed once and left on a shared production network. LinkPi ENC1 devices running firmware builds 20260731 through 20260930 contain CVE-2026-155912, an unauthenticated comman",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "llama.cpp ggml-rpc Zero-Stride Tensor Bug: Remote Memory Corruption in Desktop and Cluster Backends",
-      "link": "https://dev.to/sorrelthorncroft/llamacpp-ggml-rpc-zero-stride-tensor-bug-remote-memory-corruption-in-desktop-and-cluster-backends-4bdn",
-      "pubDate": "2026-12-18T21:54:21.000Z",
-      "description": "<h1> llama.cpp ggml-rpc Zero-Stride Tensor Bug: Remote Memory Corruption in Desktop and Cluster Backends </h1> <p>The ggml RPC backend lets a client send tensor operations to a separate server process. In llama.cpp builds b12658 through b13467, that trust boundary is not strong enough. CVE-2026-1559",
+      "title": "Base64 Padding Explained: Why '=' and '==' Appear, and How to Decode Strings That Lost Their Padding",
+      "link": "https://dev.to/mind_vsdrive_30e41cb9738/base64-padding-explained-why-and-appear-and-how-to-decode-strings-that-lost-their-padding-371e",
+      "pubDate": "2026-12-19T05:09:15.000Z",
+      "description": "<p>If you have ever copied a Base64 string out of a token, a URL or an API response and your decoder complained about \"Incorrect padding\", the problem is often not the data. It is the one or two <code>=</code> characters at the end that someone removed. This article explains what padding is for, how",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How fancy text generators actually work (it's just Unicode)",
-      "link": "https://dev.to/fancyglyphs/how-fancy-text-generators-actually-work-its-just-unicode-60a",
-      "pubDate": "2026-12-18T21:54:16.000Z",
-      "description": "<p>You have probably seen names like 𝓙𝓪𝓷𝓮, 𝐁𝐎𝐋𝐃 or 𝔊𝔬𝔱𝔥𝔦𝔠 in Instagram bios and Discord servers. They look like custom fonts, but Instagram does not let you pick a font. So how does that text survive a copy and paste?</p> <p>The answer: it is not a font at all. Every one of those lette",
+      "title": "WARN Act and Your Mentorship After a Layoff Notice",
+      "link": "https://dev.to/layoffatlas/warn-act-and-your-mentorship-after-a-layoff-notice-724",
+      "pubDate": "2026-12-19T05:08:26.000Z",
+      "description": "<p>A layoff notice can quietly end one of the most useful relationships at work: the mentor who explained how decisions really got made, reviewed your work before a big meeting, or told you which skills to build next. The federal WARN Act says nothing about mentorship. It is a notice law, not a care",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "We spent hours reading OpenCode traces to figure out which commands need a VM",
-      "link": "https://dev.to/pdonohoe/we-spent-hours-reading-opencode-traces-to-figure-out-which-commands-need-a-vm-3naa",
-      "pubDate": "2026-12-18T21:53:53.000Z",
-      "description": "<h2> TL;DR </h2> <p>When we started building Floo Agent Computers, we spent hours reading traces from coding agents. We wanted to know how often an agent needs a full computer. We ended up looking at individual flags on shell commands.</p> <ul> <li>We ran OpenCode against real repositories and looke",
+      "title": "Can You Grant a MonkeyAI Model to an Empty Group?",
+      "link": "https://dev.to/sorachen616/can-you-grant-a-monkeyai-model-to-an-empty-group-44l5",
+      "pubDate": "2026-12-19T05:08:08.000Z",
+      "description": "<p>A team wants to stage a model grant for a new design group before any members exist. The narrow question is: if a model record lists a group that currently has no members, and a member is added to that group later, what can an admin claim from the record alone? The takeaway is that the supplied M",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Check a client site's certificate and mixed content from the command line",
-      "link": "https://dev.to/rocky_digitalcave/check-a-client-sites-certificate-and-mixed-content-from-the-command-line-449e",
-      "pubDate": "2026-12-18T21:53:12.000Z",
-      "description": "<p>Before handing a site over, two HTTPS problems are worth ruling out: a certificate that expires soon, and mixed content (http:// resources on an https:// page). Both take a minute to check from a terminal.</p> <h2> 1. When does the certificate expire? </h2> <div class=\"highlight js-code-highlight",
+      "title": "Memperkenalkan GalihCreative (galihcreative.my.id): Pusat Ekosistem Proyek Web, AI, dan Inovasi Digital",
+      "link": "https://dev.to/galihbagus/memperkenalkan-galihcreative-galihcreativemyid-pusat-ekosistem-proyek-web-ai-dan-inovasi-1j0a",
+      "pubDate": "2026-12-19T05:07:50.000Z",
+      "description": "<p>Setelah mengembangkan berbagai proyek web, eksperimen kecerdasan buatan, dan karya multimedia secara terpisah dalam beberapa waktu terakhir, saya resmi meluncurkan situs utama <strong><a href=\"https://galihcreative.my.id\" rel=\"noopener noreferrer\">GalihCreative</a></strong> sebagai pusat identita",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Does FP8 KV cache quantization let you serve more users per GPU?",
-      "link": "https://dev.to/viswaretas_kotra/does-fp8-kv-cache-quantization-let-you-serve-more-users-per-gpu-3gga",
-      "pubDate": "2026-12-18T21:52:53.000Z",
-      "description": "<p>Yes, about twice as many, but only when the KV cache is what limits you. FP8 stores each cached key and value in 1 byte instead of 2, so the same memory holds twice the tokens. In our worked example on Nodus, Qwen3-8B at 32,768 tokens of context goes from 13 to 26 concurrent sequences on an NVIDI",
+      "title": "Gemini Helium vs Hydrogen on 10 real GitHub issues: faster, cheaper, one bad guess",
+      "link": "https://dev.to/anton_shubin_f26b3cb5a572/gemini-helium-vs-hydrogen-on-10-real-github-issues-faster-cheaper-one-bad-guess-3n3",
+      "pubDate": "2026-12-19T05:07:28.000Z",
+      "description": "<p>Google launched Gemini Helium on 18 December, so the same day I gave it and Gemini 4 Hydrogen ten open issues from my repositories and had two blind judges from other vendors grade the patches. Helium won 15 votes to 5, finished sooner and cost less, and lost both security tasks.</p> <p><strong>T",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "The Issue with Nvidia No One Is Talking About",
-      "link": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
-      "pubDate": "2026-12-18T21:36:10.000Z",
-      "description": "Article URL: https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking Comments URL: https://news.ycombinator.com/item?id=50957659 Points: 5 # Comments: 0",
+      "title": "Ask HN: How can one help improve open models?",
+      "link": "https://news.ycombinator.com/item?id=50960937",
+      "pubDate": "2026-12-19T03:07:18.000Z",
+      "description": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 99 # Comments: 31",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-      "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
-      "pubDate": "2026-12-18T21:27:37.000Z",
-      "description": "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 24 # Comments: 1",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "pubDate": "2026-12-19T01:45:19.000Z",
+      "description": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 224 # Comments: 164",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Muse Glimmer 30B",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "pubDate": "2026-12-19T01:31:44.000Z",
+      "description": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 116 # Comments: 72",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Muse Video 2",
+      "link": "https://dev.meta.ai/models/muse-video",
+      "pubDate": "2026-12-19T01:23:13.000Z",
+      "description": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 76 # Comments: 58",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "pubDate": "2026-12-18T23:17:24.000Z",
+      "description": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 382 # Comments: 91",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "link": "https://arxiv.org/abs/2612.28930",
+      "pubDate": "2026-12-18T22:32:29.000Z",
+      "description": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 66 # Comments: 2",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Immich v4.0",
+      "link": "https://immich.app/blog/v4.0.0-release",
+      "pubDate": "2026-12-18T21:51:46.000Z",
+      "description": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 223 # Comments: 89",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "link": "https://portwatch-vi.xyz/",
+      "pubDate": "2026-12-18T21:47:17.000Z",
+      "description": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 305 # Comments: 283",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Muse Glimmer 1.5",
       "link": "https://dev.meta.ai/models/muse-glimmer",
       "pubDate": "2026-12-18T21:24:54.000Z",
-      "description": "Article URL: https://dev.meta.ai/models/muse-glimmer Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 9 # Comments: 1",
+      "description": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 417 # Comments: 130",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "pubDate": "2026-12-18T20:56:56.000Z",
-      "description": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 59 # Comments: 10",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "New versions of CockroachDB are going to be closed source",
-      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "pubDate": "2026-12-18T20:50:26.000Z",
-      "description": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 68 # Comments: 52",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "link": "https://github.com/V3sr/chonk.cpp",
-      "pubDate": "2026-12-18T19:57:18.000Z",
-      "description": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 100 # Comments: 34",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "pubDate": "2026-12-18T18:48:12.000Z",
-      "description": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 129 # Comments: 22",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "pubDate": "2026-12-18T18:20:59.000Z",
-      "description": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 244 # Comments: 54",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "pubDate": "2026-12-18T18:16:57.000Z",
-      "description": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 86 # Comments: 49",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "link": "https://project-elyx.github.io/ATor/",
-      "pubDate": "2026-12-18T18:06:01.000Z",
-      "description": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 642 # Comments: 206",
+      "description": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 218 # Comments: 85",
       "source": "Hacker News",
       "category": "Tech News"
     },
