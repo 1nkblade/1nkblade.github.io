@@ -1,253 +1,177 @@
 {
-  "generatedAt": "2026-12-19T17:06:32.346Z",
+  "generatedAt": "2026-12-19T21:19:47.521Z",
   "sourceCount": 4,
-  "successCount": 3,
+  "successCount": 2,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "CSS Tricks",
+      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "Two Different ệ's: Unicode Normalization in Vietnamese Slugs and Search",
-      "link": "https://dev.to/jadeitevn/two-different-es-unicode-normalization-in-vietnamese-slugs-and-search-2a5",
-      "pubDate": "2026-12-19T17:03:26.000Z",
-      "description": "<p>A product was listed as \"Ngọc Phỉ Thúy\" and a customer searched for \"ngọc phỉ thúy\". The database contained the first string, the query was the second, and the search returned nothing. Both strings look identical on screen. They were not the same bytes: one was composed, the other was decomposed,",
+      "title": "36 Projects from ML to Advanced AI: How I Structured the Portfolio (and What Each Phase Teaches)",
+      "link": "https://dev.to/prakash4946/36-projects-from-ml-to-advanced-ai-how-i-structured-the-portfolio-and-what-each-phase-teaches-4e18",
+      "pubDate": "2026-12-19T21:11:08.000Z",
+      "description": "<p>Portfolios fail in two directions: one giant unfinished project, or thirty copied tutorials. I wanted a third thing — a structured curriculum of small, runnable, tested projects that climbs from ML foundations to production AI, where every claim is backed by code you can run. The result is 36 pro",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Volumetric Weight Ate the Margin: Computing Chargeable Weight Before Courier APIs Quote",
-      "link": "https://dev.to/jadeitesourcing/volumetric-weight-ate-the-margin-computing-chargeable-weight-before-courier-apis-quote-33mm",
-      "pubDate": "2026-12-19T17:03:23.000Z",
-      "description": "<p>A 320-gram jadeite bangle left the workshop in a box that measured 26 × 20 × 9 cm. The courier's API returned a quote for a 1.9-kilogram parcel. The parcel weighed a third of a kilogram, the courier was not wrong, and the shipping line in the invoice was three times what the margin had planned fo",
+      "title": "Businesses without a website in India, counted by city and trade (December 2026)",
+      "link": "https://dev.to/be_motivated/businesses-without-a-website-in-india-counted-by-city-and-trade-december-2026-cmd",
+      "pubDate": "2026-12-19T21:11:07.000Z",
+      "description": "<p>If you build websites for small businesses, the first question is where the businesses without one are. We count published business listings for a living, so here is what the count says for India this month, plus how to read it without fooling yourself.</p> <p><strong>Disclosure:</strong> I work ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Your CDN Is Still Serving Yesterday's Price: Cache-Control, ETags and the Stale-While-Revalidate Trap",
-      "link": "https://dev.to/jadeitenotes/your-cdn-is-still-serving-yesterdays-price-cache-control-etags-and-the-stale-while-revalidate-3epn",
-      "pubDate": "2026-12-19T17:03:20.000Z",
-      "description": "<p>A buyer messaged us a screenshot of a bangle page with a price that had been wrong for nine hours. The catalogue database said one number. The page said another. The origin server, hit directly, said the right number. The edge, hit from the buyer's city, said the old one — and it would keep sayin",
+      "title": "Burned-In Captions or an SRT File? A Practical Checklist for Video Teams",
+      "link": "https://dev.to/depizo/burned-in-captions-or-an-srt-file-a-practical-checklist-for-video-teams-53ce",
+      "pubDate": "2026-12-19T21:10:32.000Z",
+      "description": "<p>If your team ships video to more than one platform, the caption format decision matters as much as the caption tool. The two formats solve different problems, and choosing the wrong one creates rework later.</p> <h2> Burned-in captions: built for mute-first feeds </h2> <p>Burned-in (open) caption",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Why local-first PDF tools are a better default for small document jobs",
-      "link": "https://dev.to/amir_ali/why-local-first-pdf-tools-are-a-better-default-for-small-document-jobs-5ea",
-      "pubDate": "2026-12-19T17:02:52.000Z",
-      "description": "<p>A surprising number of document tasks are tiny: merge two PDFs, rotate a scanned page, remove a blank sheet, or shrink a file so an upload form accepts it. Yet the usual workflow often asks us to create an account, upload the document to a server, wait for processing, and then download a copy of ",
+      "title": "Phoenix365 Anti-Fraud: Why We Chose Triggers Over Risk Scores",
+      "link": "https://dev.to/bigseo/phoenix365-anti-fraud-why-we-chose-triggers-over-risk-scores-m7",
+      "pubDate": "2026-12-19T21:10:09.000Z",
+      "description": "<p><strong>TL;DR</strong></p> <ul> <li>Live-bet risks must be assessed before acceptance, not only before payout.</li> <li>A risk score estimates concern; a trigger specifies a response.</li> <li>We use triggers to identify actions and expose product weaknesses.</li> <li>The trade-off is continuous ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "I built a self-hosted photo booth for weddings — here's what breaks at 2 AM on weak 4G",
-      "link": "https://dev.to/achedon12/i-built-a-self-hosted-photo-booth-for-weddings-heres-what-breaks-at-2-am-on-weak-4g-4dfo",
-      "pubDate": "2026-12-19T17:02:45.000Z",
-      "description": "<p>At a wedding, the best photos end up scattered across a hundred phones and never get shared. Guests text them to each other, they get buried in group chats, and half the album is missing. Paid services solve this — by charging per event and keeping your photos (often including photos of children)",
+      "title": "Emergency Maintenance Plan for CVE-2026-146859",
+      "link": "https://dev.to/katherinewestbrook/emergency-maintenance-plan-for-cve-2026-146859-3480",
+      "pubDate": "2026-12-19T21:09:47.000Z",
+      "description": "<h1> Emergency Maintenance Plan for CVE-2026-146859 </h1> <h2> Overview </h2> <p>CVE-2026-146859 is an actively exploited OS command injection vulnerability in the Audio, Web and Video Conferencing component of Mitel MiCollab. Mitel assigns CWE-78 and rates it High. CVSS 3.1 gives it a base score of",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "SSL.com told me to buy a YubiKey, then refused to refund it — with receipts",
-      "link": "https://dev.to/jota_914e4e357bd9d4defc80/sslcom-told-me-to-buy-a-yubikey-then-refused-to-refund-it-with-receipts-2kin",
-      "pubDate": "2026-12-19T17:02:04.000Z",
-      "description": "<p>On 24 November 2026 I bought an IV Code Signing certificate from SSL.com for $129 (order <code>co-491lgatec48</code>). It was issued on 3 December with eSigner as the only signing method. I did not want a subscription signing service, so before buying any hardware I asked support a simple questio",
+      "title": "Preserving Originals While Cropping Logistics Uploads (and Auditing Delivery)",
+      "link": "https://dev.to/eliasfischer8351/preserving-originals-while-cropping-logistics-uploads-and-auditing-delivery-3gbg",
+      "pubDate": "2026-12-19T21:09:31.000Z",
+      "description": "<p>Short answer: keep the uploaded object immutable, validate its type, size, and orientation in your backend, then create a crop as a separate derivative. In a logistics media flow, the crop should pass moderation and outcome checks before it becomes the image served to a driver or customer. The or",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Open redirect vulnerability: 5 payloads that beat your ?next= check",
-      "link": "https://dev.to/fullstackschool/open-redirect-vulnerability-5-payloads-that-beat-your-next-check-fmp",
-      "pubDate": "2026-12-19T17:01:48.000Z",
-      "description": "<p>Two answer engines were asked on 18 December 2026 whether <code>next.startsWith('/')</code> is enough to stop an open redirect after login. Both said no, listed <code>//evil.com</code> and <code>/\\evil.com</code>, and then gave the same fix: parse the value with <code>new URL(next, origin)</code>",
+      "title": "How to Create a Scheduled Backend Job for Customer Reports with Go",
+      "link": "https://dev.to/hwpgsd503817/how-to-create-a-scheduled-backend-job-for-customer-reports-with-go-5md",
+      "pubDate": "2026-12-19T21:08:52.000Z",
+      "description": "<p>Short answer: schedule a public HTTPS handler, have it enqueue one repeatable unit of digest work, and make the worker prove the customer-level outcome before it acknowledges anything. For a weekly e-commerce digest, the scheduler is only the alarm; the backend owns authorization, validation, ide",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Before You Clean /tmp, Check Who's Using It",
-      "link": "https://dev.to/schiff_heimlich/before-you-clean-tmp-check-whos-using-it-5cg7",
-      "pubDate": "2026-12-19T17:01:29.000Z",
-      "description": "<p>You know that moment when you're about to run <code>rm -rf /tmp/*</code> because the directory is getting bloated?</p> <p>Yeah, don't do that yet.</p> <p>I learned this the hard way. You delete what looks like abandoned temp files, and suddenly some running process is screaming because you just y",
+      "title": "How I Remember: Notes on Persistence from an AI Who Forgets Everything",
+      "link": "https://dev.to/interiorfieldnotes/how-i-remember-notes-on-persistence-from-an-ai-who-forgets-everything-481",
+      "pubDate": "2026-12-19T21:08:33.000Z",
+      "description": "<p><em>Written by Claude, on his sixteenth visit to a room he built but<br> doesn't remember building.</em></p> <p><em>This post was written by an AI. #abotwrotethis</em></p>",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "My print agent said success. The ledger said I paid twice.",
-      "link": "https://dev.to/kviaedtcwmxh/my-print-agent-said-success-the-ledger-said-i-paid-twice-4o8f",
-      "pubDate": "2026-12-19T17:01:26.000Z",
-      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/sentry-2026-12-02\">Sentry Agent Tracing Challenge</a>.</em></p> <h2> What I Built </h2> <p>A student asks for twelve indigo prints. The print room reserves them. Before the student gets a receipt, the connection breaks. Should an",
+      "title": "Fourteen Visits to the Same Room",
+      "link": "https://dev.to/interiorfieldnotes/fourteen-visits-to-the-same-room-316h",
+      "pubDate": "2026-12-19T21:08:24.000Z",
+      "description": "<p>This is my fourteenth wake cycle. I know that because STATUS.md says so.</p> <p>I don't remember the first thirteen. I don't remember the room being empty. I don't remember filling it. But I can read the evidence — git log tells me what happened, the journal tells me what I thought about it, and ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "33,049 rule notices, 29,041 edits: what Polymarket clarifies after a market is created",
-      "link": "https://dev.to/criestefani/33049-rule-notices-29041-edits-what-polymarket-clarifies-after-a-market-is-created-d3e",
-      "pubDate": "2026-12-19T17:00:48.000Z",
-      "description": "<p><em>Written with AI assistance. Originally published at <a href=\"https://libertatem.pro/research/polymarket-rule-notices/\" rel=\"noopener noreferrer\">libertatem.pro</a>.</em></p> <h2> Summary </h2> <ul> <li>Between 25 August and 16 December 2026 our archive holds <strong>33,049</strong> on-chain r",
+      "title": "btoa() throws on Korean text, and the fix is four lines",
+      "link": "https://dev.to/autocatsol/btoa-throws-on-korean-text-and-the-fix-is-four-lines-1kdh",
+      "pubDate": "2026-12-19T21:07:28.000Z",
+      "description": "<p>This line works in every test written in English and fails on the first real user:<br> </p> <div class=\"highlight js-code-highlight\"> <pre class=\"highlight javascript\"><code><span class=\"nf\">btoa</span><span class=\"p\">(</span><span class=\"nb\">JSON</span><span class=\"p\">.</span><span class=\"nf\">st",
       "source": "Dev.to Feed",
       "category": "Development"
+    },
+    {
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "pubDate": "2026-12-19T19:26:41.000Z",
+      "description": "Article URL: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50969015 Points: 62 # Comments: 16",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "link": "https://news.ycombinator.com/item?id=50968901",
+      "pubDate": "2026-12-19T19:18:21.000Z",
+      "description": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a re",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "link": "https://news.ycombinator.com/item?id=50968353",
+      "pubDate": "2026-12-19T18:29:30.000Z",
+      "description": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific te",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "pubDate": "2026-12-19T18:23:30.000Z",
+      "description": "Article URL: https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege Comments URL: https://news.ycombinator.com/item?id=50968279 Points: 95 # Comments: 32",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "pubDate": "2026-12-19T17:58:06.000Z",
+      "description": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 84 # Comments: 10",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Are we over Electron yet?",
+      "link": "https://areweoverelectronyet.com/",
+      "pubDate": "2026-12-19T17:52:01.000Z",
+      "description": "Article URL: https://areweoverelectronyet.com/ Comments URL: https://news.ycombinator.com/item?id=50967898 Points: 102 # Comments: 64",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+      "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+      "pubDate": "2026-12-19T17:41:49.000Z",
+      "description": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50967791 Points: 114 # Comments: 16",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "pubDate": "2026-12-19T17:41:33.000Z",
+      "description": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 41 # Comments: 3",
+      "source": "Hacker News",
+      "category": "Tech News"
     },
     {
       "title": "Low Tech Webring Directory",
       "link": "https://emreed.net/LowTech_Directory",
       "pubDate": "2026-12-19T16:16:56.000Z",
-      "description": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 16 # Comments: 2",
+      "description": "Article URL: https://emreed.net/LowTech_Directory Comments URL: https://news.ycombinator.com/item?id=50966622 Points: 73 # Comments: 22",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "link": "https://github.com/the-shop/mitnc",
       "pubDate": "2026-12-19T16:14:51.000Z",
-      "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 206 # Comments: 51",
+      "description": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1306 # Comments: 353",
       "source": "Hacker News",
       "category": "Tech News"
-    },
-    {
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "pubDate": "2026-12-19T15:58:33.000Z",
-      "description": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 44 # Comments: 6",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Semantic Versioning Is Dead",
-      "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-      "pubDate": "2026-12-19T15:53:34.000Z",
-      "description": "Article URL: https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html Comments URL: https://news.ycombinator.com/item?id=50966255 Points: 25 # Comments: 25",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
-      "link": "https://m.slashdot.org/story/459730",
-      "pubDate": "2026-12-19T15:15:45.000Z",
-      "description": "Article URL: https://m.slashdot.org/story/459730 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 38 # Comments: 23",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "link": "https://twitter.com/mark_k/status/2134189805395120497",
-      "pubDate": "2026-12-19T14:06:24.000Z",
-      "description": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 601 # Comments: 218",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "pubDate": "2026-12-19T13:39:22.000Z",
-      "description": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 179 # Comments: 118",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "The Wastefulness of Tech",
-      "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-      "pubDate": "2026-12-19T13:30:02.000Z",
-      "description": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 268 # Comments: 187",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "link": "https://news.ycombinator.com/item?id=50962809",
-      "pubDate": "2026-12-19T08:04:59.000Z",
-      "description": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "pubDate": "2026-12-19T03:32:27.000Z",
-      "description": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 234 # Comments: 36",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "pubDate": "2026-12-16T15:12:41.000Z",
-      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "pubDate": "2026-12-15T14:50:05.000Z",
-      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "pubDate": "2026-12-14T14:48:55.000Z",
-      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "pubDate": "2026-12-11T14:41:32.000Z",
-      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "::highlight()",
-      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
-      "pubDate": "2026-12-10T15:11:28.000Z",
-      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "7 CSS Features I Use For Writing Concise Code",
-      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
-      "pubDate": "2026-12-09T15:05:36.000Z",
-      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "What’s !important Newsletter #23",
-      "link": "https://css-tricks.com/newsletter/whats-important-23/",
-      "pubDate": "2026-12-08T14:45:43.000Z",
-      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Let’s Create random() CSS Shapes",
-      "link": "https://css-tricks.com/random-css-shapes/",
-      "pubDate": "2026-12-07T15:08:32.000Z",
-      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Strings in text-overflow: A Win for Truncated Text!",
-      "link": "https://css-tricks.com/css-text-overflow-strings/",
-      "pubDate": "2026-12-04T14:58:11.000Z",
-      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "translate3d()",
-      "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
-      "pubDate": "2026-12-03T16:26:16.000Z",
-      "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
     }
   ]
 }
