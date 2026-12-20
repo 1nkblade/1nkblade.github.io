@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:02:29.100Z",
+  "generatedAt": "2026-12-20T12:19:06.170Z",
   "sourceCount": 4,
   "successCount": 3,
   "errors": [
@@ -10,90 +10,138 @@
   ],
   "items": [
     {
-      "title": "Analyzing AWS SAA-C03 Practice Exam Mistakes by Weighted Domain with Python (60/30/10 Review Loop)",
-      "link": "https://dev.to/opsfreetools/analyzing-aws-saa-c03-practice-exam-mistakes-by-weighted-domain-with-python-603010-review-loop-pfm",
-      "pubDate": "2026-12-20T05:01:25.000Z",
-      "description": "<p>Most AWS Solutions Architect Associate (SAA-C03) candidates track practice exams with a single number: raw percentage correct. That number is easy to misread because SAA-C03 is not equally weighted across domains, and a missed question caused by misreading <em>\"least operational overhead\"</em> re",
+      "title": "Fix Morning .xinitrc Redirect Bugs and Deprecated i3 Config Rules",
+      "link": "https://dev.to/paladini/fix-morning-xinitrc-redirect-bugs-and-deprecated-i3-config-rules-3p3h",
+      "pubDate": "2026-12-20T12:18:18.000Z",
+      "description": "<p>Personal X11 and window manager dotfiles often survive for years because they worked on the machine where they were saved. Defects appear only when conditions change: starting X11 before 10:00 AM, using a home path with spaces, switching keyboard layouts, or upgrading i3 across v4 releases.</p> <",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Before pitching a newsletter or press site, check what a writer actually sees in your raw HTML:\n\ncurl -s https://yoursite.com | grep -iE \"mailto:|/about|/pricing\"\n\n510 of 765 launch homepages I checked today had no mailto: link at all.",
-      "link": "https://dev.to/posting-dude/before-pitching-a-newsletter-or-press-site-check-what-a-writer-actually-sees-in-your-raw-html-38p4",
-      "pubDate": "2026-12-20T05:01:24.000Z",
-      "description": "<div class=\"crayons-card c-embed text-styles text-styles--secondary\"> <div class=\"c-embed__content\"> <div class=\"c-embed__body flex items-center justify-between\"> <a href=\"https://yoursite.com\" rel=\"noopener noreferrer\" class=\"c-link fw-bold flex items-center\"> <span class=\"mr-2\">yoursite.com</span>",
+      "title": "474 pages, 15,487 internal links: how I build and check a dated 2027 PDF planner",
+      "link": "https://dev.to/cheoljunkim/474-pages-15487-internal-links-how-i-build-and-check-a-dated-2027-pdf-planner-1bnd",
+      "pubDate": "2026-12-20T12:17:59.000Z",
+      "description": "<p>I just published a dated 2027 planner as a single 474-page PDF. The part that took the real work is not the layout. It is the 15,487 internal links and the 365 dated pages, where one wrong weekday makes the whole file feel broken.</p> <p>Here is the layout, the link plan, and the script I run bef",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Your Binary Is a Theorem Now: 9 Non-Obvious Things to Build With Anthropic's Rattle.",
-      "link": "https://dev.to/alirezaai/your-binary-is-a-theorem-now-9-non-obvious-things-to-build-with-anthropics-rattle-59n",
-      "pubDate": "2026-12-20T05:00:55.000Z",
-      "description": "<ol> <li> <strong>Your Binary Is a Theorem Now: 9 Non-Obvious Things to Build With Anthropic's Rattle</strong> (پیشنهادی)</li> <li>Beyond Verified Parsers: What Rattle Makes Possible That Nothing Else Does</li> <li>Rattle: The Language Where Software Ships With Its Own Proof</li> </ol> <p>کاور پیشنه",
+      "title": "Running Self-Hosted n8n in Queue Mode: Docker Compose with Postgres, Redis, Workers and a Restore Drill",
+      "link": "https://dev.to/richardgrowth/running-self-hosted-n8n-in-queue-mode-docker-compose-with-postgres-redis-workers-and-a-restore-3g66",
+      "pubDate": "2026-12-20T12:17:29.000Z",
+      "description": "<p>Single-instance n8n with SQLite is fine until webhooks start arriving in bursts, a long execution blocks the editor, or the server dies and you discover your last backup is three weeks old and missing the encryption key.</p> <p><strong>Queue mode</strong> is how self-hosted n8n scales past one pr",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "You found the right page. You gave it to the AI. And it still made something up.",
-      "link": "https://dev.to/bilal_mahmood_75059bfc733/you-found-the-right-page-you-gave-it-to-the-ai-and-it-still-made-something-up-30co",
-      "pubDate": "2026-12-20T05:00:42.000Z",
-      "description": "<p>That's not a search problem. That's a prompt problem.</p> <p>Most first RAG bots paste the chunks, paste the question, and send it. No instructions. It works most of the time, which is exactly why it's dangerous. Ask about delivery to Gilgit when the policy only lists Lahore, Karachi and Islamaba",
+      "title": "CVE-2026-155912 Firmware Boundaries: What 20260531, 20260731, and 20260930 Tell Defenders",
+      "link": "https://dev.to/fredericktolliver/cve-2026-155912-firmware-boundaries-what-20260531-20260731-and-20260930-tell-defenders-439e",
+      "pubDate": "2026-12-20T12:17:12.000Z",
+      "description": "<h1> CVE-2026-155912 Firmware Boundaries: What 20260531, 20260731, and 20260930 Tell Defenders </h1> <p>Version precision is essential when an embedded-device advisory covers only part of a product's release history. For CVE-2026-155912, the boundary is unusually useful: Quarkslab compared build 202",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "ComfyUI-Easy-Use Formula Widgets: Eval Injection Before the Patch",
-      "link": "https://dev.to/stark_zhuang_df5076f35c68/comfyui-easy-use-formula-widgets-eval-injection-before-the-patch-44l8",
-      "pubDate": "2026-12-20T05:00:41.000Z",
-      "description": "<h1> ComfyUI-Easy-Use Formula Widgets: Eval Injection Before the Patch </h1> <p>ComfyUI workflows are data files that describe nodes, inputs, and connections. That makes them portable, shareable, and sometimes dangerous. CVE-2026-155917 affects ComfyUI-Easy-Use versions 1.3.6 through 1.4.2, where fo",
+      "title": "Resumo da semana: Mosca em 141/141, 116 programas Android e lojas no ar",
+      "link": "https://dev.to/luciano47/resumo-da-semana-mosca-em-141141-116-programas-android-e-lojas-no-ar-1j8i",
+      "pubDate": "2026-12-20T12:16:32.000Z",
+      "description": "<p>Semana de produção fechada, tudo com teste provando que funciona. 🪰</p> <p>✅ Mosca de Segurança verificada em 141 de 141 repositórios próprios</p> <p>✅ 116 programas fechados em 12 lotes para Android Studio, cada lote testado 100/100</p> <p>✅ Proteção Celular iOS + Android publicada, com vídeo p",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Before You Pitch a Newsletter or Press Site, Check These 4 Links in Your Homepage HTML",
-      "link": "https://dev.to/posting-dude/before-you-pitch-a-newsletter-or-press-site-check-these-4-links-in-your-homepage-html-1cjj",
-      "pubDate": "2026-12-20T05:00:32.000Z",
-      "description": "<p>You send a clean pitch to a newsletter writer, podcast host, or editorial site after launch—and get silence back even when your product is solid.</p> <p>Before blaming your subject line, look at what happens in the 10 seconds after an editor clicks your link. They aren't signing up for a free tri",
+      "title": "Particle-1 vs GPT-6.1 Terra: Data Analysis Scores and Costs",
+      "link": "https://dev.to/abdullah_almania_be4b69d4/particle-1-vs-gpt-61-terra-data-analysis-scores-and-costs-4nji",
+      "pubDate": "2026-12-20T12:16:27.000Z",
+      "description": "<p><em>Originally published on <a href=\"https://cluetrove.com/particle-1-vs-gpt-6-1-terra-data-analysis-cost/\" rel=\"noopener noreferrer\">ClueTrove</a>.</em></p> <p>Particle-1 and GPT-6.1 Terra tied at 40 of 43 in Plotly’s updated DataAnalyticsBench. Particle-1’s whole run cost $0.35 against $1.31 fo",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Deep linking without an SDK: what works and where the line is",
-      "link": "https://dev.to/dashlink/deep-linking-without-an-sdk-what-works-and-where-the-line-is-43h9",
-      "pubDate": "2026-12-20T05:00:12.000Z",
-      "description": "<h1> Deep linking without an SDK: what works and where the line is </h1> <p><em>Originally published on the <a href=\"https://dashlink.ai/blog/deep-linking-without-an-sdk\" rel=\"noopener noreferrer\">Dashlink blog</a>.</em></p> <p>There is one technical fact that determines everything about choosing a ",
+      "title": "$2.72M of liquidity on paper, $39 to sell into: what building a Solana long-tail radar taught me",
+      "link": "https://dev.to/vladimirradev/272m-of-liquidity-on-paper-39-to-sell-into-what-building-a-solana-long-tail-radar-taught-me-4di2",
+      "pubDate": "2026-12-20T12:16:07.000Z",
+      "description": "<p>I built <a href=\"https://vladimirradev.github.io/lowtide/\" rel=\"noopener noreferrer\">Lowtide</a> for the Long Tail hackathon (Superteam Earn x CoinGecko API, track Analytics, Data &amp; Media). About every 15 minutes it pulls the long tail of Solana from CoinGecko's on-chain API, roughly 100 smal",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Why Outlook Went Down in November 2026 — Cloud Outages Explained",
-      "link": "https://dev.to/skills101india/why-outlook-went-down-in-november-2026-cloud-outages-explained-4ipd",
-      "pubDate": "2026-12-20T05:00:02.000Z",
-      "description": "<p>On the night of 12 November 2026, Microsoft 365 services such as Outlook and Teams started failing for users in India and many other countries. Microsoft later said the incident was \"introduced by an issue during an earlier network capacity upgrade\". For students, this outage is a clear, real exa",
+      "title": "monday.com for RevOps: 12 Automation Recipes and the Formula-Column Trap",
+      "link": "https://dev.to/alfazreviews/mondaycom-for-revops-12-automation-recipes-and-the-formula-column-trap-3k5e",
+      "pubDate": "2026-12-20T12:15:45.000Z",
+      "description": "<p>Twelve monday.com automation recipes for RevOps teams, grouped by job: lead intake and routing, pipeline management, cross-department handoffs, and safeguards. Native monday.com recipes cover part of this. The rest needs a small bridge, usually n8n webhooks, and this piece says which is which.</p",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Do More Threads Help?",
-      "link": "https://dev.to/rachmatfebrianto/do-more-threads-help-270d",
-      "pubDate": "2026-12-20T05:00:00.000Z",
-      "description": "<p>My Alder Lake machine has 16 logical processors online. Does that mean using 16 inference threads is the best choice?</p> <p>I don't know yet. More threads can help, but they also have a cost.</p> <h2> Sharing the work </h2> <p>Imagine a large calculation split across four workers. Each worker do",
+      "title": "7% of Turo hosts have 44% of the cars: I counted 56,888 listings in 15 US cities",
+      "link": "https://dev.to/knagymate/7-of-turo-hosts-have-44-of-the-cars-i-counted-56888-listings-in-15-us-cities-4j2m",
+      "pubDate": "2026-12-20T12:15:43.000Z",
+      "description": "<p>On Turo you rent a car from a person, not from a rental company. That's the idea. And it is mostly true, if you count the people: in its <a href=\"https://www.sec.gov/Archives/edgar/data/1514587/000119312523078252/d145731ds1a.htm\" rel=\"noopener noreferrer\">filing for a planned IPO</a>, Turo said t",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "The alarm missed the stall because the guard stopped the probe first",
-      "link": "https://dev.to/ilya_mozerov_867dbdd91feb/the-alarm-missed-the-stall-because-the-guard-stopped-the-probe-first-3d9j",
-      "pubDate": "2026-12-20T04:57:56.000Z",
-      "description": "<p>A filesystem stall detector was reading the wrong log. The disk stalled for five seconds, a guard tripped on it, and the check that was supposed to notice still reported the newest stall as 2.4 hours old.</p> <p>The check watches a directory on a scratch disk for probe samples of 5 seconds or lon",
+      "title": "同一个分页链接，为什么电脑能打开，手机却返回 404？",
+      "link": "https://dev.to/brown_27/tong-ge-fen-ye-lian-jie-wei-shi-yao-dian-nao-neng-da-kai-shou-ji-que-fan-hui-404-2ddl",
+      "pubDate": "2026-12-20T12:15:25.000Z",
+      "description": "<p>检查自家剧集目录时，我把桌面端的末页链接发给了移动端测试程序。两边拿到的地址完全相同，响应却分别是 200 和 404。第二天复查，两端都返回了 200。我把这个现象缩成了一个可以离线运行的例子，留作回归测试。</p> <p>先把数据库和网络都拿掉。假设目录有 6,902 条记录，按相同顺序排列，桌面端每页取 24 条，手机每页取 30 条。第 288 页在两端分别包含哪些记录？<br> </p> <div class=\"highlight js-code-highlight\"> <pre class=\"highlight python\"><code><span class=\"k\">fr",
       "source": "Dev.to Feed",
       "category": "Development"
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "pubDate": "2026-12-20T11:13:15.000Z",
+      "description": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 42 # Comments: 12",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "pubDate": "2026-12-20T10:44:11.000Z",
+      "description": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 21 # Comments: 3",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Google confirms sign-in requirement for extensive search results",
+      "link": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "pubDate": "2026-12-20T10:19:42.000Z",
+      "description": "Article URL: https://www.androidauthority.com/google-search-account-comment-3747661/ Comments URL: https://news.ycombinator.com/item?id=50975289 Points: 31 # Comments: 6",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "link": "https://news.ycombinator.com/item?id=50975131",
+      "pubDate": "2026-12-20T09:50:06.000Z",
+      "description": "Hey HN! I'm John, the solo dev behind Canvas Browser.I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.ioInstead of opening tabs, you",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "pubDate": "2026-12-20T07:51:46.000Z",
+      "description": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 12 # Comments: 1",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "pubDate": "2026-12-20T07:48:49.000Z",
+      "description": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 218 # Comments: 53",
+      "source": "Hacker News",
+      "category": "Tech News"
     },
     {
       "title": "AMD's Venice SoC: Navigating the Data Canals",
       "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
       "pubDate": "2026-12-20T03:36:13.000Z",
-      "description": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 17 # Comments: 0",
+      "description": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 72 # Comments: 15",
       "source": "Hacker News",
       "category": "Tech News"
     },
@@ -101,7 +149,7 @@
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
       "link": "https://compute.cheap/models/deepseek-v4-1-flash",
       "pubDate": "2026-12-20T02:44:21.000Z",
-      "description": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 101 # Comments: 39",
+      "description": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 453 # Comments: 206",
       "source": "Hacker News",
       "category": "Tech News"
     },
@@ -109,7 +157,7 @@
       "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
       "link": "https://github.com/gianklug/esp-dect",
       "pubDate": "2026-12-20T02:43:03.000Z",
-      "description": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 19 # Comments: 1",
+      "description": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 109 # Comments: 32",
       "source": "Hacker News",
       "category": "Tech News"
     },
@@ -117,55 +165,7 @@
       "title": "Claudnt: A chatbot that refuses every request",
       "link": "https://www.daniellitt.com/research-preview/",
       "pubDate": "2026-12-20T02:16:33.000Z",
-      "description": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 180 # Comments: 33",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "pubDate": "2026-12-20T00:59:15.000Z",
-      "description": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 147 # Comments: 125",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "link": "https://mrbruh.com/zoom/#exploitation",
-      "pubDate": "2026-12-19T23:40:53.000Z",
-      "description": "Article URL: https://mrbruh.com/zoom/#exploitation Comments URL: https://news.ycombinator.com/item?id=50971585 Points: 29 # Comments: 3",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Don't pay Claude API rates",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "pubDate": "2026-12-19T22:47:07.000Z",
-      "description": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 577 # Comments: 274",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "SSHush – a policy-aware SSH agent",
-      "link": "https://sshu.sh/",
-      "pubDate": "2026-12-19T22:27:57.000Z",
-      "description": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 45 # Comments: 13",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-      "pubDate": "2026-12-19T20:49:45.000Z",
-      "description": "Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/ Comments URL: https://news.ycombinator.com/item?id=50969998 Points: 59 # Comments: 23",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "pubDate": "2026-12-19T20:02:01.000Z",
-      "description": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 85 # Comments: 7",
+      "description": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 331 # Comments: 58",
       "source": "Hacker News",
       "category": "Tech News"
     },
