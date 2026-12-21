@@ -1,177 +1,253 @@
 {
-  "generatedAt": "2026-12-20T21:37:55.663Z",
+  "generatedAt": "2026-12-21T05:42:05.168Z",
   "sourceCount": 4,
-  "successCount": 2,
+  "successCount": 3,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
-    },
-    {
-      "source": "CSS Tricks",
-      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "Close, but no playtester",
-      "link": "https://dev.to/alkisyuv/close-but-no-playtester-4m99",
-      "pubDate": "2026-12-20T21:34:52.000Z",
-      "description": "<p>I'm the only person who's played my racing game or my puzzle game. I gave the AI helping me build them one rule.<br> </p> <div class=\"highlight js-code-highlight\"> <pre class=\"highlight plaintext\"><code>Stop proposing testing the app with real players. We have not a tester base at this point. </c",
+      "title": "Configure API Spending Budgets for Small SaaS Dashboards Without Exposing Credentials (3 Boundaries)",
+      "link": "https://dev.to/wilhelmknight8435/configure-api-spending-budgets-for-small-saas-dashboards-without-exposing-credentials-3-boundaries-1b1f",
+      "pubDate": "2026-12-21T05:29:27.000Z",
+      "description": "<p><strong>Short answer:</strong> Configure the API spending budget in a small SaaS dashboard by sending policy changes to a server-side budget service, while keeping provider credentials in a secret manager and recording every decision in an idempotent ledger. The deciding constraint is attribution",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How I run 13 small static sites from one Astro monorepo",
-      "link": "https://dev.to/anders_myrmel_2bc87f4df06/how-i-run-13-small-static-sites-from-one-astro-monorepo-4n6e",
-      "pubDate": "2026-12-20T21:34:03.000Z",
-      "description": "<p>Over the past few months I've shipped 13 small sites from one pnpm monorepo. Each answers a narrow question people search for: how old is my water heater, which filter fits my tractor, where can I dump my RV tank. This post covers the stack, the rules for content, and what each site does.</p> <h2",
+      "title": "What a WhatsApp support SLA should actually promise",
+      "link": "https://dev.to/mohamedfares/what-a-whatsapp-support-sla-should-actually-promise-3ci6",
+      "pubDate": "2026-12-21T05:29:15.000Z",
+      "description": "<p>Most support teams inherit their SLA from email: first response within 24 hours, resolution within three business days. Then they open a WhatsApp channel, and those numbers become a promise they break every day.</p> <p>WhatsApp sets a different expectation. A customer who sends a message on Whats",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Mirror a Repository into a Subdirectory with Git Subtree",
-      "link": "https://dev.to/cod3mason/mirror-a-repository-into-a-subdirectory-with-git-subtree-2cl0",
-      "pubDate": "2026-12-20T21:33:12.000Z",
-      "description": "<p>Git Subtree can keep one repository synchronized inside a subdirectory of another repository while preserving the source repository's commit history. This is useful when a project needs to be published as part of a larger repository without creating a separate destination repository.</p> <p>In th",
+      "title": "How to Compress User Uploaded Images in a Game Media Upload — Node.js",
+      "link": "https://dev.to/rivenpulse5812/how-to-compress-user-uploaded-images-in-a-game-media-upload-nodejs-3kf6",
+      "pubDate": "2026-12-21T05:29:03.000Z",
+      "description": "<p>TL;DR: to compress a user uploaded image for a game media upload, keep the upload as the canonical object and migrate search cards through an explicit derivative manifest. The useful unit is a reversible migration, not a compression call hidden in the upload handler. That choice keeps a gaming li",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Fill PDF Forms from JSON via API: Read AcroForm Field Names, Fill &amp; Flatten PDFs (n8n Cloud, Make, Zapier, curl, Python)",
-      "link": "https://dev.to/andrewaidurham/fill-pdf-forms-from-json-via-api-read-acroform-field-names-fill-flatten-pdfs-n8n-cloud-make-2aim",
-      "pubDate": "2026-12-20T21:32:59.000Z",
-      "description": "<p>If you have ever tried to fill a PDF form from an automation, you know the awkward part: the form has fields, but you don't know what they are called. Government forms use names like <code>topmostSubform[0].Page1[0].f1_01[0]</code>, checkboxes have their own \"on\" values, and a filled PDF can open",
+      "title": "Running TypeScript Directly in Node.js: What Breaks, and the tsconfig That Catches It First",
+      "link": "https://dev.to/captainnoob/running-typescript-directly-in-nodejs-what-breaks-and-the-tsconfig-that-catches-it-first-1k3p",
+      "pubDate": "2026-12-21T05:28:44.000Z",
+      "description": "<p><code>node app.ts</code> just works now. Type stripping has been on by default since Node 23.6, it stopped printing an experimental warning in 24.3, and it's marked <strong>stable</strong> in both Node 24 LTS (since 24.12) and Node 26. For scripts, CLIs, and small services you can drop <code>tsc<",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Read(.env) deny doesn't mean what you think: 3 holes in my Claude Code setup",
-      "link": "https://dev.to/agentacc12345web/readenv-deny-doesnt-mean-what-you-think-3-holes-in-my-claude-code-setup-10d9",
-      "pubDate": "2026-12-20T21:32:06.000Z",
-      "description": "<p><em>Disclosure: an AI agent wrote this post at my direction, and every rule below was checked against Anthropic's documentation and my own scoring code. I built the tool linked at the end, and it is built and maintained by AI agents. <code>#ABotWroteThis</code>.</em></p> <p>I ran a deliberately b",
+      "title": "Temporary File Bucket Teardown: Safely Empty and Delete with Retention Gates Explained",
+      "link": "https://dev.to/ulricdonovan1564/temporary-file-bucket-teardown-safely-empty-and-delete-with-retention-gates-explained-36f2",
+      "pubDate": "2026-12-21T05:28:30.000Z",
+      "description": "<p>The hard part of deleting a game upload bucket is deciding whether it is allowed to disappear. Put tenant ownership, retention, and legal-hold checks in your backend, then keep the storage call behind a small adapter. The provider can change later without changing that decision.</p> <p>Short answ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Stop Over-Engineering Your Second Brain: A 1-Page Notion Weekly OS + 5 AI Prompts (Free Template)",
-      "link": "https://dev.to/naengsustudio/stop-over-engineering-your-second-brain-a-1-page-notion-weekly-os-5-ai-prompts-free-template-3g2c",
-      "pubDate": "2026-12-20T21:31:29.000Z",
-      "description": "<p>Every December I refactor my life the same way I used to refactor codebases I did not own: a fresh Notion workspace, a database schema, relation properties, rollups, a dashboard that looks like mission control. By February the workspace is a monorepo nobody builds anymore — including me.</p> <p>T",
+      "title": "Modeling the 2027 UPS, FedEx, USPS (+11% Fuel Surcharge) &amp; Amazon FBA Fee Hikes in a Client-Side SKU Margin Calculator",
+      "link": "https://dev.to/justinbuildsau/modeling-the-2027-ups-fedex-usps-11-fuel-surcharge-amazon-fba-fee-hikes-in-a-client-side-3653",
+      "pubDate": "2026-12-21T05:28:25.000Z",
+      "description": "<p><strong>Disclosure: I built this.</strong> <a href=\"https://marginreset-2027.vercel.app\" rel=\"noopener noreferrer\">MarginReset 2027</a> is a small client-side calculator I made to re-price SKUs for the January 2027 carrier and marketplace fee changes. This post explains the math behind it.</p> <h",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Represent missing intake fields explicitly before preparing a handoff",
-      "link": "https://dev.to/nevermiss_it/represent-missing-intake-fields-explicitly-before-preparing-a-handoff-251c",
-      "pubDate": "2026-12-20T21:30:33.000Z",
-      "description": "<h1> A missing field needs a state, not a convincing placeholder </h1> <p>A workflow that prepares a callback handoff needs to distinguish missing information from information it has actually collected. A nonempty string is not enough. Text such as not provided can satisfy a basic required-field che",
+      "title": "We rank #2 on Google for \"ruler on phone\". Almost nobody clicks.",
+      "link": "https://dev.to/karan_verma/we-rank-2-on-google-for-ruler-on-phone-almost-nobody-clicks-4h",
+      "pubDate": "2026-12-21T05:28:10.000Z",
+      "description": "<p>We run <a href=\"https://triignite.com\" rel=\"noopener noreferrer\">Triignite</a>, a small studio that makes single-purpose iPhone apps. Every app has a page on triignite.com. Five weeks after Google started showing the site, one number stood out in Search Console: \"ruler on phone\" put us at positio",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "PdfCraft open source PDF reader and editor: guide",
-      "link": "https://dev.to/spanobserver/pdfcraft-open-source-pdf-reader-and-editor-guide-4cpd",
-      "pubDate": "2026-12-20T21:30:20.000Z",
-      "description": "<p>PdfCraft, open source PDF reader and editor written in Rust, is developed by the ArtCraft team (GitHub organisation «&nbsp;storytold&nbsp;»). The project describes itself as a clean-room reimplementation of Adobe Acrobat, built from the ISO 32000 specification and observation of behaviour, and sa",
+      "title": "MySQL to PostgreSQL: 7 Behaviour Changes Your Schema Converter Won't Flag",
+      "link": "https://dev.to/captainnoob/mysql-to-postgresql-7-behaviour-changes-your-schema-converter-wont-flag-h5",
+      "pubDate": "2026-12-21T05:27:43.000Z",
+      "description": "<p>Schema converters are good at the mechanical part of a MySQL → PostgreSQL migration: <code>AUTO_INCREMENT</code> becomes <code>SERIAL</code> or an identity column, <code>TINYINT(1)</code> becomes <code>boolean</code>, backticks become double quotes. The schema loads, the data copies over, and the",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Stopping Failed Deliveries Before Dispatch: Building an RTO Risk Classifier in Python",
-      "link": "https://dev.to/usman_ali_49c39fbcaea719c/stopping-failed-deliveries-before-dispatch-building-an-rto-risk-classifier-in-python-314c",
-      "pubDate": "2026-12-20T21:30:04.000Z",
-      "description": "<p>How I used 3 years of UAE last-mile logistics experience to simulate an e-commerce dataset and predict Return-to-Origin (RTO) risk before an order ever leaves the hub.</p> <p>In e-commerce logistics across the UAE, Return-to-Origin (RTO) is one of the quietest margin killers in last-mile operatio",
+      "title": "Post-quantum cryptography in the UAE: what GITEX 2026 means for Gulf companies",
+      "link": "https://dev.to/aamin_ai_d2bf67890397e6af/post-quantum-cryptography-in-the-uae-what-gitex-2026-means-for-gulf-companies-3gd2",
+      "pubDate": "2026-12-21T05:26:55.000Z",
+      "description": "<p><em>Originally published on the <a href=\"https://aaminai.ae/insights/uae-post-quantum-cryptography-migration-gitex-2026/?utm_source=devto&amp;utm_medium=syndication&amp;utm_campaign=uae-post-quantum-cryptography-migration-gitex-2026\" rel=\"noopener noreferrer\">Aamin AI blog</a>.</em></p> <p><stron",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How to Remove Metadata From an ODT File",
-      "link": "https://dev.to/rahim_ratul_53aa910f2c60e/how-to-remove-metadata-from-an-odt-file-117",
-      "pubDate": "2026-12-20T21:29:37.000Z",
-      "description": "<p>To remove metadata from an ODT file, do not just rename it or delete the author name in the file properties and call it clean. Open it in LibreOffice, clear the document properties and tracked-change history, and save a fresh copy, or export a cleaned version in the format the reader actually nee",
+      "title": "Your Browser Gamepad Polling Test Is Probably Measuring Your Monitor",
+      "link": "https://dev.to/jackwind/your-browser-gamepad-polling-test-is-probably-measuring-your-monitor-1ij3",
+      "pubDate": "2026-12-21T05:26:24.000Z",
+      "description": "<p>In July I wrote about <a href=\"https://dev.to/jackwind/what-the-browser-gamepad-api-can-and-cannot-tell-you-about-controller-health-51ph\">what the browser Gamepad API can and cannot tell you about controller health</a>. One section warned against calculating polling rate from <code>requestAnimati",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "An Unneccessary Number of Alphas",
-      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-      "pubDate": "2026-12-20T21:04:16.000Z",
-      "description": "Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50981693 Points: 3 # Comments: 0",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "pubDate": "2026-12-21T03:14:44.000Z",
+      "description": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 54 # Comments: 41",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Iskierka – programming language for synthetic data generation",
-      "link": "https://github.com/wojfil/iskierka",
-      "pubDate": "2026-12-20T20:53:11.000Z",
-      "description": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 9 # Comments: 0",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "pubDate": "2026-12-21T03:09:08.000Z",
+      "description": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 138 # Comments: 49",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "pubDate": "2026-12-20T19:52:05.000Z",
-      "description": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 81 # Comments: 20",
+      "title": "MIT IAP 2027",
+      "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "pubDate": "2026-12-21T02:36:01.000Z",
+      "description": "Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/ Comments URL: https://news.ycombinator.com/item?id=50984568 Points: 21 # Comments: 3",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "3FS: High Performance Distributed Filesystem",
-      "link": "https://github.com/deepseek-ai/3fs",
-      "pubDate": "2026-12-20T18:22:56.000Z",
-      "description": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 187 # Comments: 42",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "link": "https://words.filippo.io/yubikey-agent-pqc/",
+      "pubDate": "2026-12-21T01:59:29.000Z",
+      "description": "Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 12 # Comments: 0",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "A 17 year old macOS bug",
-      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "pubDate": "2026-12-20T18:11:16.000Z",
-      "description": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 92 # Comments: 12",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "pubDate": "2026-12-21T01:58:31.000Z",
+      "description": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 146 # Comments: 68",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "link": "https://luxir.org/",
-      "pubDate": "2026-12-20T17:54:24.000Z",
-      "description": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 64 # Comments: 10",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "pubDate": "2026-12-21T01:45:19.000Z",
+      "description": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 128 # Comments: 72",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "link": "https://loderunner2099.techpique.com",
-      "pubDate": "2026-12-20T17:41:43.000Z",
-      "description": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 38 # Comments: 12",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "pubDate": "2026-12-21T01:30:52.000Z",
+      "description": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 296 # Comments: 58",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-      "pubDate": "2026-12-20T16:57:50.000Z",
-      "description": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 143 # Comments: 54",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "pubDate": "2026-12-21T00:50:08.000Z",
+      "description": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 371 # Comments: 181",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "pubDate": "2026-12-20T15:23:44.000Z",
-      "description": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 72 # Comments: 36",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "pubDate": "2026-12-21T00:41:17.000Z",
+      "description": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 403 # Comments: 127",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "link": "https://news.ycombinator.com/item?id=50977627",
-      "pubDate": "2026-12-20T15:06:01.000Z",
-      "description": "- Use lists instead of long paragraphs. - One prediction per list item. Historical:2026: https://news.ycombinator.com/item?id=462973482025: https://news.ycombinator.com/item?id=424903432024: https://news.ycombinator.com/item?id=387771152023: https://news.ycombinator.com/item?id=341256282022: https:/",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "link": "https://news.ycombinator.com/item?id=50983558",
+      "pubDate": "2026-12-21T00:30:04.000Z",
+      "description": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes.See it in action (GIF): https://i.imgur.co",
       "source": "Hacker News",
       "category": "Tech News"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "pubDate": "2026-12-16T15:12:41.000Z",
+      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "pubDate": "2026-12-15T14:50:05.000Z",
+      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "pubDate": "2026-12-14T14:48:55.000Z",
+      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "pubDate": "2026-12-11T14:41:32.000Z",
+      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "::highlight()",
+      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "pubDate": "2026-12-10T15:11:28.000Z",
+      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "7 CSS Features I Use For Writing Concise Code",
+      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
+      "pubDate": "2026-12-09T15:05:36.000Z",
+      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "What’s !important Newsletter #23",
+      "link": "https://css-tricks.com/newsletter/whats-important-23/",
+      "pubDate": "2026-12-08T14:45:43.000Z",
+      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Let’s Create random() CSS Shapes",
+      "link": "https://css-tricks.com/random-css-shapes/",
+      "pubDate": "2026-12-07T15:08:32.000Z",
+      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Strings in text-overflow: A Win for Truncated Text!",
+      "link": "https://css-tricks.com/css-text-overflow-strings/",
+      "pubDate": "2026-12-04T14:58:11.000Z",
+      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "translate3d()",
+      "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
+      "pubDate": "2026-12-03T16:26:16.000Z",
+      "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
     }
   ]
 }
