@@ -1,253 +1,177 @@
 {
-  "generatedAt": "2026-12-21T05:42:05.168Z",
+  "generatedAt": "2026-12-21T15:25:30.844Z",
   "sourceCount": 4,
-  "successCount": 3,
+  "successCount": 2,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "CSS Tricks",
+      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "Configure API Spending Budgets for Small SaaS Dashboards Without Exposing Credentials (3 Boundaries)",
-      "link": "https://dev.to/wilhelmknight8435/configure-api-spending-budgets-for-small-saas-dashboards-without-exposing-credentials-3-boundaries-1b1f",
-      "pubDate": "2026-12-21T05:29:27.000Z",
-      "description": "<p><strong>Short answer:</strong> Configure the API spending budget in a small SaaS dashboard by sending policy changes to a server-side budget service, while keeping provider credentials in a secret manager and recording every decision in an idempotent ledger. The deciding constraint is attribution",
+      "title": "Empty Group, Granted Model: A Pre-Rollout Check",
+      "link": "https://dev.to/annabianchi948/empty-group-granted-model-a-pre-rollout-check-4b01",
+      "pubDate": "2026-12-21T15:25:27.000Z",
+      "description": "<p>A model grant can look complete in an admin editor while the team that is supposed to use it has no members yet. That is an access-governance gap, not a UI bug: in a private AI deployment, the grant and the audience are separate records. The takeaway is to verify group membership before announcin",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "What a WhatsApp support SLA should actually promise",
-      "link": "https://dev.to/mohamedfares/what-a-whatsapp-support-sla-should-actually-promise-3ci6",
-      "pubDate": "2026-12-21T05:29:15.000Z",
-      "description": "<p>Most support teams inherit their SLA from email: first response within 24 hours, resolution within three business days. Then they open a WhatsApp channel, and those numbers become a promise they break every day.</p> <p>WhatsApp sets a different expectation. A customer who sends a message on Whats",
+      "title": "The host-API heuristic that was right on my laptop's microphone, then wrong a week later, on the same laptop",
+      "link": "https://dev.to/alexrivers_builds/the-host-api-heuristic-that-was-right-on-my-laptops-microphone-then-wrong-a-week-later-on-the-pp9",
+      "pubDate": "2026-12-21T15:25:01.000Z",
+      "description": "<p>Continuing the field notes on building a local, offline voice assistant: if you haven't seen <a href=\"https://dev.to/alexrivers_builds/i-recorded-10-seconds-of-audio-the-file-was-554-seconds-long-the-bug-that-broke-my-voice-5epa\">the microphone that lied about delivering real audio</a> or <a href",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How to Compress User Uploaded Images in a Game Media Upload — Node.js",
-      "link": "https://dev.to/rivenpulse5812/how-to-compress-user-uploaded-images-in-a-game-media-upload-nodejs-3kf6",
-      "pubDate": "2026-12-21T05:29:03.000Z",
-      "description": "<p>TL;DR: to compress a user uploaded image for a game media upload, keep the upload as the canonical object and migrate search cards through an explicit derivative manifest. The useful unit is a reversible migration, not a compression call hidden in the upload handler. That choice keeps a gaming li",
+      "title": "I forced 16kHz on every microphone recording on Windows. It corrupted the audio with zero errors.",
+      "link": "https://dev.to/alexrivers_builds/i-forced-16khz-on-every-microphone-recording-on-windows-it-corrupted-the-audio-with-zero-errors-390o",
+      "pubDate": "2026-12-21T15:24:21.000Z",
+      "description": "<p>Picking up the wake-word voice assistant series: <a href=\"https://dev.to/alexrivers_builds/i-recorded-10-seconds-of-audio-the-file-was-554-seconds-long-the-bug-that-broke-my-voice-5epa\">last time</a> was the microphone that reported healthy levels while delivering the wrong audio, and the local L",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Running TypeScript Directly in Node.js: What Breaks, and the tsconfig That Catches It First",
-      "link": "https://dev.to/captainnoob/running-typescript-directly-in-nodejs-what-breaks-and-the-tsconfig-that-catches-it-first-1k3p",
-      "pubDate": "2026-12-21T05:28:44.000Z",
-      "description": "<p><code>node app.ts</code> just works now. Type stripping has been on by default since Node 23.6, it stopped printing an experimental warning in 24.3, and it's marked <strong>stable</strong> in both Node 24 LTS (since 24.12) and Node 26. For scripts, CLIs, and small services you can drop <code>tsc<",
+      "title": "Sentry traced 90 of my Claude Code runs. 9% of the tokens were 57% of the bill.",
+      "link": "https://dev.to/jaypokale/sentry-traced-90-of-my-claude-code-runs-9-of-the-tokens-were-57-of-the-bill-4fn7",
+      "pubDate": "2026-12-21T15:24:10.000Z",
+      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/sentry-2026-12-02\">Sentry Agent Tracing Challenge</a></em></p> <h2> What I Built </h2> <p>I maintain <a href=\"https://github.com/JayPokale/Chisle\" rel=\"noopener noreferrer\">Chisle</a>, an open-source plugin that cuts what Claude ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Temporary File Bucket Teardown: Safely Empty and Delete with Retention Gates Explained",
-      "link": "https://dev.to/ulricdonovan1564/temporary-file-bucket-teardown-safely-empty-and-delete-with-retention-gates-explained-36f2",
-      "pubDate": "2026-12-21T05:28:30.000Z",
-      "description": "<p>The hard part of deleting a game upload bucket is deciding whether it is allowed to disappear. Put tenant ownership, retention, and legal-hold checks in your backend, then keep the storage call behind a small adapter. The provider can change later without changing that decision.</p> <p>Short answ",
+      "title": "What are your goals for the week? #210 Merry Christmas",
+      "link": "https://dev.to/jarvisscript/what-are-your-goals-for-the-week-210-merry-christmas-1cem",
+      "pubDate": "2026-12-21T15:23:28.000Z",
+      "description": "<p>It's Christmas week. School is out time to get ready for the holiday.</p> <p>Looks live DEV has been updated. I see some cool visualizations on my analytics. Gonna spend some time looks at the changes.</p> <p>&nbsp;</p> <h2> What are your goals for the week? </h2> <ul> <li>What are you building t",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Modeling the 2027 UPS, FedEx, USPS (+11% Fuel Surcharge) &amp; Amazon FBA Fee Hikes in a Client-Side SKU Margin Calculator",
-      "link": "https://dev.to/justinbuildsau/modeling-the-2027-ups-fedex-usps-11-fuel-surcharge-amazon-fba-fee-hikes-in-a-client-side-3653",
-      "pubDate": "2026-12-21T05:28:25.000Z",
-      "description": "<p><strong>Disclosure: I built this.</strong> <a href=\"https://marginreset-2027.vercel.app\" rel=\"noopener noreferrer\">MarginReset 2027</a> is a small client-side calculator I made to re-price SKUs for the January 2027 carrier and marketplace fee changes. This post explains the math behind it.</p> <h",
+      "title": "Grok Build Cloud Macs: Build iOS Apps Without Owning a Mac",
+      "link": "https://dev.to/arhan_khan/grok-build-cloud-macs-build-ios-apps-without-owning-a-mac-37hf",
+      "pubDate": "2026-12-21T15:23:11.000Z",
+      "description": "<p>xAI's Grok Build, the platform formerly known as Cursor, added macOS Cloud Agents and Android emulators, reported in the 20 December 2026 AI digest. The Macs run on Apple silicon VMs with macOS 26 Tahoe and Xcode 27.2 by default, and you can pin Xcode 16.4, 26.6, 27.1 or 27.2. iOS Simulators come",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "We rank #2 on Google for \"ruler on phone\". Almost nobody clicks.",
-      "link": "https://dev.to/karan_verma/we-rank-2-on-google-for-ruler-on-phone-almost-nobody-clicks-4h",
-      "pubDate": "2026-12-21T05:28:10.000Z",
-      "description": "<p>We run <a href=\"https://triignite.com\" rel=\"noopener noreferrer\">Triignite</a>, a small studio that makes single-purpose iPhone apps. Every app has a page on triignite.com. Five weeks after Google started showing the site, one number stood out in Search Console: \"ruler on phone\" put us at positio",
+      "title": "StackCost weekly n8n hosting price check (Dec 21, 2026)",
+      "link": "https://dev.to/selfhostcalc/stackcost-weekly-n8n-hosting-price-check-dec-21-2026-2082",
+      "pubDate": "2026-12-21T15:23:03.000Z",
+      "description": "<p>This is my weekly check of what it really costs to run n8n on the hosts people ask about most. On Dec 21, 2026 I re-checked every price on each host's own pricing page (or public API).</p> <p><strong>Short version: a quiet week. The only price change I found is Hostinger's n8n plan VM 2, which we",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "MySQL to PostgreSQL: 7 Behaviour Changes Your Schema Converter Won't Flag",
-      "link": "https://dev.to/captainnoob/mysql-to-postgresql-7-behaviour-changes-your-schema-converter-wont-flag-h5",
-      "pubDate": "2026-12-21T05:27:43.000Z",
-      "description": "<p>Schema converters are good at the mechanical part of a MySQL → PostgreSQL migration: <code>AUTO_INCREMENT</code> becomes <code>SERIAL</code> or an identity column, <code>TINYINT(1)</code> becomes <code>boolean</code>, backticks become double quotes. The schema loads, the data copies over, and the",
+      "title": "Four small faults that survive every launch review",
+      "link": "https://dev.to/jinesh-goud/four-small-faults-that-survive-every-launch-review-1il9",
+      "pubDate": "2026-12-21T15:22:30.000Z",
+      "description": "<p>Four faults found on live product pages today. None is a design problem, none shows up in a click-through, and each one is a five-minute fix. Names left out, findings exact.</p> <h2> 1. An index that routes readers off your domain </h2> <p>A property and location data API had a docs index where e",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Post-quantum cryptography in the UAE: what GITEX 2026 means for Gulf companies",
-      "link": "https://dev.to/aamin_ai_d2bf67890397e6af/post-quantum-cryptography-in-the-uae-what-gitex-2026-means-for-gulf-companies-3gd2",
-      "pubDate": "2026-12-21T05:26:55.000Z",
-      "description": "<p><em>Originally published on the <a href=\"https://aaminai.ae/insights/uae-post-quantum-cryptography-migration-gitex-2026/?utm_source=devto&amp;utm_medium=syndication&amp;utm_campaign=uae-post-quantum-cryptography-migration-gitex-2026\" rel=\"noopener noreferrer\">Aamin AI blog</a>.</em></p> <p><stron",
+      "title": "Nine stages of a breach, mapped to AWS defenses",
+      "link": "https://dev.to/_76130e67067eab4c8510/nine-stages-of-a-breach-mapped-to-aws-defenses-okp",
+      "pubDate": "2026-12-21T15:22:21.000Z",
+      "description": "<h2> Stages, not a single event </h2> <p>AWS has plenty of services that block attacks: GuardDuty, WAF, IAM. What is less often clear is which stage of a breach each one addresses.</p> <p>A breach does not happen in one step. It starts with recon from the outside, builds a foothold, expands privileg",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Your Browser Gamepad Polling Test Is Probably Measuring Your Monitor",
-      "link": "https://dev.to/jackwind/your-browser-gamepad-polling-test-is-probably-measuring-your-monitor-1ij3",
-      "pubDate": "2026-12-21T05:26:24.000Z",
-      "description": "<p>In July I wrote about <a href=\"https://dev.to/jackwind/what-the-browser-gamepad-api-can-and-cannot-tell-you-about-controller-health-51ph\">what the browser Gamepad API can and cannot tell you about controller health</a>. One section warned against calculating polling rate from <code>requestAnimati",
+      "title": "The Honeypot Paradox: Why I Built Reusable KYC With Zero ID Storage",
+      "link": "https://dev.to/konrad_janica/the-honeypot-paradox-why-i-built-reusable-kyc-with-zero-id-storage-3ipm",
+      "pubDate": "2026-12-21T15:22:14.000Z",
+      "description": "<p><em>Every time an app asks you to upload your driver’s licence, it builds tomorrow’s data breach. Here is the cryptographic architecture we used to make Australian identity verification reusable across the web—while storing zero raw IDs, selfies, or dates of birth.</em></p> <p>If you live in Aust",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-      "pubDate": "2026-12-21T03:14:44.000Z",
-      "description": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 54 # Comments: 41",
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "pubDate": "2026-12-21T14:31:34.000Z",
+      "description": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 33 # Comments: 1",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "pubDate": "2026-12-21T03:09:08.000Z",
-      "description": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 138 # Comments: 49",
+      "title": "Darktable 5.8.0 Released",
+      "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "pubDate": "2026-12-21T14:25:54.000Z",
+      "description": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 21 # Comments: 6",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "MIT IAP 2027",
-      "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
-      "pubDate": "2026-12-21T02:36:01.000Z",
-      "description": "Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/ Comments URL: https://news.ycombinator.com/item?id=50984568 Points: 21 # Comments: 3",
+      "title": "OpenAI Voyager announced",
+      "link": "https://openai.com/index/voyager/",
+      "pubDate": "2026-12-21T13:58:01.000Z",
+      "description": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 178 # Comments: 135",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "link": "https://words.filippo.io/yubikey-agent-pqc/",
-      "pubDate": "2026-12-21T01:59:29.000Z",
-      "description": "Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 12 # Comments: 0",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics/",
+      "pubDate": "2026-12-21T13:56:21.000Z",
+      "description": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 48 # Comments: 8",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "pubDate": "2026-12-21T01:58:31.000Z",
-      "description": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 146 # Comments: 68",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "pubDate": "2026-12-21T12:54:46.000Z",
+      "description": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 114 # Comments: 39",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "pubDate": "2026-12-21T01:45:19.000Z",
-      "description": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 128 # Comments: 72",
+      "title": "I am not afraid for the future of mathematics",
+      "link": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "pubDate": "2026-12-21T12:25:03.000Z",
+      "description": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 30 # Comments: 26",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "pubDate": "2026-12-21T01:30:52.000Z",
-      "description": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 296 # Comments: 58",
+      "title": "Meta Spies on Muse Conversations",
+      "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "pubDate": "2026-12-21T12:23:01.000Z",
+      "description": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 174 # Comments: 76",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "pubDate": "2026-12-21T00:50:08.000Z",
-      "description": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 371 # Comments: 181",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "link": "https://actionmeshv2.rsabathier.com/",
+      "pubDate": "2026-12-21T12:01:44.000Z",
+      "description": "Article URL: https://actionmeshv2.rsabathier.com/ Comments URL: https://news.ycombinator.com/item?id=50989370 Points: 78 # Comments: 15",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "pubDate": "2026-12-21T00:41:17.000Z",
-      "description": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 403 # Comments: 127",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "pubDate": "2026-12-21T09:47:28.000Z",
+      "description": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 261 # Comments: 87",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-      "link": "https://news.ycombinator.com/item?id=50983558",
-      "pubDate": "2026-12-21T00:30:04.000Z",
-      "description": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes.See it in action (GIF): https://i.imgur.co",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "pubDate": "2026-12-21T09:32:34.000Z",
+      "description": "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 843 # Comments: 351",
       "source": "Hacker News",
       "category": "Tech News"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "pubDate": "2026-12-16T15:12:41.000Z",
-      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "pubDate": "2026-12-15T14:50:05.000Z",
-      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "pubDate": "2026-12-14T14:48:55.000Z",
-      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "pubDate": "2026-12-11T14:41:32.000Z",
-      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "::highlight()",
-      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
-      "pubDate": "2026-12-10T15:11:28.000Z",
-      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "7 CSS Features I Use For Writing Concise Code",
-      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
-      "pubDate": "2026-12-09T15:05:36.000Z",
-      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "What’s !important Newsletter #23",
-      "link": "https://css-tricks.com/newsletter/whats-important-23/",
-      "pubDate": "2026-12-08T14:45:43.000Z",
-      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Let’s Create random() CSS Shapes",
-      "link": "https://css-tricks.com/random-css-shapes/",
-      "pubDate": "2026-12-07T15:08:32.000Z",
-      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Strings in text-overflow: A Win for Truncated Text!",
-      "link": "https://css-tricks.com/css-text-overflow-strings/",
-      "pubDate": "2026-12-04T14:58:11.000Z",
-      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "translate3d()",
-      "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
-      "pubDate": "2026-12-03T16:26:16.000Z",
-      "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
     }
   ]
 }
