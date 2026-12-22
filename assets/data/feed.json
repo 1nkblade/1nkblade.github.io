@@ -1,253 +1,177 @@
 {
-  "generatedAt": "2026-12-22T00:36:54.070Z",
+  "generatedAt": "2026-12-22T14:02:48.739Z",
   "sourceCount": 4,
-  "successCount": 3,
+  "successCount": 2,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "CSS Tricks",
+      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "Software Just Beat a Hardware Generation: OpenAI Voyager &amp; GPT-Ada",
-      "link": "https://dev.to/jian_hong_5afb8bc1ea45789/software-just-beat-a-hardware-generation-openai-voyager-gpt-ada-447m",
-      "pubDate": "2026-12-22T00:26:32.000Z",
-      "description": "<p>Most teams assume cutting inference spend by 50% or more means waiting for next-generation silicon. OpenAI's new Voyager announcement with GPT-Ada makes a strong case that software optimization can deliver a full hardware generation on its own.</p> <p>Using Codex with GPU access, GPT-Ada coordina",
+      "title": "Gated Open-Weights Models: How to Audit Licenses, Active Parameters, and Benchmark Restrictions",
+      "link": "https://dev.to/phantom-byte/gated-open-weights-models-how-to-audit-licenses-active-parameters-and-benchmark-restrictions-3m3d",
+      "pubDate": "2026-12-22T14:02:00.000Z",
+      "description": "<p>Reflection AI released <a href=\"https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models\" rel=\"noopener noreferrer\">Beam 2.0 Base</a> today: 839 billion total parameters, 39 billion active per token, a",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "CVE-2026-146045 and the Trust Boundary Around NVMe Fabrics Controllers",
-      "link": "https://dev.to/zachariahwhitfield/cve-2026-146045-and-the-trust-boundary-around-nvme-fabrics-controllers-113i",
-      "pubDate": "2026-12-22T00:26:26.000Z",
-      "description": "<h1> CVE-2026-146045 and the Trust Boundary Around NVMe Fabrics Controllers </h1> <p>CVE-2026-146045 places security weight on the identity and behavior of an NVMe fabrics peer. In the CNA scenario, the attacker is the peer that supplies Identify Controller data during initial connect and reconnect.",
+      "title": "Take Card Payments and Run a Register From Java",
+      "link": "https://dev.to/codenameone/take-card-payments-and-run-a-register-from-java-1od",
+      "pubDate": "2026-12-22T14:01:30.000Z",
+      "description": "<p><em>Originally published on <a href=\"https://www.codenameone.com/blog/card-terminals-and-pos-hardware/\" rel=\"noopener noreferrer\">codenameone.com</a> on December 15, 2026.</em></p> <p><a href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/ht",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Wave-Based Recovery for Multi-Pillar Operations: Isolated Worktrees &amp; Rate-Limit Respect",
-      "link": "https://dev.to/kanta13jp1/wave-based-recovery-for-multi-pillar-operations-isolated-worktrees-rate-limit-respect-4g5l",
-      "pubDate": "2026-12-22T00:25:59.000Z",
-      "description": "<p>Managing over 140 automated engineering, content, and operational tracks means a single host memory crunch or platform rate limit can leave dozens of tracks stalled simultaneously.</p> <p>Rushing to push everything at once causes dirty-tree contamination, duplicate publishes, and platform cooldow",
+      "title": "Why your TikTok API posts come out private, with comments off",
+      "link": "https://dev.to/publora/why-your-tiktok-api-posts-come-out-private-with-comments-off-4k27",
+      "pubDate": "2026-12-22T14:00:02.000Z",
+      "description": "<p>The first video you post through TikTok's Content Posting API often comes out private, whatever you sent. Then you find out that comments, Duet and Stitch are supposed to start switched off. Neither is a bug in your code. TikTok writes these rules down, and once you've read them, most of the odd ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "FSCSS 1.2.7 — hex() palettes, uri() SVG masks, and a pure-CSS fan graph",
-      "link": "https://dev.to/fscss-ttr/fscss-127-hex-palettes-uri-svg-masks-and-a-pure-css-fan-graph-4fll",
-      "pubDate": "2026-12-22T00:25:35.000Z",
-      "description": "<p>FSCSS <strong>1.2.7</strong> is out. Three utilities matter most in day-to-day work, and one new module is already using them for real UI.</p> <h2> Install </h2> <div class=\"highlight js-code-highlight\"> <pre class=\"highlight shell\"><code>npm install fscss@1.2.7 </code></pre> </div> <div class=\"h",
+      "title": "How to decode Base64 text or a file, free and private",
+      "link": "https://dev.to/toolmello/how-to-decode-base64-text-or-a-file-free-and-private-1jn8",
+      "pubDate": "2026-12-22T14:00:00.000Z",
+      "description": "<p>To decode Base64, open the <a href=\"https://toolmello.com/base64-encode-decode\" rel=\"noopener noreferrer\">Base64 tool</a>, click <strong>Decode</strong> and paste the string. If it holds text, you'll read it straight away under <strong>Result</strong>. If it holds a file, such as a PNG or a PDF, ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Zero-PII Log Hygiene Without Weakening Your Privacy Gates (Batch #185)",
-      "link": "https://dev.to/kanta13jp1/zero-pii-log-hygiene-without-weakening-your-privacy-gates-batch-185-3ji6",
-      "pubDate": "2026-12-22T00:25:34.000Z",
-      "description": "<p>When an automated privacy or zero-PII gate fails because a single legacy log heading contains a raw workstation directory path, the worst reflex is to loosen the regex or add an ad-hoc allowlist.</p> <p>In a real operational incident on <code>2026-12-22</code>, my monitoring suite dropped a readi",
+      "title": "Subnet routers and exit nodes",
+      "link": "https://dev.to/xhelato/subnet-routers-and-exit-nodes-bc6",
+      "pubDate": "2026-12-22T14:00:00.000Z",
+      "description": "<p>Until now, a device on your network could reach the other devices on it, and nothing else. That covers most of what people need, but not the printer in the office, the database in a VPC you can't install an app on, or a laptop on hotel Wi-Fi that should browse from somewhere safer. Two new featur",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How to Filter Google Maps Exports for Businesses Stuck on Facebook, Booking, or Directory Links (No Extra Crawling)",
-      "link": "https://dev.to/mooretechsolutions/how-to-filter-google-maps-exports-for-businesses-stuck-on-facebook-booking-or-directory-links-no-lhb",
-      "pubDate": "2026-12-22T00:25:07.000Z",
-      "description": "<p>If you build local websites or run lead-gen pipelines for agencies, you've probably tried filtering a Google Maps export for <code>website === \"\"</code>.</p> <p>It works for the obvious rows, but it misses a huge chunk of real prospects: local businesses whose \"website\" field is actually a <stron",
+      "title": "SYLIRI ACT: connecting your AI assistant to your own Chrome and Mac, with approvals",
+      "link": "https://dev.to/syliri_apps/syliri-act-connecting-your-ai-assistant-to-your-own-chrome-and-mac-with-approvals-51mi",
+      "pubDate": "2026-12-22T14:00:00.000Z",
+      "description": "<p>Chat assistants are great at telling you what to do, but you still have to click through everything yourself. I built SYLIRI ACT to close that gap.</p> <p>ACT connects your AI (Claude, ChatGPT, Cursor or a local Ollama model) to your real Chrome, with the logins you already have, and to folders y",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Two lanes, one operation: running desktop antidetect profiles next to iPhone Safari sessions without mixing them up",
-      "link": "https://dev.to/driftstack/two-lanes-one-operation-running-desktop-antidetect-profiles-next-to-iphone-safari-sessions-48im",
-      "pubDate": "2026-12-22T00:25:06.000Z",
-      "description": "<p>Most multi-account teams already run accounts in a desktop antidetect browser. Adding an iPhone Safari session for the mobile-web flows does not replace that setup. It adds a second lane. The problems people hit come from blurring the two, not from either one alone.</p> <p>Here are the four rules",
+      "title": "Clean an email list before you send: what you can check without sending a single message",
+      "link": "https://dev.to/rowline_data/clean-an-email-list-before-you-send-what-you-can-check-without-sending-a-single-message-5dfn",
+      "pubDate": "2026-12-22T14:00:00.000Z",
+      "description": "<p>A bounced email costs more than the send. Enough of them and your domain's reputation drops, and then the good addresses stop getting your mail too.</p> <p>Full verification services connect to the recipient's mail server and probe the mailbox. That is slow, costs around a cent per address, and m",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Retrying Failed Jobs Infrastructure: SQS, RabbitMQ, Managed Queue Trade-offs for EU SaaS",
-      "link": "https://dev.to/brodyvance2149/retrying-failed-jobs-infrastructure-sqs-rabbitmq-managed-queue-trade-offs-for-eu-saas-4del",
-      "pubDate": "2026-12-22T00:25:05.000Z",
-      "description": "<p><strong>Short answer:</strong> For a small US/EU SaaS, choose a managed queue with delayed retry and a DLQ unless AWS integration makes SQS simpler or broker control justifies RabbitMQ.</p> <p>A renewal reminder should wait until the merchant's business deadline, then survive a transient payment ",
+      "title": "Move a website from cPanel to your own server",
+      "link": "https://dev.to/amirapanel/move-a-website-from-cpanel-to-your-own-server-57gj",
+      "pubDate": "2026-12-22T14:00:00.000Z",
+      "description": "<p><em>I work on Amira Panel. This tutorial was drafted with AI help from our fact-checked video script.</em></p> <blockquote> <p>Importing from cPanel is a paid feature of Solo Full and Amira Agency; it is not in the free, open-source Community edition.</p> </blockquote> <p>In this tutorial, we mov",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Model a cancellation request as separate booking and payment states",
-      "link": "https://dev.to/officialmailkr/model-a-cancellation-request-as-separate-booking-and-payment-states-egj",
-      "pubDate": "2026-12-22T00:24:31.000Z",
-      "description": "<p><a href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F71qbwimwagmrn29p5g5w.png\" class=\"article-body-image-wrapper\"><img src=\"https://media2.dev.to/dynamic/image/",
+      "title": "Nginx 502 Bad Gateway With PHP-FPM: Causes and How to Fix It",
+      "link": "https://dev.to/yokepost/nginx-502-bad-gateway-with-php-fpm-causes-and-how-to-fix-it-1fnl",
+      "pubDate": "2026-12-22T14:00:00.000Z",
+      "description": "<p><strong>Quick Fix:</strong> A <strong>502 Bad Gateway</strong> from Nginx means Nginx is running but could not get a valid response from the backend, usually <strong>PHP-FPM</strong> on WordPress and PHP sites. Check <code>sudo tail -n 50 /var/log/nginx/error.log</code> first: the message tells y",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Stolen to used in under a minute",
-      "link": "https://dev.to/alexdev13/stolen-to-used-in-under-a-minute-4pb9",
-      "pubDate": "2026-12-22T00:23:06.000Z",
-      "description": "<p><em>Originally published at <a href=\"https://tothenoc.substack.com/p/stolen-to-used-in-under-a-minute\" rel=\"noopener noreferrer\">tothenoc.substack.com</a></em></p> <p><em>I left a fake cloud key on two servers for twelve days. 138 addresses used it. 107 of them never visited the servers.</em></p>",
+      "title": "NestJS 500 'Internal Server Error' With No Logs: How to Fix",
+      "link": "https://dev.to/try_relia/nestjs-500-internal-server-error-with-no-logs-how-to-fix-2k21",
+      "pubDate": "2026-12-22T14:00:00.000Z",
+      "description": "<p><em>I'm building <a href=\"https://tryrelia.com/r/viraj\" rel=\"noopener noreferrer\">Relia</a>, a monitoring agent for small teams without an SRE. This guide was first published on the <a href=\"https://tryrelia.com/blog/nestjs-internal-server-error-no-logs-production\" rel=\"noopener noreferrer\">Relia",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Apple Container",
-      "link": "https://github.com/apple/container",
-      "pubDate": "2026-12-21T23:42:42.000Z",
-      "description": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 16 # Comments: 3",
+      "title": "Linux on Apple Silicon M1-M6",
+      "link": "https://aurorasilicon.org/",
+      "pubDate": "2026-12-22T13:38:26.000Z",
+      "description": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 6 # Comments: 3",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "pubDate": "2026-12-21T23:34:20.000Z",
-      "description": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 254 # Comments: 62",
+      "title": "A Language Model Built by Hand",
+      "link": "https://www.vals.ai/research/hand-built-language-model",
+      "pubDate": "2026-12-22T11:50:33.000Z",
+      "description": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 32 # Comments: 6",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "An Update from the GameMaker Team",
-      "link": "https://gamemaker.io/en/blog/gamemaker-team-update",
-      "pubDate": "2026-12-21T23:26:51.000Z",
-      "description": "Article URL: https://gamemaker.io/en/blog/gamemaker-team-update Comments URL: https://news.ycombinator.com/item?id=50999149 Points: 30 # Comments: 13",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "link": "https://developer.bosch-homecomfortgroup.com/",
+      "pubDate": "2026-12-22T11:36:06.000Z",
+      "description": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 93 # Comments: 43",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "link": "https://iacr.org/policy/ai_statement.html",
-      "pubDate": "2026-12-21T22:56:11.000Z",
-      "description": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 27 # Comments: 7",
+      "title": "A Little Gift: Inboxctl",
+      "link": "https://xlii.space/eng/little-gift-inboxctl/",
+      "pubDate": "2026-12-22T10:27:33.000Z",
+      "description": "Article URL: https://xlii.space/eng/little-gift-inboxctl/ Comments URL: https://news.ycombinator.com/item?id=51004507 Points: 44 # Comments: 20",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "The unreasonable effectiveness of affine transformations",
-      "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-      "pubDate": "2026-12-21T22:14:26.000Z",
-      "description": "Article URL: https://liorpachter.wordpress.com/2026/12/21/affine-transformations/ Comments URL: https://news.ycombinator.com/item?id=50998337 Points: 21 # Comments: 4",
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "link": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "pubDate": "2026-12-22T10:00:52.000Z",
+      "description": "Article URL: https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code Comments URL: https://news.ycombinator.com/item?id=51004292 Points: 35 # Comments: 37",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "pubDate": "2026-12-21T22:00:36.000Z",
-      "description": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months Comments URL: https://news.ycombinator.com/item?id=50998128 Po",
+      "title": "Astra Refuses to Write Code",
+      "link": "https://news.ycombinator.com/item?id=51004152",
+      "pubDate": "2026-12-22T09:46:26.000Z",
+      "description": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "pubDate": "2026-12-21T21:46:34.000Z",
-      "description": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 47 # Comments: 6",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "link": "https://news.ycombinator.com/item?id=51004044",
+      "pubDate": "2026-12-22T09:36:14.000Z",
+      "description": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 639 # Comments: 266",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Starship Flight 16",
-      "link": "https://www.spacex.com/launches/starship-flight-16",
-      "pubDate": "2026-12-21T21:10:34.000Z",
-      "description": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 196 # Comments: 79",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "link": "https://news.ycombinator.com/item?id=51002983",
+      "pubDate": "2026-12-22T07:34:38.000Z",
+      "description": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 712 # Comments: 182",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "link": "https://www.cgd.pt/",
-      "pubDate": "2026-12-21T20:57:27.000Z",
-      "description": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 174 # Comments: 85",
+      "title": "Zotero 11",
+      "link": "https://www.zotero.org/blog/zotero-11/",
+      "pubDate": "2026-12-22T07:32:58.000Z",
+      "description": "Article URL: https://www.zotero.org/blog/zotero-11/ Comments URL: https://news.ycombinator.com/item?id=51002970 Points: 68 # Comments: 5",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "link": "https://support.apple.com/en-us/150285",
-      "pubDate": "2026-12-21T20:56:46.000Z",
-      "description": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 73 # Comments: 48",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "link": "https://news.ycombinator.com/item?id=51002896",
+      "pubDate": "2026-12-22T07:21:28.000Z",
+      "description": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.With the recent guardrails changes, I no longer trust the model to write secure code.Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?Thank",
       "source": "Hacker News",
       "category": "Tech News"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "pubDate": "2026-12-16T15:12:41.000Z",
-      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "pubDate": "2026-12-15T14:50:05.000Z",
-      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "pubDate": "2026-12-14T14:48:55.000Z",
-      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "pubDate": "2026-12-11T14:41:32.000Z",
-      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "::highlight()",
-      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
-      "pubDate": "2026-12-10T15:11:28.000Z",
-      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "7 CSS Features I Use For Writing Concise Code",
-      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
-      "pubDate": "2026-12-09T15:05:36.000Z",
-      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "What’s !important Newsletter #23",
-      "link": "https://css-tricks.com/newsletter/whats-important-23/",
-      "pubDate": "2026-12-08T14:45:43.000Z",
-      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Let’s Create random() CSS Shapes",
-      "link": "https://css-tricks.com/random-css-shapes/",
-      "pubDate": "2026-12-07T15:08:32.000Z",
-      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Strings in text-overflow: A Win for Truncated Text!",
-      "link": "https://css-tricks.com/css-text-overflow-strings/",
-      "pubDate": "2026-12-04T14:58:11.000Z",
-      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "translate3d()",
-      "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
-      "pubDate": "2026-12-03T16:26:16.000Z",
-      "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes. translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
     }
   ]
 }
