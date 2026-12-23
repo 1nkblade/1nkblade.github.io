@@ -1,253 +1,177 @@
 {
-  "generatedAt": "2026-12-23T13:50:42.847Z",
+  "generatedAt": "2026-12-23T22:57:44.873Z",
   "sourceCount": 4,
-  "successCount": 3,
+  "successCount": 2,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "CSS Tricks",
+      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "Beyond CVE patching: DarkSword shows why web exposure programs must cover the whole publishing chain",
-      "link": "https://dev.to/andreagomez/beyond-cve-patching-darksword-shows-why-web-exposure-programs-must-cover-the-whole-publishing-chain-2p84",
-      "pubDate": "2026-12-23T13:47:27.000Z",
-      "description": "<h1> Beyond CVE patching: DarkSword shows why web exposure programs must cover the whole publishing chain </h1> <p>The DarkSword reporting includes CVEs, but the incident is a wider web security problem than patch management alone. The Hacker News says attackers were suspected of exploiting known Ke",
+      "title": "Offboarding a Member? Check Two Independent Model Grant Paths",
+      "link": "https://dev.to/robinzzz/offboarding-a-member-check-two-independent-model-grant-paths-5b8k",
+      "pubDate": "2026-12-23T22:49:42.000Z",
+      "description": "<p>Removing a departing teammate from a directory group can leave a direct model grant untouched. The reverse is also possible: clearing a direct member entry can leave a group path in place. Before closing an offboarding ticket, hand-check both references in the model authorization record. The work",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Tailscale 7 seats cost $56/mo; Headscale's 11-seat crossover on a $6 droplet",
-      "link": "https://dev.to/_d9e0e8cf1d78750485f339/tailscale-7-seats-cost-56mo-headscales-11-seat-crossover-on-a-6-droplet-5h31",
-      "pubDate": "2026-12-23T13:47:19.000Z",
-      "description": "<p>Tailscale repriced its self-serve plans on April 8, 2026. Instead of active users, the bill now follows seats: $8 per user per month on Standard and $18 on Premium. Personal is free for up to six users, non-commercial only. On Standard list price, keeping 7 seats costs $56 a month, billed at the ",
+      "title": "Building live AI hints for Even Realities G2: what fits on a 576x288 display",
+      "link": "https://dev.to/artur_czachor/building-live-ai-hints-for-even-realities-g2-what-fits-on-a-576x288-display-5bib",
+      "pubDate": "2026-12-23T22:49:16.000Z",
+      "description": "<p>On Even Realities G2 a live AI hint has to fit on a 576x288 canvas drawn with one firmware font at one size, 27 pixels per line. That is about 58 characters of English per line inside a framed box, and 6 lines in the box at most, so the hint we show in the lens is 3 to 8 words, with the question ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "ESP32 Dual-Core Bridge: Connecting Daly 16S LiFePO4 Smart BMS (RS485) to a 5.5kW Voltronic Inverter (RS232)",
-      "link": "https://dev.to/ayemkaan/esp32-dual-core-bridge-connecting-daly-16s-lifepo4-smart-bms-rs485-to-a-55kw-voltronic-inverter-34bj",
-      "pubDate": "2026-12-23T13:47:19.000Z",
-      "description": "<p>Off-grid solar inverters such as <strong>5.5 kW Voltronic / Axpert PI30</strong> units rarely communicate natively with aftermarket <strong>Daly 16S LiFePO4 Smart BMS</strong> packs. Without closed-loop BMS telemetry, the inverter relies purely on terminal voltage estimates—leading to premature c",
+      "title": "Cómo comprobar un código QR y un código de barras en la misma imagen con Python",
+      "link": "https://dev.to/qrcode-ai-com/como-comprobar-un-codigo-qr-y-un-codigo-de-barras-en-la-misma-imagen-con-python-48bd",
+      "pubDate": "2026-12-23T22:49:00.000Z",
+      "description": "<p>Una etiqueta de envío suele llevar dos códigos: un código QR que abre una página y un código de barras que identifica el artículo. Cuando alguien toca la plantilla, uno de los dos puede desaparecer o cambiar, y la etiqueta sigue pareciendo correcta.</p> <p>Esta prueba lee la imagen exportada, com",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How to Fix Flaky Tests: Causes, Detection and Prevention",
-      "link": "https://dev.to/reliable_qa/how-to-fix-flaky-tests-causes-detection-and-prevention-596n",
-      "pubDate": "2026-12-23T13:46:51.000Z",
-      "description": "<p>A flaky test passes on one run and fails on the next, with no change to the code. One flaky test is an annoyance. A suite full of them is worse than no suite at all, because your team learns to click “rerun” and stops trusting failures, including the real ones.</p> <p>The problem is common even a",
+      "title": "The Disk Was a Ligature",
+      "link": "https://dev.to/puneet_nanda_dc25d8b489ad/the-disk-was-a-ligature-1e06",
+      "pubDate": "2026-12-23T22:48:58.000Z",
+      "description": "<p>A font shaper is already a rewrite engine. Shellvetica just stopped pretending the rewrite was only for pretty letters.</p> <p>You type <code>$</code> and a command. Output shows up under the prompt. The demo page says there is no JavaScript. The operating system is the font.</p> <p>That sounds l",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "I'm not a programmer, but I built a Claude Code plugin to stretch my $20 plan",
-      "link": "https://dev.to/thealexis25012/im-not-a-programmer-but-i-built-a-claude-code-plugin-to-stretch-my-20-plan-456n",
-      "pubDate": "2026-12-23T13:46:37.000Z",
-      "description": "<p>I'm a sysadmin, not a programmer. On the $20 plan I kept hitting my limit too soon, often because I was using a strong model and high effort for things that didn't need them.</p> <p>So I built <strong>EstiraElChicle</strong> (\"stretch the gum\", a Spanish way of saying \"make it last\"): a free, ope",
+      "title": "How to get a daily production error digest from Claude Code",
+      "link": "https://dev.to/greatworkco/how-to-get-a-daily-production-error-digest-from-claude-code-2dp3",
+      "pubDate": "2026-12-23T22:47:52.000Z",
+      "description": "<p><em>Originally published at <a href=\"https://runheed.com/guides/daily-production-error-digest-claude\" rel=\"noopener noreferrer\">runheed.com</a>.</em></p> <p>Connect Runheed as a claude.ai connector, then run /schedule in Claude Code and pick your repository and a morning time. Each run reads the ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Running Playwright Tests in GitHub Actions: A CI Setup Guide",
-      "link": "https://dev.to/reliable_qa/running-playwright-tests-in-github-actions-a-ci-setup-guide-2g5m",
-      "pubDate": "2026-12-23T13:46:33.000Z",
-      "description": "<p>Automated tests only protect you if they run on every change. For most SaaS startups on GitHub, that means GitHub Actions. Playwright makes this easier than most frameworks: it can generate a working workflow for you, and its reports and traces are designed to be downloaded from CI.</p> <p>This P",
+      "title": "Korean Excel CSV opens as gibberish — and it's full of customer names. Fix and mask it in your browser before ChatGPT sees it",
+      "link": "https://dev.to/ohtoson/korean-excel-csv-opens-as-gibberish-and-its-full-of-customer-names-fix-and-mask-it-in-your-23ci",
+      "pubDate": "2026-12-23T22:47:29.000Z",
+      "description": "<p>Open an order sheet exported from Korean Excel and, half the time, it greets you with lines of gibberish. Paste that same sheet into ChatGPT — \"please clean this up and summarize monthly sales by product\" — and you have just handed your customers' names, phone numbers, addresses and email address",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Six people sent 14 pull requests to my RAG server in December: how the issues were written",
-      "link": "https://dev.to/ahmed_manai/six-people-sent-14-pull-requests-to-my-rag-server-in-december-how-the-issues-were-written-16e8",
-      "pubDate": "2026-12-23T13:46:32.000Z",
-      "description": "<p><a href=\"https://github.com/Ahmed-Manai/docs-rag-mcp\" rel=\"noopener noreferrer\">docs-rag-mcp</a> is a local RAG server for Claude, Copilot and other MCP clients, written in C#. I started it in late November. In December, six other people sent 14 pull requests that were merged, and six of the thir",
+      "title": "Does an Old Group Grant Cover a New Hire? A Hand-Check",
+      "link": "https://dev.to/magickong/does-an-old-group-grant-cover-a-new-hire-a-hand-check-29do",
+      "pubDate": "2026-12-23T22:47:27.000Z",
+      "description": "<p>A new teammate joins an existing group, and the model grant that covers that group is assumed to cover them too. Before filing a ticket, check whose access the readable grant record actually names. The MonkeyAI self-host guide describes two separate operations — adding a member in System → Member",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Why 'admin' !== 'admin': invisible characters that survive trim()",
-      "link": "https://dev.to/frammaakbar/why-admin-admin-invisible-characters-that-survive-trim-22dg",
-      "pubDate": "2026-12-23T13:46:07.000Z",
-      "description": "<p>Two strings look the same in your log and are not equal. A config file that looks fine fails to parse. Very often the cause is a character you cannot see, pasted from a chat, a document or a web page.</p> <h2> trim() catches some of them </h2> <p>I ran these in Node 20:<br> </p> <div class=\"highl",
+      "title": "Exchange OWA Zero-Day Still Has No Patch",
+      "link": "https://dev.to/fixstandards/exchange-owa-zero-day-still-has-no-patch-2e2l",
+      "pubDate": "2026-12-23T22:47:10.000Z",
+      "description": "<p><em>Updated December 10, 2026.</em> I checked Microsoft's <a href=\"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693\" rel=\"noopener noreferrer\">Security Update Guide</a> this morning. CVE-2026-145693 is marked exploited, and the security updates row is still empty: no article,",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Amazon SP-API &amp; ERP Integration Guide: Reliable Order, Inventory &amp; Catalog Sync",
-      "link": "https://dev.to/integrono/amazon-sp-api-erp-integration-guide-reliable-order-inventory-catalog-sync-572i",
-      "pubDate": "2026-12-23T13:45:59.000Z",
-      "description": "<p><em>Originally published at <a href=\"https://integrono.com/blog/amazon-sp-api-erp-integration\" rel=\"noopener noreferrer\">integrono.com/blog/amazon-sp-api-erp-integration</a>.</em></p> <p>Connecting Amazon Seller Central to an ERP like Weclapp, Odoo, or NetSuite looks straightforward on paper â€” ",
+      "title": "Play GTA 6 on a Samsung TV via Xbox Cloud",
+      "link": "https://dev.to/fixstandards/play-gta-6-on-a-samsung-tv-via-xbox-cloud-4nc0",
+      "pubDate": "2026-12-23T22:47:05.000Z",
+      "description": "<p><em>Updated December 10, 2026.</em></p> <p>Yes. You can play GTA 6 on a Samsung smart TV with no console in the room. Microsoft turned that on December 8, 2026, in the Xbox app. I read the <a href=\"https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/\" rel=\"noopene",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Stripe Connect &amp; Marketplace Payouts in PHP/Laravel: Production Architecture Guide",
-      "link": "https://dev.to/integrono/stripe-connect-marketplace-payouts-in-phplaravel-production-architecture-guide-4n5c",
-      "pubDate": "2026-12-23T13:45:47.000Z",
-      "description": "<p><em>Originally published at <a href=\"https://integrono.com/blog/stripe-connect-marketplace-laravel\" rel=\"noopener noreferrer\">integrono.com/blog/stripe-connect-marketplace-laravel</a>.</em></p> <p>Building a multi-vendor marketplace payment flow is rarely about calling a single Stripe API endpoin",
+      "title": "Public Web Content Search: Provenance Gates for Untrusted Marketplace Research Features",
+      "link": "https://dev.to/garrisonsterling2693/public-web-content-search-provenance-gates-for-untrusted-marketplace-research-features-4m2k",
+      "pubDate": "2026-12-23T22:46:33.000Z",
+      "description": "<p>Short answer: treat public pages as hostile input and make provenance a required field before any chunk can influence a research answer. For a marketplace feature that finds semantically near-duplicate listings, the useful design is a two-stage retrieval path: fast lexical candidate generation, t",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Undocumented Hacker News Features",
-      "link": "https://github.com/minimaxir/hacker-news-undocumented",
-      "pubDate": "2026-12-23T13:18:34.000Z",
-      "description": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 18 # Comments: 7",
+      "title": "Ironies of Automation [pdf]",
+      "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+      "pubDate": "2026-12-23T21:53:41.000Z",
+      "description": "Article URL: https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf Comments URL: https://news.ycombinator.com/item?id=51029408 Points: 14 # Comments: 1",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Companies Race to Make Their Cochlear Implants Invisible",
-      "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-      "pubDate": "2026-12-23T12:36:47.000Z",
-      "description": "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 15 # Comments: 2",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "pubDate": "2026-12-23T21:18:15.000Z",
+      "description": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 24 # Comments: 6",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "The UK Web Archive: continuing our work behind the scenes",
-      "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "pubDate": "2026-12-23T12:33:51.000Z",
-      "description": "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 16 # Comments: 1",
+      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "pubDate": "2026-12-23T21:04:41.000Z",
+      "description": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 33 # Comments: 16",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Building a Flying Whale",
-      "link": "https://uzupan.com/projects/flying-whale/",
-      "pubDate": "2026-12-23T12:14:13.000Z",
-      "description": "Article URL: https://uzupan.com/projects/flying-whale/ Comments URL: https://news.ycombinator.com/item?id=51021960 Points: 14 # Comments: 5",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "pubDate": "2026-12-23T20:58:30.000Z",
+      "description": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 65 # Comments: 34",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Show HN: Cubicles",
-      "link": "https://karimmaassen.com/cubicles/",
-      "pubDate": "2026-12-23T11:58:33.000Z",
-      "description": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember. Comments URL: https://news.ycombinator.com/item?id=51021826 Points: 17 # Comments: 12",
+      "title": "Paged Out Issue #10 [pdf]",
+      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "pubDate": "2026-12-23T20:57:30.000Z",
+      "description": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 76 # Comments: 7",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-      "link": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-      "pubDate": "2026-12-23T11:41:05.000Z",
-      "description": "Article URL: https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace Comments URL: https://news.ycombinator.com/item?id=51021662 Points: 33 # Comments: 33",
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "link": "https://news.ycombinator.com/item?id=51028704",
+      "pubDate": "2026-12-23T20:49:18.000Z",
+      "description": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out.It doesn't have to be about tech. I'd also like to know how well you knew the",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "link": "https://news.ycombinator.com/item?id=51021542",
-      "pubDate": "2026-12-23T11:29:39.000Z",
-      "description": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience. Comments URL: https://news.ycombinator.com/item?id=51021542 Points: 55 # Comments: 41",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "link": "https://hexagonmath.org/2612.06298v1",
+      "pubDate": "2026-12-23T20:45:35.000Z",
+      "description": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 34 # Comments: 5",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "How the Clipboard Works (2022)",
-      "link": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
-      "pubDate": "2026-12-23T10:34:21.000Z",
-      "description": "Article URL: https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/ Comments URL: https://news.ycombinator.com/item?id=51021098 Points: 34 # Comments: 3",
+      "title": "Perplexity for Engineering",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "pubDate": "2026-12-23T20:41:53.000Z",
+      "description": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 26 # Comments: 9",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "The PhD System in Mathematics",
-      "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "pubDate": "2026-12-23T09:36:47.000Z",
-      "description": "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/ Comments URL: https://news.ycombinator.com/item?id=51020661 Points: 84 # Comments: 43",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "pubDate": "2026-12-23T20:02:11.000Z",
+      "description": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 99 # Comments: 22",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "link": "https://news.ycombinator.com/item?id=51020354",
-      "pubDate": "2026-12-23T08:57:45.000Z",
-      "description": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.AI will become the OS, and the OS will become an AI model that speaks machine",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "pubDate": "2026-12-23T19:56:25.000Z",
+      "description": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 81 # Comments: 44",
       "source": "Hacker News",
       "category": "Tech News"
-    },
-    {
-      "title": "What’s !important Newsletter #24",
-      "link": "https://css-tricks.com/newsletter/whats-important-24/",
-      "pubDate": "2026-12-22T15:29:10.000Z",
-      "description": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! What’s !important Newsletter #24 originally handwritten and published with love on CSS",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "pubDate": "2026-12-16T15:12:41.000Z",
-      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "pubDate": "2026-12-15T14:50:05.000Z",
-      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "pubDate": "2026-12-14T14:48:55.000Z",
-      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "pubDate": "2026-12-11T14:41:32.000Z",
-      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "::highlight()",
-      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
-      "pubDate": "2026-12-10T15:11:28.000Z",
-      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "7 CSS Features I Use For Writing Concise Code",
-      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
-      "pubDate": "2026-12-09T15:05:36.000Z",
-      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "What’s !important Newsletter #23",
-      "link": "https://css-tricks.com/newsletter/whats-important-23/",
-      "pubDate": "2026-12-08T14:45:43.000Z",
-      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Let’s Create random() CSS Shapes",
-      "link": "https://css-tricks.com/random-css-shapes/",
-      "pubDate": "2026-12-07T15:08:32.000Z",
-      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Strings in text-overflow: A Win for Truncated Text!",
-      "link": "https://css-tricks.com/css-text-overflow-strings/",
-      "pubDate": "2026-12-04T14:58:11.000Z",
-      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
-      "source": "CSS Tricks",
-      "category": "Frontend"
     }
   ]
 }
