@@ -1,173 +1,97 @@
 {
-  "generatedAt": "2026-12-24T22:56:26.281Z",
+  "generatedAt": "2026-12-25T06:01:09.037Z",
   "sourceCount": 4,
-  "successCount": 3,
+  "successCount": 2,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "Hacker News",
+      "error": "fetch failed"
     }
   ],
   "items": [
     {
-      "title": "I built CVuri: one live CV of everything you've built",
-      "link": "https://dev.to/amrdiab/i-built-cvuri-one-live-cv-of-everything-youve-built-4gib",
-      "pubDate": "2026-12-24T22:55:57.000Z",
-      "description": "<p>Most of what I build is spread across GitHub, side sites and a few profiles. CVuri pulls it into one page. You enter your email, it finds your sites, repos, merged PRs, packages and articles, and builds a live CV at yourname.cvuri.com.</p> <p>A few things I like: a before-and-after slider of how ",
+      "title": "MongoDB Ops Manager Vulnerability CVE-2026-155101: Global Owner Account Takeover Risk",
+      "link": "https://dev.to/loginsoft/mongodb-ops-manager-vulnerability-cve-2026-155101-global-owner-account-takeover-risk-47jo",
+      "pubDate": "2026-12-25T06:00:00.000Z",
+      "description": "<p>CVE-2026-155101 lets an unauthenticated user set another local user’s password in MongoDB Ops Manager, including the Global Owner’s. It needs self-registration, which is on by default. The fix is in 8.0.29 and 9.0.3. Several early reports said no fix existed. The CVE record has since been correct",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Rattle is a week old. The README says \"not maintained.\" I took that as an invitation.",
-      "link": "https://dev.to/zdgsd/rattle-is-a-week-old-the-readme-says-not-maintained-i-took-that-as-an-invitation-17f6",
-      "pubDate": "2026-12-24T22:54:57.000Z",
-      "description": "<p>Anthropic shipped <a href=\"https://github.com/anthropics/rattle\" rel=\"noopener noreferrer\">Rattle</a> on Dec 17: a Rust-like, dependently-typed language that proves your code down to the x86 bytes. It crossed 32,000 stars in a week, with a front-page HN thread behind it, and one line in the READM",
+      "title": "The Course Correction Playbook: Rescuing Stalled AI Initiatives Before the Board Pulls the Plug",
+      "link": "https://dev.to/debashish_ghosal/the-course-correction-playbook-rescuing-stalled-ai-initiatives-before-the-board-pulls-the-plug-led",
+      "pubDate": "2026-12-25T06:00:00.000Z",
+      "description": "<p>There's a specific meeting every stalled AI initiative eventually gets. The sponsor's energy is different. The CFO has printed something. The demo that killed last quarter gets skipped this quarter, and someone asks, calmly, the question the whole project has been avoiding: <em>\"What has this mov",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Does your Google Play listing say what you think it says? I’ll check 5 apps for free",
-      "link": "https://dev.to/vladimir_gordievski_68a21/does-your-google-play-listing-say-what-you-think-it-says-ill-check-5-apps-for-free-2ij7",
-      "pubDate": "2026-12-24T22:54:53.000Z",
-      "description": "<p>Hi! I’m Vladimir, an Android developer building LocaBug, a tool that checks Google Play listings for localization mistakes.</p> <p>I’m looking for five developers who have published their app’s listing in more than one language. I’ll review each listing for changes in meaning, missing features an",
+      "title": "Structured Data for Technical Articles: Schema, Authors and Crawl Signals",
+      "link": "https://dev.to/digital66gd/structured-data-for-technical-articles-schema-authors-and-crawl-signals-4pjg",
+      "pubDate": "2026-12-25T05:59:54.000Z",
+      "description": "<p>Structured data will not rescue a weak article, and it does not guarantee a rich result. Used properly, though, it removes ambiguity. It tells search engines who wrote the piece, when it changed, which organisation published it and how the article relates to the rest of the site. For developer bl",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "LocalAI ships any model on CPU without a GPU",
-      "link": "https://dev.to/parasxagarwal/localai-ships-any-model-on-cpu-without-a-gpu-2og7",
-      "pubDate": "2026-12-24T22:54:19.000Z",
-      "description": "<p>LocalAI hit 51124 stars on GitHub by doing something simple. It wraps open weights so any computer with a CPU can serve them. The project ships in Go and exposes an OpenAI compatible REST API. You point your client at it and run LLMs, vision, voice, image, and video models without touching a GPU.",
+      "title": "Our Favorite AI Generations of 2026: A Gallery of Tested Prompts",
+      "link": "https://dev.to/sirayb96080876b90914/our-favorite-ai-generations-of-2026-a-gallery-of-tested-prompts-4a94",
+      "pubDate": "2026-12-25T05:59:06.000Z",
+      "description": "<p>An AI image gallery prompts collection is only useful when the pictures come from the prompts shown. This gallery gathers 12 prompts we tested on Siray AI during 2026 and re-ran on December 25, 2026; the ten endpoints behind them cost $0.018 to $0.063 an image, $0.386 in total.</p> <h2> Key takea",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "WSON vs. DFN vs. QFN Test Sockets: 6 5 vs. 8 6 Cavity Fit, EPAD &amp; Keep-Out FAQ",
-      "link": "https://dev.to/fasticsocket/wson-vs-dfn-vs-qfn-test-sockets-6x5-vs-8x6-cavity-fit-epad-keep-out-faq-5amd",
-      "pubDate": "2026-12-24T22:54:08.000Z",
-      "description": "<p>Leadless dual-row packages like <strong>WSON-8</strong> (<code>6×5 mm</code> and <code>8×6 mm</code> SPI Flash) and <strong>DFN-8 / DFN-10</strong> (<code>3×3 mm</code>, <code>0.50 mm</code> pitch) look deceptive in CAD because there are no protruding gull-wing leads to self-center the IC inside ",
+      "title": "How to Reuse a Camera Move in AI Video Without Bringing Back the Old Product",
+      "link": "https://dev.to/jinhan/how-to-reuse-a-camera-move-in-ai-video-without-bringing-back-the-old-product-4dci",
+      "pubDate": "2026-12-25T05:59:04.000Z",
+      "description": "<p>You replace <code>red gift box</code> with <code>white porcelain mug</code> in a video prompt. The first frame looks right. Five seconds in, a hand crosses the shot. When it clears, the rim is red and the handle has switched sides.</p> <p>A text diff will tell you the product name changed. It won",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Reprezentarea observațiilor lipsă în graficele de preț",
-      "link": "https://dev.to/plingoweb/reprezentarea-observatiilor-lipsa-in-graficele-de-pret-17ll",
-      "pubDate": "2026-12-24T22:54:02.000Z",
-      "description": "<p>Un grafic temporal trebuie să distingă prețul înregistrat de o valoare interpolată. Exemplu fictiv:<br> </p> <div class=\"highlight js-code-highlight\"> <pre class=\"highlight javascript\"><code><span class=\"kd\">const</span> <span class=\"n\">points</span> <span class=\"o\">=</span> <span class=\"p\">[</sp",
+      "title": "วิธีออกแบบ REST API สำหรับข้อมูลที่ดึงมาจากเว็บ",
+      "link": "https://dev.to/thanawat_wonchai/withiikaebb-rest-api-samhrabkhmuulthiiduengmaacchaakewb-1p0a",
+      "pubDate": "2026-12-25T05:58:58.000Z",
+      "description": "<p>ข้อมูลที่ scrape มามักถึงมือลูกค้าในรูปแบบไฟล์ dump: CSV ใน bucket ที่ถูกแทนที่ตามรอบเวลา ซึ่งอาจกลายเป็นเรื่องยุ่งยากเมื่อลูกค้าต้องการเฉพาะสิ่งที่เปลี่ยนแปลงตั้งแต่เมื่อวาน มีคนต้องเขียนสคริปต์ diff และไฟล์สองไฟล์ที่ไม่ตรงกันกลายเป็นตั๋วแจ้งปัญหา</p> <p><a href=\"https://apidog.com/?utm_source=d",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "I audited my own AI prompt pack and the cover was lying: 53 vs 29+72",
-      "link": "https://dev.to/yiheng_que_842829cfe3aa29/i-audited-my-own-ai-prompt-pack-and-the-cover-was-lying-53-vs-2972-apb",
-      "pubDate": "2026-12-24T22:52:36.000Z",
-      "description": "<p>Last night I counted.</p> <p>My Planning &amp; ESG pack said 53 prompts. The actual count was 29 English core prompts (planning 8, carbon 6, ESG 8, GIS 7) plus 72 Chinese master prompts. The cover was lying — not because I set out to inflate the number, but because I had never audited my own prod",
+      "title": "Skip DORA Metrics: An 8-Point Delivery Scorecard for Non-Technical Founders",
+      "link": "https://dev.to/themuhammadusama/skip-dora-metrics-an-8-point-delivery-scorecard-for-non-technical-founders-1lkd",
+      "pubDate": "2026-12-25T05:58:42.000Z",
+      "description": "<p><em>Originally published on themuhammadusama.me: <a href=\"https://themuhammadusama.me/guides/how-to-tell-if-your-dev-team-is-delivering/\" rel=\"noopener noreferrer\">How to Tell If Your Dev Team Is Delivering</a>.</em></p> <p>As a tech lead, I care less about hours logged and more about what a foun",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "OpenHack is a 5886 Star TypeScript Pentest Harness That Ships in Containers",
-      "link": "https://dev.to/parasxagarwal/openhack-is-a-5886-star-typescript-pentest-harness-that-ships-in-containers-42ek",
-      "pubDate": "2026-12-24T22:51:56.000Z",
-      "description": "<p>OpenHack has 5886 stars on GitHub and it is written in TypeScript. It is a pentest harness that runs inside containers and automates payload delivery across targets. The project ships as a single repository and does not rely on a proprietary license to attract contributors. That makes it a practi",
+      "title": "I tested Wan 2.5's native audio, and the sound pass is finally gone",
+      "link": "https://dev.to/elizabeth993300/i-tested-wan-25s-native-audio-and-the-sound-pass-is-finally-gone-c33",
+      "pubDate": "2026-12-25T05:58:37.000Z",
+      "description": "<p>Every AI video tool I have used follows the same shape: you generate a clip, it comes back silent, and then you spend as long finding or generating audio as you did on the picture. Lip sync is a separate job. Footsteps are a separate job. Ambience is a separate job you usually skip.</p> <p><stron",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Your agent has production credentials. That's the whole risk.",
-      "link": "https://dev.to/leandrocaladoapiglitch/your-agent-has-production-credentials-thats-the-whole-risk-33ec",
-      "pubDate": "2026-12-24T22:49:51.000Z",
-      "description": "<p>Most agent incidents I see in data teams are not a model escaping. They are a legitimate credential, used exactly as issued, at machine speed.</p> <p>Your agent can read the warehouse. It can write back. A tool returns 200kB of rows because nobody capped it. A retry loop runs the same UPDATE fort",
+      "title": "The Real Cost of 30 AI Videos/Month (and 600 Automation Runs): Transparent 2026 Math",
+      "link": "https://dev.to/peckguo/the-real-cost-of-30-ai-videosmonth-and-600-automation-runs-transparent-2026-math-iig",
+      "pubDate": "2026-12-25T05:58:30.000Z",
+      "description": "<p><em>Subtitle: Why sticker prices hide retry multipliers, resolution fees, and billing-unit traps — with reproducible formulas.</em></p> <p>Every AI video tool and automation platform quotes an attractive starting price. In practice, two hidden levers routinely double or triple the real bill:</p> ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "ClawFund: An OpenClaw Funding Researcher &amp; Tracker",
-      "link": "https://dev.to/nadinev/clawfund-an-openclaw-funding-researcher-tracker-40j5",
-      "pubDate": "2026-12-24T22:48:34.000Z",
-      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/openclaw-2026-12-16\">OpenClaw Challenge: Round 2</a>.</em></p> <h2> What it does </h2> <p>Finding non-dilutive funding for a small business or nonprofit is a challenge. Opportunities are scattered across federal portals (<code>gr",
+      "title": "The buyer paid, closed the tab, and my server had no photo to deliver",
+      "link": "https://dev.to/arif_approvavisa/the-buyer-paid-closed-the-tab-and-my-server-had-no-photo-to-deliver-24on",
+      "pubDate": "2026-12-25T05:58:30.000Z",
+      "description": "<p>On my photo site you pick a photo, pay on a hosted checkout page, and get files made from that photo. The first version kept the photo in the browser while you paid. That works as long as you come back.</p> <h2> Why the photo was in the browser </h2> <p>The checkout page belongs to the payment pr",
       "source": "Dev.to Feed",
       "category": "Development"
-    },
-    {
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "link": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "pubDate": "2026-12-24T22:16:21.000Z",
-      "description": "Article URL: https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf Comments URL: https://news.ycombinator.com/item?id=51043481 Points: 61 # Comments: 10",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "pubDate": "2026-12-24T21:58:46.000Z",
-      "description": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 11 # Comments: 0",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "link": "https://news.ycombinator.com/item?id=51042923",
-      "pubDate": "2026-12-24T21:21:53.000Z",
-      "description": "If you're in some parts of the world like me, Christmas is here! If there was ever a time to \"touch grass\" (or perhaps even a real Christmas tree), now is it.What a crazy year it has been. Regardless of our individual stances on AI, I think we've all been caught up quite a bit in the AI news cycle. ",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Roc is sans-io",
-      "link": "https://arjunbajaj.com/roc-is-sans-io/",
-      "pubDate": "2026-12-24T20:40:16.000Z",
-      "description": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 55 # Comments: 12",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "link": "https://github.com/openai/codex/issues/70477",
-      "pubDate": "2026-12-24T20:02:13.000Z",
-      "description": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 372 # Comments: 139",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "pubDate": "2026-12-24T19:48:05.000Z",
-      "description": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 129 # Comments: 14",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "An Ode to Header Files",
-      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "pubDate": "2026-12-24T18:33:57.000Z",
-      "description": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 80 # Comments: 58",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "link": "https://github.com/margelo/nitro-ui",
-      "pubDate": "2026-12-24T18:29:22.000Z",
-      "description": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 39 # Comments: 21",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "pubDate": "2026-12-24T17:05:01.000Z",
-      "description": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 151 # Comments: 63",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "link": "https://news.ycombinator.com/item?id=51039205",
-      "pubDate": "2026-12-24T15:58:26.000Z",
-      "description": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eigh",
-      "source": "Hacker News",
-      "category": "Tech News"
     },
     {
       "title": "What’s !important Newsletter #24",
