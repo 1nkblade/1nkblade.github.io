@@ -1,177 +1,253 @@
 {
-  "generatedAt": "2026-12-25T13:49:09.420Z",
+  "generatedAt": "2026-12-25T22:56:40.735Z",
   "sourceCount": 4,
-  "successCount": 2,
+  "successCount": 3,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
-    },
-    {
-      "source": "CSS Tricks",
-      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "API testing an Android app: build a Postman collection from its traffic",
-      "link": "https://dev.to/yaroslav_bezzubets/api-testing-an-android-app-build-a-postman-collection-from-its-traffic-40hi",
-      "pubDate": "2026-12-25T13:45:10.000Z",
-      "description": "<p>You need to test the API behind an Android app. There is no documentation, or it stopped being true a year ago.</p> <p>The app already knows every endpoint, header and body. So let it show you: capture its requests, save them as a collection, then send the ones the app would never send. That last",
+      "title": "How to have Claude Code find, fix and resolve production errors",
+      "link": "https://dev.to/greatworkco/how-to-have-claude-code-find-fix-and-resolve-production-errors-4hhj",
+      "pubDate": "2026-12-25T22:47:06.000Z",
+      "description": "<p><em>Originally published at <a href=\"https://runheed.com/guides/claude-code-fix-production-errors\" rel=\"noopener noreferrer\">runheed.com</a>.</em></p> <p>Connect Runheed to Claude Code, then ask \"what broke in production since the last deploy?\" Claude calls runheed_get_recent, reads the stack tra",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "The BigQuery SQL That Doubles in Price on 1 January",
-      "link": "https://dev.to/chaitanya_yadav/the-bigquery-sql-that-doubles-in-price-on-1-january-1kcc",
-      "pubDate": "2026-12-25T13:45:08.000Z",
-      "description": "<p>Gemini Flash leaves introductory pricing on New Year’s Day. If your SQL names the model, your bill moves with it. Here is how to find those queries and what to change.<br> On 1 January 2027, three Gemini models on Google Cloud double in price. Gemini 3.8, 3.7 and 3.6 Flash go from $0.75 to $1.50 ",
+      "title": "I diffed China's old and new prepaid-card rules. Every cap survived, and the licence list shows why",
+      "link": "https://dev.to/hcxshh/i-diffed-chinas-old-and-new-prepaid-card-rules-every-cap-survived-and-the-licence-list-shows-why-1mpa",
+      "pubDate": "2026-12-25T22:46:49.000Z",
+      "description": "<p>On 25 December 2026 the People's Bank of China published a new measure for prepaid cards issued by payment institutions. It replaces a 2012 rule of the same name and takes effect on 1 June 2027. The central bank's own note says the basic rules \"have no big changes\", which is unusual to see writte",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Мотивированная аргументация — это проблема навыка, а навыки тренируются",
-      "link": "https://dev.to/debatora/motivirovannaia-arghumientatsiia-eto-probliema-navyka-a-navyki-trieniruiutsia-28a7",
-      "pubDate": "2026-12-25T13:45:00.000Z",
-      "description": "<p>Есть утешительная история, которую люди рассказывают о плохих спорах: они вызваны плохой информацией, плохими акторами или плохими платформами. Почини информационную среду, гласит история, и люди доargumentируются до согласия.</p> <p>Исследования гораздо менее утешительны. Мотивированная аргумент",
+      "title": "The countdown said 4:00 MSK. The window opened at 05:00.",
+      "link": "https://dev.to/mamalubitlal/the-countdown-said-400-msk-the-window-opened-at-0500-3f2h",
+      "pubDate": "2026-12-25T22:46:22.000Z",
+      "description": "<p>A customer pressed \"start\" outside a free window. The page told him the bot would run at <strong>4:00 MSK</strong>. The window actually opens at <strong>05:00 MSK</strong>. He waited for an hour that did not exist.</p> <p>The bug is one line long, and it is the kind you write once a year:<br> </p",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Client-Side Invoice Payment QR Codes in JavaScript: Venmo, PayPal.Me, Cash App, and Why Zelle Is Different",
-      "link": "https://dev.to/_8f5abeda89bd0a842a1d0/client-side-invoice-payment-qr-codes-in-javascript-venmo-paypalme-cash-app-and-why-zelle-is-2i3c",
-      "pubDate": "2026-12-25T13:44:47.000Z",
-      "description": "<p>When a freelancer emails a PDF invoice, the single biggest friction point isn't the line items—it's making the client type an account handle, copy an invoice number, and key in the exact dollar amount by hand. Adding a scannable payment QR code directly beside the invoice total turns that five-st",
+      "title": "Cancel Video Generation Jobs in Creator Publishing: Explicit Async States for Logistics",
+      "link": "https://dev.to/ethanbrooks111/cancel-video-generation-jobs-in-creator-publishing-explicit-async-states-for-logistics-g97",
+      "pubDate": "2026-12-25T22:45:15.000Z",
+      "description": "<p><strong>Short answer:</strong> model cancellation as an auditable state transition, then make every renderer and publisher prove that it still owns the same revision. A dismissed progress panel is a UI event; a canceled video job is a durable decision that must survive retries, worker restarts, a",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "DeepSeek V4.1 Flash 1214 (Strata build), RTX 3070 Ti 8GB, and the Three Gates: Why It Cannot Pass on 8GB",
-      "link": "https://dev.to/8gblab/deepseek-v41-flash-1214-strata-build-rtx-3070-ti-8gb-and-the-three-gates-why-it-cannot-pass-hbp",
-      "pubDate": "2026-12-25T13:44:40.000Z",
-      "description": "<h1> DeepSeek V4.1 Flash 1214 (Strata build), RTX 3070 Ti 8GB, and the Three Gates: Why It Cannot Pass on 8GB </h1> <p>The conclusion is established first: even under the minimum configuration, the DeepSeek V4.1 Flash 1214 Strata build—verified on December 23, 2026—features three mandatory gates. An",
+      "title": "How to Merge Multiple PDF Copies for a Customer Document Workflow",
+      "link": "https://dev.to/merrickvance8452/how-to-merge-multiple-pdf-copies-for-a-customer-document-workflow-5ffn",
+      "pubDate": "2026-12-25T22:44:46.000Z",
+      "description": "<p>Template ownership is the real boundary in a healthtech invoice workflow. The service that joins document copies can change, but the order record, authorization decision, and acceptance evidence need to stay in your backend. For that reason, use a PDF merge operation behind a small internal contr",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "A Timeout Isn't a Deadline: Bounding How Long an LLM Call Can Take",
-      "link": "https://dev.to/obligra/a-timeout-isnt-a-deadline-bounding-how-long-an-llm-call-can-take-p00",
-      "pubDate": "2026-12-25T13:44:39.000Z",
-      "description": "<p>Picture a support tool where an agent clicks \"Draft reply\" and waits for an LLM to write a first pass. (This one's illustrative.) One afternoon the button spins, and spins. The logs later show the request ended with a timeout error after about half an hour.</p> <p>Nobody set a half-hour limit. Ea",
+      "title": "Add-a-Fuse Orientation, Curtain Airbags &amp; The 11.6V Trap: Why DIY Dashcam Hardwires Fail",
+      "link": "https://dev.to/successful_gboy/add-a-fuse-orientation-curtain-airbags-the-116v-trap-why-diy-dashcam-hardwires-fail-3cg3",
+      "pubDate": "2026-12-25T22:44:19.000Z",
+      "description": "<p>Nine out of ten YouTube dashcam installs look clean after the trim snaps back in. The failures show up three weeks later: a dead battery in winter, nuisance blown fuses, a GPS tracker that won't sleep, or — worst case — a power cable strapped straight across a side-curtain airbag.</p> <p>This isn",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
-      "link": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
-      "pubDate": "2026-12-25T13:44:20.000Z",
-      "description": "<p>A few days back, while learning networking, I had a very basic doubt.</p> <p><strong>If DNS already gave me the IP address of the website, why do I need a MAC address now?</strong></p> <p>I mean, I got the address. Send the packet there, na?</p> <p>I’ve been building websites since 2022. I can bu",
+      "title": "Monitor Portuguese Public Tenders &amp; Contracts on Base.gov.pt Automatically (n8n + Apify)",
+      "link": "https://dev.to/vasco1709274/monitor-portuguese-public-tenders-contracts-on-basegovpt-automatically-n8n-apify-39ae",
+      "pubDate": "2026-12-25T22:44:15.000Z",
+      "description": "<p><a href=\"https://www.base.gov.pt\" rel=\"noopener noreferrer\">Base.gov.pt</a> is Portugal's official public contracts portal, run by IMPIC. It publishes <strong>awarded public contracts</strong> (<em>contratos</em>) and <strong>tender announcements</strong> (<em>anúncios</em>), with the contracting",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Excel Copilot Review Edits: Undo Only the Wrong Change",
-      "link": "https://dev.to/simantdhakal/excel-copilot-review-edits-undo-only-the-wrong-change-2dfh",
-      "pubDate": "2026-12-25T13:44:02.000Z",
-      "description": "<p>Excel Copilot Review Edits: Undo Only the Wrong Change</p> <p>Excel Copilot's new Review edits lists every change from one request so you can undo only the wrong one. Here is how it works, its 3 limits, and a 3-minute QA check.</p> <p>I have written before about what to verify when <a href=\"https",
+      "title": "Why Your MCP Server Breaks Local 4B-12B VLMs: Schema Token Tax, Windows 11 Benchmarks, and Fuzzing",
+      "link": "https://dev.to/apartman36/why-your-mcp-server-breaks-local-4b-12b-vlms-schema-token-tax-windows-11-benchmarks-and-fuzzing-56ja",
+      "pubDate": "2026-12-25T22:44:10.000Z",
+      "description": "<p>When people benchmark Computer Use agents, they usually measure screenshot latency or click accuracy. They almost never measure the JSON schema injected into the prompt before turn 1.</p> <p>That omission breaks local 4B to 12B vision-language models.</p> <p>Every stdio Model Context Protocol ser",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Generic Types in NLang (Part 1): Choosing a Model",
-      "link": "https://dev.to/dliting/generic-types-in-nlang-part-1-choosing-a-model-3io4",
-      "pubDate": "2026-12-25T13:43:49.000Z",
-      "description": "<p>In Java, <code>List&lt;Integer&gt;</code> and <code>List&lt;String&gt;</code> use one and the same source for <code>add</code> and <code>get</code>. One body of generic source serving every instantiation (a concrete type such as <code>List&lt;Integer&gt;</code> or <code>List&lt;String&gt;</code>)",
+      "title": "Seven things that kept a city full of breakable buildings running in a browser tab",
+      "link": "https://dev.to/shootshootbang/seven-things-that-kept-a-city-full-of-breakable-buildings-running-in-a-browser-tab-32m5",
+      "pubDate": "2026-12-25T22:43:51.000Z",
+      "description": "<p>I've been a developer for more than 15 years, and these days I build browser games with my teenage son in Romania. This month we rebuilt one of them, <strong>BANG TRUCK</strong>, from the ground up. It is a tower defense game where you drive the biggest gun yourself: robots march on your power st",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How to check if your website is visible on Google (and what to fix first)",
-      "link": "https://dev.to/byttecraft/how-to-check-if-your-website-is-visible-on-google-and-what-to-fix-first-7im",
-      "pubDate": "2026-12-25T13:43:23.000Z",
-      "description": "<p>Published by Byttecraft Limited. Take this as a 15-minute check you can do yourself.</p> <p>You paid for a website. You can open it on your phone. But do you appear when someone searches your business name? Many small businesses cannot answer that question. This guide shows you how to check, what",
+      "title": "seder: Declarative In-Place Linux and Android Convergence Without Daemons",
+      "link": "https://dev.to/ben_sivan_94f68a633875c91/seder-declarative-in-place-linux-and-android-convergence-without-daemons-g51",
+      "pubDate": "2026-12-25T22:43:35.000Z",
+      "description": "<p>Imperative setup scripts and Ansible task lists describe <em>steps</em> (\"remove package X\", \"symlink file Y\"). On a fresh install, cleanup tasks fail unless each one carries its own guard; over months, drifted manual tweaks go unnoticed until the next reinstall.</p> <p><a href=\"https://codeberg.",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Ruby 4.1.0 Released",
-      "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-      "pubDate": "2026-12-25T13:10:21.000Z",
-      "description": "Article URL: https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/ Comments URL: https://news.ycombinator.com/item?id=51049178 Points: 20 # Comments: 2",
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "link": "https://github.com/ryanseys/zr",
+      "pubDate": "2026-12-25T21:17:37.000Z",
+      "description": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can co",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "link": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "pubDate": "2026-12-25T12:45:18.000Z",
-      "description": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 101 # Comments: 26",
+      "title": "/visualize (open-source skill to visualize anything)",
+      "link": "https://aaryan1524.github.io/Visualize/",
+      "pubDate": "2026-12-25T21:11:10.000Z",
+      "description": "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 51 # Comments: 9",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "pubDate": "2026-12-25T12:36:02.000Z",
-      "description": "Article URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh Comments URL: https://news.ycombinator.com/item?id=51048870 Points: 7 # Comments: 0",
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "link": "https://heartofthelake.art/",
+      "pubDate": "2026-12-25T20:44:57.000Z",
+      "description": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 16 # Comments: 14",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "How Perplexity made sessions faster",
-      "link": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "pubDate": "2026-12-25T12:30:48.000Z",
-      "description": "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster Comments URL: https://news.ycombinator.com/item?id=51048822 Points: 5 # Comments: 0",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "pubDate": "2026-12-25T20:26:59.000Z",
+      "description": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 59 # Comments: 14",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "link": "https://yle.fi/a/74-20264001",
-      "pubDate": "2026-12-25T11:44:04.000Z",
-      "description": "Article URL: https://yle.fi/a/74-20264001 Comments URL: https://news.ycombinator.com/item?id=51048515 Points: 236 # Comments: 230",
+      "title": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "pubDate": "2026-12-25T20:05:39.000Z",
+      "description": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 61 # Comments: 43",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Trying Nuance Audio's Glasses",
-      "link": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
-      "pubDate": "2026-12-25T11:39:20.000Z",
-      "description": "Article URL: https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html Comments URL: https://news.ycombinator.com/item?id=51048483 Points: 7 # Comments: 0",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "link": "https://news.ycombinator.com/item?id=51053147",
+      "pubDate": "2026-12-25T19:53:20.000Z",
+      "description": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read th",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/",
-      "pubDate": "2026-12-25T11:34:31.000Z",
-      "description": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness. Comments URL: https://news.yc",
+      "title": "Hy4.1 Flash",
+      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "pubDate": "2026-12-25T19:50:33.000Z",
+      "description": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 80 # Comments: 9",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "link": "https://japan.kfc.co.jp/news_release/8208",
-      "pubDate": "2026-12-25T11:12:12.000Z",
-      "description": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 27 # Comments: 6",
+      "title": "Jev 1.16",
+      "link": "https://typesafe.ai/blog/jev-1-16",
+      "pubDate": "2026-12-25T19:15:02.000Z",
+      "description": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 112 # Comments: 59",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "CollectWise (YC F24) Is Hiring",
-      "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "pubDate": "2026-12-25T07:01:20.000Z",
-      "description": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure Comments URL: https://news.ycombinator.com/item?id=51046929 Points: 0 # Comments: 0",
+      "title": "Why does England have green belts?",
+      "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+      "pubDate": "2026-12-25T18:49:05.000Z",
+      "description": "Article URL: https://worksinprogress.co/issue/why-does-england-have-green-belts/ Comments URL: https://news.ycombinator.com/item?id=51052555 Points: 24 # Comments: 8",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "link": "https://regolith-desktop.com/",
-      "pubDate": "2026-12-25T06:44:12.000Z",
-      "description": "Article URL: https://regolith-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=51046821 Points: 57 # Comments: 39",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "pubDate": "2026-12-25T18:32:19.000Z",
+      "description": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 66 # Comments: 0",
       "source": "Hacker News",
       "category": "Tech News"
+    },
+    {
+      "title": "What’s !important Newsletter #24",
+      "link": "https://css-tricks.com/newsletter/whats-important-24/",
+      "pubDate": "2026-12-22T15:29:10.000Z",
+      "description": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! What’s !important Newsletter #24 originally handwritten and published with love on CSS",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "pubDate": "2026-12-16T15:12:41.000Z",
+      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "pubDate": "2026-12-15T14:50:05.000Z",
+      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "pubDate": "2026-12-14T14:48:55.000Z",
+      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "pubDate": "2026-12-11T14:41:32.000Z",
+      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "::highlight()",
+      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "pubDate": "2026-12-10T15:11:28.000Z",
+      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "7 CSS Features I Use For Writing Concise Code",
+      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
+      "pubDate": "2026-12-09T15:05:36.000Z",
+      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "What’s !important Newsletter #23",
+      "link": "https://css-tricks.com/newsletter/whats-important-23/",
+      "pubDate": "2026-12-08T14:45:43.000Z",
+      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Let’s Create random() CSS Shapes",
+      "link": "https://css-tricks.com/random-css-shapes/",
+      "pubDate": "2026-12-07T15:08:32.000Z",
+      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Strings in text-overflow: A Win for Truncated Text!",
+      "link": "https://css-tricks.com/css-text-overflow-strings/",
+      "pubDate": "2026-12-04T14:58:11.000Z",
+      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
+      "source": "CSS Tricks",
+      "category": "Frontend"
     }
   ]
 }
