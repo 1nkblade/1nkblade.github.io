@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:54:34.799Z",
+  "generatedAt": "2026-12-26T13:05:36.572Z",
   "sourceCount": 4,
   "successCount": 3,
   "errors": [
@@ -10,106 +10,146 @@
   ],
   "items": [
     {
-      "title": "KNLPAI 1.2.0: NLU, NLG, function calling and RAG in pure KingCobra",
-      "link": "https://dev.to/divyanshusinha136/knlpai-120-nlu-nlg-function-calling-and-rag-in-pure-kingcobra-4p7m",
-      "pubDate": "2026-12-26T05:49:43.000Z",
-      "description": "<p>I've released <strong>KNLPAI 1.2.0</strong>, a natural language library for KingCobra.</p> <p>It does four things:</p> <ul> <li> <strong>NLU:</strong> text to an intent and <em>slots</em> (<code>\"goa to jaipur next friday\"</code> gives <code>from</code>, <code>to</code>, <code>date</code>)</li> <",
+      "title": "Human-in-the-Loop Approval Gates Inside Asynchronous Agent Runs",
+      "link": "https://dev.to/zubair933/human-in-the-loop-approval-gates-inside-asynchronous-agent-runs-4f8j",
+      "pubDate": "2026-12-26T13:00:03.000Z",
+      "description": "<h2> Why Synchronous <code>prompt()</code> Breaks Production Agents </h2> <p>In a local CLI demo, asking a human <em>\"Delete 14 stale rows? [y/N]\"</em> is a single <code>readline</code> call. In a production web backend, Slack bot, or background worker, human approval can take 30 seconds—or 6 hours.",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Pass-Through Shipping Accounting, Free-Shipping Parity Proofs, and Dual-Mode ROI Solvers in TypeScript (Mercari 2026)",
-      "link": "https://dev.to/_c2941cad89595900b11257/pass-through-shipping-accounting-free-shipping-parity-proofs-and-dual-mode-roi-solvers-in-ibo",
-      "pubDate": "2026-12-26T05:49:27.000Z",
-      "description": "<p><strong>TL;DR (Verified 2026-12-26):</strong> A surprisingly common bug in reseller fee calculators overstates Mercari US payouts by the entire shipping label cost. In the TypeScript engine powering this <a href=\"https://aiclotheschange.net/mercari-fee-calculator\" rel=\"noopener noreferrer\">free 2",
+      "title": "Das Urteil ist der Teil, den alle vermeiden",
+      "link": "https://dev.to/debatora/das-urteil-ist-der-teil-den-alle-vermeiden-2dnj",
+      "pubDate": "2026-12-26T13:00:00.000Z",
+      "description": "<p>Beobachte, was am Ende jeder unstrukturierten Auseinandersetzung passiert — einer Besprechung, einem Thread, einem Streit am Esstisch. Sie endet nicht. Sie zerfällt. Die Leute hören auf zu antworten, die Zeit läuft ab, jemand wechselt das Thema, und alle Beteiligten bessern privat ihre Erinnerung",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "We Moved Our Live Website from WordPress to Next.js: What Went Wrong and How We Handled It",
-      "link": "https://dev.to/pratikmule127/we-moved-our-live-website-from-wordpress-to-nextjs-what-went-wrong-and-how-we-handled-it-5hbl",
-      "pubDate": "2026-12-26T05:49:19.000Z",
-      "description": "<p>Recently we moved the main website of one of our products from WordPress to a new Next.js site.</p> <p>The new site was already running on a test subdomain. My job was to point the main domain to it. It sounds like a small DNS change. It was not.</p> <p>Here is what happened, in simple words.</p>",
+      "title": "What 200 bad app reviews tell you about a competitor (free method, plus a Python script)",
+      "link": "https://dev.to/nasarhayatt/what-200-bad-app-reviews-tell-you-about-a-competitor-free-method-plus-a-python-script-afn",
+      "pubDate": "2026-12-26T13:00:00.000Z",
+      "description": "<p>Your competitor's unhappy customers already wrote down what is missing from the product. You only need to read it in an organised way. Here is the free manual method, and a short script for when you want to count complaints across hundreds of reviews.</p> <p><em>Disclosure: I built the scraper us",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How We Built a 100% Local Browser Piano Visualizer with 3D Hands, Automatic Fingering, and 99% OMR Round-Trip F1",
-      "link": "https://dev.to/hua_yu/how-we-built-a-100-local-browser-piano-visualizer-with-3d-hands-automatic-fingering-and-99-omr-2j3n",
-      "pubDate": "2026-12-26T05:49:15.000Z",
-      "description": "<p>Most piano visualizers and audio-to-MIDI tools force a trade-off: either install heavy desktop software (like SeeMusic or Synthesia), upload your private recordings to a remote server, or pay a recurring monthly subscription just to export a few songs.</p> <p>We built <strong><a href=\"https://pia",
+      "title": "What AI got confidently wrong in 2026, and the one check that would have caught it",
+      "link": "https://dev.to/saifuddin/what-ai-got-confidently-wrong-in-2026-and-the-one-check-that-would-have-caught-it-11n7",
+      "pubDate": "2026-12-26T13:00:00.000Z",
+      "description": "<p>\"Berg v. Knox County\" is a Sixth Circuit case that does not exist. It appeared in appellate briefs anyway, next to more than two dozen other fake or misrepresented citations, and in March 2026 it cost two Tennessee lawyers <a href=\"https://www.lawnext.com/2026/03/sixth-circuit-slaps-steep-sanctio",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "I Built 22 Free Browser Tools. Here’s What I Learned About Keeping Data Local",
-      "link": "https://dev.to/yellowstars/i-built-22-free-browser-tools-heres-what-i-learned-about-keeping-data-local-2nem",
-      "pubDate": "2026-12-26T05:48:56.000Z",
-      "description": "<p>A screenshot of an error message can contain a customer’s email address. A JSON response can include a session token. Even a bug report can reveal more about your computer than you meant to share.</p> <p>Those are easy details to miss when you’re just trying to copy one line of text or find a mis",
+      "title": "Login Page HTML CSS Template: Monstera Leaves",
+      "link": "https://dev.to/insidethediv/login-page-html-css-template-monstera-leaves-3bkl",
+      "pubDate": "2026-12-26T13:00:00.000Z",
+      "description": "<p>This is a ready login page template with a fresh, green, plant-shop look. The screen is split in two.</p> <p><a href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbtzm5dim7pnd",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Hold Back Analytics Scripts Until Visitors Agree: A Small Consent Gate in Plain JavaScript",
-      "link": "https://dev.to/sushil_barwal_5981fe7efc0/hold-back-analytics-scripts-until-visitors-agree-a-small-consent-gate-in-plain-javascript-1goj",
-      "pubDate": "2026-12-26T05:48:48.000Z",
-      "description": "<p>A lot of cookie banners are decoration. The banner appears, and meanwhile the analytics and ad tags have already loaded behind it. If you open the Network tab on a fresh profile you can see it happen.</p> <p>This post builds a small consent gate that really does hold scripts back. No library, abo",
+      "title": "Why Your MCP Errors Vanish: isError &amp; structuredContent Dropped Across Clients",
+      "link": "https://dev.to/thedollarcraft/why-your-mcp-errors-vanish-iserror-structuredcontent-dropped-across-clients-390j",
+      "pubDate": "2026-12-26T13:00:00.000Z",
+      "description": "<p>One misspelled envelope key (<code>arguments</code> instead of <code>args</code>) exposed a frustrating cross-client MCP bug.</p> <p>The MCP server caught the validation error cleanly and packed the offending field inside <code>structuredContent</code>. Yet <strong>Claude Code silently dropped <c",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How to Write a Pentest Proof of Impact Developers Can Reproduce",
-      "link": "https://dev.to/lena_esther_52c8ebd0491cf/how-to-write-a-pentest-proof-of-impact-developers-can-reproduce-4kh6",
-      "pubDate": "2026-12-26T05:48:24.000Z",
-      "description": "<p>A pentest finding only helps if the developer who owns the code can replay it. If they can't, they spend their first day rebuilding your attack instead of fixing it, and the ticket stalls.</p> <p>This is a practical template for writing proof of impact that a developer can reproduce, fix, and han",
+      "title": "A first-4/last-4 check misses the $50M address poisoning theft. Compare all 40 characters",
+      "link": "https://dev.to/czb/a-first-4last-4-check-misses-the-50m-address-poisoning-theft-compare-all-40-characters-4ppi",
+      "pubDate": "2026-12-26T13:00:00.000Z",
+      "description": "<p><em>This post was written by an AI assistant for CZB from public blockchain data, published reports and CZB's theft data. Every code block was run as shown, and the outputs are pasted unchanged.</em></p> <p>On 19 December 2025 (UTC) a trader sent 49,999,950 USDT to the wrong address:<br> </p> <di",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How I compare GitHub repositories when stars don’t settle the question",
-      "link": "https://dev.to/neerajmaurya/how-i-compare-github-repositories-when-stars-dont-settle-the-question-19nb",
-      "pubDate": "2026-12-26T05:48:16.000Z",
-      "description": "<p>Suppose you’re choosing a Python web framework. A list of stars tells you which projects attracted attention. Which one should you spend your next hour testing?</p> <p>I built <a href=\"https://openscout-ai.vercel.app/\" rel=\"noopener noreferrer\">OpenScout AI</a> in Next.js to help make that first ",
+      "title": "Why every one of our VMs has the same IP address",
+      "link": "https://dev.to/hpoyrazk/why-every-one-of-our-vms-has-the-same-ip-address-nm5",
+      "pubDate": "2026-12-26T13:00:00.000Z",
+      "description": "<p><em>Originally published on <a href=\"https://gregale.dev/articles/why-every-vm-has-the-same-ip\" rel=\"noopener noreferrer\">gregale.dev</a>. I build Gregale, so read this as a vendor's page. Details about other products come from their own docs, linked in the post. This post was written with AI ass",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Doctor, What Happens When Your Receptionist Is on Leave for a Week?",
-      "link": "https://dev.to/viveksharma91/doctor-what-happens-when-your-receptionist-is-on-leave-for-a-week-23jo",
-      "pubDate": "2026-12-26T05:48:15.000Z",
-      "description": "<p>When a clinic receptionist takes a week of leave, the clinic discovers how much of its memory lived in one person's head: who was due for review, which reports were pending, which patients only answer in the evening. A written follow-up system — due dates recorded at each visit, one shared overdu",
+      "title": "Claude Code + Laravel: TDD, CI and a reviewer who isn't the author",
+      "link": "https://dev.to/yukikubota0810/claude-code-laravel-tdd-ci-and-a-reviewer-who-isnt-the-author-4nk2",
+      "pubDate": "2026-12-26T13:00:00.000Z",
+      "description": "<p>When Claude Code writes most of your Laravel code, how do you know it is safe to ship? I do client work this way, and the setup I use is three habits plus one human gate.</p> <p>Most clients I work with care less about who wrote the code than about whether it works, is secure and doesn't break ne",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Writing Escalation Ladders for Volunteer Groups: Separating Everyday, Same-Day and Emergency Paths",
-      "link": "https://dev.to/aieras2026/writing-escalation-ladders-for-volunteer-groups-separating-everyday-same-day-and-emergency-paths-1d7k",
-      "pubDate": "2026-12-26T05:48:00.000Z",
-      "description": "<p>Volunteer groups are surprisingly good at handling routine coordination and surprisingly bad at recognising when a situation has left the routine. The reason is rarely indifference. It is that nobody wrote down where one category ends and the next begins, so every unusual event is debated in the ",
+      "title": "ToolJet CI/CD Command Injection (CVE-2026-137964) Highlights GitHub Token Risks",
+      "link": "https://dev.to/mango7777/tooljet-cicd-command-injection-cve-2026-137964-highlights-github-token-risks-38pp",
+      "pubDate": "2026-12-26T13:00:00.000Z",
+      "description": "<p><em>Image: <a href=\"https://mangodeveloper.com/articles/fake-github-fixes-openai-codex-claude-code-powershell-malware-defense\" rel=\"noopener noreferrer\">GitHub</a> via Wikimedia Commons, CC BY 4.0</em></p> <p>Developer platforms and build pipelines spent November 27, 2026 under an uncomfortable s",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Goodbye, Indie Hacking",
-      "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
-      "pubDate": "2026-12-26T04:40:48.000Z",
-      "description": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 38 # Comments: 15",
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "link": "https://9mothers.com/careers",
+      "pubDate": "2026-12-26T12:00:09.000Z",
+      "description": "Article URL: https://9mothers.com/careers Comments URL: https://news.ycombinator.com/item?id=51060154 Points: 0 # Comments: 0",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "FTLC is a _fast_ C and C++ compiler",
-      "link": "https://github.com/rysana-os/ftlc",
-      "pubDate": "2026-12-26T02:35:56.000Z",
-      "description": "Article URL: https://github.com/rysana-os/ftlc Comments URL: https://news.ycombinator.com/item?id=51056627 Points: 9 # Comments: 2",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "pubDate": "2026-12-26T11:10:31.000Z",
+      "description": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 51 # Comments: 27",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "link": "https://mindstalk.net/vinge/vinge-sing.html",
-      "pubDate": "2026-12-26T02:23:44.000Z",
-      "description": "Article URL: https://mindstalk.net/vinge/vinge-sing.html Comments URL: https://news.ycombinator.com/item?id=51056536 Points: 26 # Comments: 4",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "pubDate": "2026-12-26T10:26:18.000Z",
+      "description": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful!Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 70 # Comments: 10",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Glibc cbrt is not monotonic",
+      "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "pubDate": "2026-12-26T08:55:13.000Z",
+      "description": "Article URL: https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic Comments URL: https://news.ycombinator.com/item?id=51058956 Points: 11 # Comments: 0",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "pubDate": "2026-12-26T07:02:46.000Z",
+      "description": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0 Comments URL: https://news.ycombinator.com/item?id=51058253 Points: 35 # Comments: 0",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Happy Eyeballs v3 in Firefox",
+      "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "pubDate": "2026-12-26T06:49:32.000Z",
+      "description": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 93 # Comments: 46",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Bookworm is a 3D PDF reader",
+      "link": "https://github.com/resarytrew/bookworm",
+      "pubDate": "2026-12-26T06:32:15.000Z",
+      "description": "Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 42 # Comments: 10",
+      "source": "Hacker News",
+      "category": "Tech News"
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "pubDate": "2026-12-26T06:21:09.000Z",
+      "description": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 91 # Comments: 102",
       "source": "Hacker News",
       "category": "Tech News"
     },
@@ -117,7 +157,7 @@
       "title": "In-browser STM32 bare metal Arduino-like IDE",
       "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
       "pubDate": "2026-12-26T01:53:14.000Z",
-      "description": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 22 # Comments: 1",
+      "description": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 57 # Comments: 8",
       "source": "Hacker News",
       "category": "Tech News"
     },
@@ -125,47 +165,7 @@
       "title": "Thin NbP wires outperform copper in computer chips",
       "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
       "pubDate": "2026-12-26T00:39:14.000Z",
-      "description": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 46 # Comments: 30",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Dolphin Progress Release 2612",
-      "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-      "pubDate": "2026-12-26T00:37:41.000Z",
-      "description": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 88 # Comments: 18",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Hardening Neural Networks for Space",
-      "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "pubDate": "2026-12-26T00:19:57.000Z",
-      "description": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 27 # Comments: 4",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Evil Attractor States in LLMs",
-      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "pubDate": "2026-12-25T23:17:07.000Z",
-      "description": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 152 # Comments: 99",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "150 Years of the Telephone",
-      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "pubDate": "2026-12-25T22:34:07.000Z",
-      "description": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 79 # Comments: 23",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "End of an Era",
-      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "pubDate": "2026-12-25T21:29:57.000Z",
-      "description": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 178 # Comments: 179",
+      "description": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 99 # Comments: 63",
       "source": "Hacker News",
       "category": "Tech News"
     },
