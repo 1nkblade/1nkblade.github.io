@@ -1,253 +1,177 @@
 {
-  "generatedAt": "2026-12-27T13:19:23.424Z",
+  "generatedAt": "2026-12-27T22:17:20.218Z",
   "sourceCount": 4,
-  "successCount": 3,
+  "successCount": 2,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "CSS Tricks",
+      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "5 Open-Source Alternatives to OpenAI Skydive, and What Each One Is Good At",
-      "link": "https://dev.to/amananandrai/5-open-source-alternatives-to-openai-skydive-and-what-each-one-is-good-at-1gnh",
-      "pubDate": "2026-12-27T13:10:14.000Z",
-      "description": "<p>On 14 December, OpenAI launched <a href=\"https://openai.com/index/meet-skydive/\" rel=\"noopener noreferrer\">Skydive</a>, a way to run your computer by talking to it. You say \"make this a bar chart and move the legend to the right\", and it finds the controls and does it while you watch.</p> <p>Two ",
+      "title": "Hangul in a recipe search box: NFC vs NFD, spaces, and initial-consonant shorthand, measured on 60 dish names",
+      "link": "https://dev.to/chobonggi3/hangul-in-a-recipe-search-box-nfc-vs-nfd-spaces-and-initial-consonant-shorthand-measured-on-60-4916",
+      "pubDate": "2026-12-27T22:13:48.000Z",
+      "description": "<h1> Hangul in a recipe search box: NFC vs NFD, spaces, and initial-consonant shorthand, measured on 60 dish names </h1> <p>A Korean recipe app has a search box, and Koreans type into it the same way they type anywhere: sometimes with a space (\"김치 찌개\"), sometimes without (\"김치찌개\"), sometimes only the",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "One snapshot, many copies: what about random numbers?",
-      "link": "https://dev.to/hpoyrazk/one-snapshot-many-copies-what-about-random-numbers-2357",
-      "pubDate": "2026-12-27T13:00:00.000Z",
-      "description": "<p><em>Originally published on <a href=\"https://gregale.dev/articles/restore-one-snapshot-many-times-random-numbers\" rel=\"noopener noreferrer\">gregale.dev</a>. I build Gregale, so read this as a vendor's page. Details about other products come from their own docs, linked in the post. This post was w",
+      "title": "4 PyScada title matches point to HMI visibility, not alarm-authorization gaps",
+      "link": "https://dev.to/sloanewinterbourne/4-pyscada-title-matches-point-to-hmi-visibility-not-alarm-authorization-gaps-5c35",
+      "pubDate": "2026-12-27T22:13:45.000Z",
+      "description": "<h1> 4 PyScada title matches point to HMI visibility, not alarm-authorization gaps </h1> <p>Open-source HMI software can control or monitor physical equipment, which makes its public discovery footprint important but incomplete. CVE-2026-160557 affects PyScada through 0.8.3, where <code>form_write_p",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Your Year-End Finance Audit Checklist: 4 Steps to Start the New Year With Zero Confusion",
-      "link": "https://dev.to/devanshu_patil/your-year-end-finance-audit-checklist-4-steps-to-start-the-new-year-with-zero-confusion-i0f",
-      "pubDate": "2026-12-27T13:00:00.000Z",
-      "description": "<p><a href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4amoe49pnwzat3pobkxl.png\" class=\"article-body-image-wrapper\"><img src=\"https://media2.dev.to/dynamic/image/",
+      "title": "StoryLiberty: Stories That Respond to You",
+      "link": "https://dev.to/bynarycoder/storyliberty-stories-that-respond-to-you-2ppl",
+      "pubDate": "2026-12-27T22:13:42.000Z",
+      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/presage-2026-12-09\">Presage SmartSpectra SDK Challenge: Round Two</a></em></p> <h2> What I Built </h2> <p>StoryLiberty is an Android interactive storytelling app that lets readers explore branching stories and choose what happens",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How to price your SMM panel services without losing money",
-      "link": "https://dev.to/naotomarketing/how-to-price-your-smm-panel-services-without-losing-money-488o",
-      "pubDate": "2026-12-27T13:00:00.000Z",
-      "description": "<p>You should price an SMM panel service from your own cost lines, not from the markup other panels seem to use. In the worked example below, a panel billing $3,000 a month loses about $223 at a 1.3x markup, keeps about $210 at 1.6x and keeps about $585 at 2.0x, with every other cost held the same. ",
+      "title": "Extract Structured Content from Property PDFs: Verify Workflow Artifacts",
+      "link": "https://dev.to/velvetdusk629047/extract-structured-content-from-property-pdfs-verify-workflow-artifacts-2mbo",
+      "pubDate": "2026-12-27T22:12:14.000Z",
+      "description": "<p><strong>Short answer:</strong> Extract text plus page evidence, route pages by fidelity needs, and verify every required field against its source image before indexing the customer workflow artifact.</p> <p>For scanned leases, inspection forms, and rent ledgers, choose the lowest render resolutio",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "53 of 719 popular sites fail a HEAD request. Is your redirect checker fooled?",
-      "link": "https://dev.to/orelane/how-to-check-301-redirects-in-bulk-after-a-site-migration-and-what-1000-big-sites-do-3gif",
-      "pubDate": "2026-12-27T13:00:00.000Z",
-      "description": "<p>Many link checkers save time by asking for the status only, with a HEAD request. We asked 719 popular homepages both ways. With a normal GET, all 719 answered 200. With HEAD, 53 of them answered with an error.</p> <p>So a fast checker can report working pages as broken. The opposite mistake is wo",
+      "title": "Apa yang sebenarnya dibaca Claude dari papan tulis osFoundry",
+      "link": "https://dev.to/bbt-id/apa-yang-sebenarnya-dibaca-claude-dari-papan-tulis-osfoundry-2bmj",
+      "pubDate": "2026-12-27T22:12:02.000Z",
+      "description": "<p>Papan tulis digital tampak seperti gambar, tetapi disimpan sebagai daftar. Setiap kotak, panah, dan kata adalah satu entri dengan jenis, posisi, dan id. Gambar di layar dibuat ulang dari daftar itu setiap kali papan dibuka.</p> <p>Hal ini jadi penting begitu Claude diminta mengubah papan tulis me",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "My first Reddit ads: 9 clicks, and only 2 showed up in my analytics",
-      "link": "https://dev.to/thomashamiltonsmith/my-first-reddit-ads-9-clicks-and-only-2-showed-up-in-my-analytics-cfn",
-      "pubDate": "2026-12-27T13:00:00.000Z",
-      "description": "<p>I'm Thomas, and I build <a href=\"https://getfrostbyte.dev\" rel=\"noopener noreferrer\">Frostbyte</a>, a project tracker for software built with coding agents. In late November 2026 I ran my first paid ads, on Reddit. Reddit billed me for 9 clicks on the desktop campaign. My analytics saw 2 visitors",
+      "title": "Half-Wave Residual Current and the Type AC RCD Blind Spot",
+      "link": "https://dev.to/zerounolightingofficial/half-wave-residual-current-and-the-type-ac-rcd-blind-spot-4049",
+      "pubDate": "2026-12-27T22:11:56.000Z",
+      "description": "<p>A residual current device protects a circuit by comparing the current leaving on the line with the current returning on the neutral. The comparison is a magnetic sum taken in a toroidal core, calibrated on a sine wave. Put a switch-mode driver on the circuit and the fault current offered to that ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Speech recognition still cannot hear most Arabic",
-      "link": "https://dev.to/saifuddin/speech-recognition-still-cannot-hear-most-arabic-4gj8",
-      "pubDate": "2026-12-27T13:00:00.000Z",
-      "description": "<p>Google Cloud's speech-to-text <a href=\"https://cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages\" rel=\"noopener noreferrer\">language list</a> has eighteen entries for Arabic, from Algeria to Yemen. Sudan is not one of them. I checked this month, because Sudanese Arabic is th",
+      "title": "How an empty VAST element turned an impression pixel into a redirect in VASTlint",
+      "link": "https://dev.to/aleksuix/how-an-empty-vast-element-turned-an-impression-pixel-into-a-redirect-in-vastlint-k4i",
+      "pubDate": "2026-12-27T22:11:46.000Z",
+      "description": "<p>In two VAST responses, our validator reported an empty redirect. Our inspector returned a perfectly usable URL for the next ad.</p> <p>It was the impression pixel.</p> <p>That matters if you're writing a wrapper walker. A wrapper points to another XML document. An impression pixel reports that an",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "როგორ ვაწყობ Google Ads ძაბრს ჩემი SaaS-ისთვის: ძიებიდან პირველ გადახდილ ინვოისამდე",
-      "link": "https://dev.to/toledokaiky/rogor-vacqob-google-ads-zabrs-chemi-saas-istvis-ziebidan-pirvel-gadaxdil-invoisamde-4oip",
-      "pubDate": "2026-12-27T13:00:00.000Z",
-      "description": "<p><em>შენიშვნა: მე ვარ კაიკი ტოლედო, <a href=\"https://giobrain.com/ka\" rel=\"noopener noreferrer\">GIO Brain</a>-ის დამფუძნებელი. ეს არის SaaS, რომელიც ხელოვნურ ინტელექტს ფასიანი რეკლამის სამართავად იყენებს. ტექსტი AI-ის დახმარებით დავწერე და ვთარგმნე, ჩვენი პარამეტრებისა და ჩვენი შეცდომების მიხედვით",
+      "title": "Still Here: a call that shows you're there when the network can't carry video",
+      "link": "https://dev.to/unborn7g/still-here-a-call-that-shows-youre-there-when-the-network-cant-carry-video-hkl",
+      "pubDate": "2026-12-27T22:11:36.000Z",
+      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/presage-2026-12-09\">Presage SmartSpectra SDK Challenge: Round Two</a></em></p> <h2> What I Built </h2> <p><strong>The call freezes. Did they hang up, or are they still there?</strong></p> <p>Still Here lets you see the answer. Wh",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Stop Selling AI Services by the Hour. Sell One Fixed Outcome",
-      "link": "https://dev.to/faraz_farhan_83ed23a154a2/stop-selling-ai-services-by-the-hour-sell-one-fixed-outcome-4e8f",
-      "pubDate": "2026-12-27T13:00:00.000Z",
-      "description": "<p>Nobody wakes up wanting to buy 20 hours of prompt engineering. They wake up wanting the phone to stop ringing with the same five questions.</p> <p>When you sell hours, the client hears cost. When you sell one fixed outcome, the client hears relief. Same skill, completely different conversation.</",
+      "title": "AI Daily Digest December 28, 2026: The Full BSD Proof Drops, DeepMind Locks Gemini Away From Crypto",
+      "link": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-28-2026-the-full-bsd-proof-drops-deepmind-locks-gemini-away-from-crypto-33bo",
+      "pubDate": "2026-12-27T22:10:57.000Z",
+      "description": "<p><a href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fawz3lwpjkz7syguil43k.png\" class=\"article-body-image-wrapper\"><img src=\"https://media2.dev.to/dynamic/image/",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "7 Tricky AWS Interview Questions (and the Answer Most People Miss)",
-      "link": "https://dev.to/aws-builders/7-tricky-aws-interview-questions-and-the-answer-most-people-miss-2d95",
-      "pubDate": "2026-12-27T13:00:00.000Z",
-      "description": "<p>Some AWS interview questions have an obvious answer, and the obvious answer is wrong. They aren't trick questions. They test whether you've actually debugged the thing, because the real answer is usually the one you only learn after a long afternoon.</p> <p>Here are seven of them, each with the a",
+      "title": "One Byte Apart: what a coding agent sends when tool output is truncated",
+      "link": "https://dev.to/balanov/one-byte-apart-what-a-coding-agent-sends-when-tool-output-is-truncated-2jk6",
+      "pubDate": "2026-12-27T22:10:38.000Z",
+      "description": "<p>A coding agent runs a command, receives a failure, and sends that failure back to the model. Between the tool and the model there is a layer that truncates or compacts the output. If two different failures survive that layer as the same string, the model cannot tell the second attempt from a repe",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Managers, here's why you should still hire human engineers",
-      "link": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
-      "pubDate": "2026-12-27T12:42:29.000Z",
-      "description": "Article URL: https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/ Comments URL: https://news.ycombinator.com/item?id=51073219 Points: 12 # Comments: 1",
+      "title": "The anime girl blocking bots from websites",
+      "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+      "pubDate": "2026-12-27T19:34:00.000Z",
+      "description": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites Comments URL: https://news.ycombinator.com/item?id=51077295 Points: 62 # Comments: 76",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "link": "https://eprint.iacr.org/2026/3595",
-      "pubDate": "2026-12-27T11:10:56.000Z",
-      "description": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 132 # Comments: 34",
+      "title": "AI debt insurance cost surges to record level",
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "pubDate": "2026-12-27T19:28:49.000Z",
+      "description": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 91 # Comments: 37",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "He was one of the World's most wanted men. So he bought a west African country",
-      "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-      "pubDate": "2026-12-27T10:48:46.000Z",
-      "description": "Article URL: https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 15 # Comments: 1",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "pubDate": "2026-12-27T19:02:55.000Z",
+      "description": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/ Comments URL: https://news.ycombinator.com/item?id=51076992 Points: 16 # Comments: 3",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "pubDate": "2026-12-27T10:13:54.000Z",
-      "description": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 117 # Comments: 57",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "pubDate": "2026-12-27T18:46:34.000Z",
+      "description": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 150 # Comments: 54",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Full Birch and Swinnerton-Dyer Conjecture",
-      "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-      "pubDate": "2026-12-27T10:10:21.000Z",
-      "description": "Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026 Comments URL: https://news.ycombinator.com/item?id=51072320 Points: 12 # Comments: 0",
+      "title": "Windows 3.1 source code leaked",
+      "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "pubDate": "2026-12-27T16:58:30.000Z",
+      "description": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 102 # Comments: 21",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "pubDate": "2026-12-27T09:16:39.000Z",
-      "description": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 188 # Comments: 119",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "link": "http://chunkofcoal.com/posts/gpu-json/",
+      "pubDate": "2026-12-27T16:51:00.000Z",
+      "description": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 356 # Comments: 66",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Dav1d 1.6.0 Concorde",
-      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "pubDate": "2026-12-27T06:48:48.000Z",
-      "description": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 173 # Comments: 37",
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "pubDate": "2026-12-27T16:16:26.000Z",
+      "description": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers Comments URL: https://news.ycombinator.com/item?id=51075346 Points: 57 # Comments: 3",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Stryker – What is mutation testing?",
-      "link": "https://stryker-mutator.io/docs/",
-      "pubDate": "2026-12-27T06:47:44.000Z",
-      "description": "Article URL: https://stryker-mutator.io/docs/ Comments URL: https://news.ycombinator.com/item?id=51071138 Points: 65 # Comments: 37",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "pubDate": "2026-12-27T15:05:27.000Z",
+      "description": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 180 # Comments: 85",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "pubDate": "2026-12-27T04:46:00.000Z",
-      "description": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 75 # Comments: 34",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "pubDate": "2026-12-27T15:02:38.000Z",
+      "description": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 590 # Comments: 252",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-      "link": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "pubDate": "2026-12-27T04:36:46.000Z",
-      "description": "Article URL: https://tianxingwu.github.io/pages/WorldFlow/ Comments URL: https://news.ycombinator.com/item?id=51070392 Points: 88 # Comments: 8",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "pubDate": "2026-12-27T15:01:07.000Z",
+      "description": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 160 # Comments: 186",
       "source": "Hacker News",
       "category": "Tech News"
-    },
-    {
-      "title": "What’s !important Newsletter #24",
-      "link": "https://css-tricks.com/newsletter/whats-important-24/",
-      "pubDate": "2026-12-22T15:29:10.000Z",
-      "description": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! What’s !important Newsletter #24 originally handwritten and published with love on CSS",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "pubDate": "2026-12-16T15:12:41.000Z",
-      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "pubDate": "2026-12-15T14:50:05.000Z",
-      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "pubDate": "2026-12-14T14:48:55.000Z",
-      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "pubDate": "2026-12-11T14:41:32.000Z",
-      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "::highlight()",
-      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
-      "pubDate": "2026-12-10T15:11:28.000Z",
-      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "7 CSS Features I Use For Writing Concise Code",
-      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
-      "pubDate": "2026-12-09T15:05:36.000Z",
-      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "What’s !important Newsletter #23",
-      "link": "https://css-tricks.com/newsletter/whats-important-23/",
-      "pubDate": "2026-12-08T14:45:43.000Z",
-      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Let’s Create random() CSS Shapes",
-      "link": "https://css-tricks.com/random-css-shapes/",
-      "pubDate": "2026-12-07T15:08:32.000Z",
-      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Strings in text-overflow: A Win for Truncated Text!",
-      "link": "https://css-tricks.com/css-text-overflow-strings/",
-      "pubDate": "2026-12-04T14:58:11.000Z",
-      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
-      "source": "CSS Tricks",
-      "category": "Frontend"
     }
   ]
 }
