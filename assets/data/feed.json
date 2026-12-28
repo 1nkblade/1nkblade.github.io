@@ -1,177 +1,253 @@
 {
-  "generatedAt": "2026-12-27T22:17:20.218Z",
+  "generatedAt": "2026-12-28T06:37:20.796Z",
   "sourceCount": 4,
-  "successCount": 2,
+  "successCount": 3,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
-    },
-    {
-      "source": "CSS Tricks",
-      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "Hangul in a recipe search box: NFC vs NFD, spaces, and initial-consonant shorthand, measured on 60 dish names",
-      "link": "https://dev.to/chobonggi3/hangul-in-a-recipe-search-box-nfc-vs-nfd-spaces-and-initial-consonant-shorthand-measured-on-60-4916",
-      "pubDate": "2026-12-27T22:13:48.000Z",
-      "description": "<h1> Hangul in a recipe search box: NFC vs NFD, spaces, and initial-consonant shorthand, measured on 60 dish names </h1> <p>A Korean recipe app has a search box, and Koreans type into it the same way they type anywhere: sometimes with a space (\"김치 찌개\"), sometimes without (\"김치찌개\"), sometimes only the",
+      "title": "Why fs.copyFileSync broke our 7.5 GB SQLite WAL backups (and froze Node.js for 22 seconds)",
+      "link": "https://dev.to/chatalert/why-fscopyfilesync-broke-our-75-gb-sqlite-wal-backups-and-froze-nodejs-for-22-seconds-3o3",
+      "pubDate": "2026-12-28T06:34:45.000Z",
+      "description": "<p>We run our production API on Node.js with a single SQLite database in WAL mode. For a long time, taking a downloadable backup was one lazy line of code: <code>fs.copyFileSync(dbPath, backupPath)</code>.</p> <p>When the database was a few hundred megabytes, nobody noticed. Around 7.5 GB, that one ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "4 PyScada title matches point to HMI visibility, not alarm-authorization gaps",
-      "link": "https://dev.to/sloanewinterbourne/4-pyscada-title-matches-point-to-hmi-visibility-not-alarm-authorization-gaps-5c35",
-      "pubDate": "2026-12-27T22:13:45.000Z",
-      "description": "<h1> 4 PyScada title matches point to HMI visibility, not alarm-authorization gaps </h1> <p>Open-source HMI software can control or monitor physical equipment, which makes its public discovery footprint important but incomplete. CVE-2026-160557 affects PyScada through 0.8.3, where <code>form_write_p",
+      "title": "6 Questions to Ask Before You Pay a Percentage for Checkout",
+      "link": "https://dev.to/topedge_ai/6-questions-to-ask-before-you-pay-a-percentage-for-checkout-3lc0",
+      "pubDate": "2026-12-28T06:34:31.000Z",
+      "description": "<p><em>The monthly fee is the easy part. The percentage line under it decides your real bill, and the pricing page may not say what it is a percentage of.</em></p> <p>Checkout apps for Indian Shopify stores often come with two prices. One is a flat monthly fee. The other is a small percentage with a",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "StoryLiberty: Stories That Respond to You",
-      "link": "https://dev.to/bynarycoder/storyliberty-stories-that-respond-to-you-2ppl",
-      "pubDate": "2026-12-27T22:13:42.000Z",
-      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/presage-2026-12-09\">Presage SmartSpectra SDK Challenge: Round Two</a></em></p> <h2> What I Built </h2> <p>StoryLiberty is an Android interactive storytelling app that lets readers explore branching stories and choose what happens",
+      "title": "Notion to Obsidian Migration (2026): Costs, API Import &amp; Fixes",
+      "link": "https://dev.to/deshu/notion-to-obsidian-migration-2026-costs-api-import-fixes-49ba",
+      "pubDate": "2026-12-28T06:34:30.000Z",
+      "description": "<blockquote> <p><strong>Disclosure:</strong> This guide uses AI-assisted primary-source research verified against official vendor documentation in December 2026. Monetization note: although our hub has reached 11 published guides, this article contains zero affiliate links because neither Notion nor",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Extract Structured Content from Property PDFs: Verify Workflow Artifacts",
-      "link": "https://dev.to/velvetdusk629047/extract-structured-content-from-property-pdfs-verify-workflow-artifacts-2mbo",
-      "pubDate": "2026-12-27T22:12:14.000Z",
-      "description": "<p><strong>Short answer:</strong> Extract text plus page evidence, route pages by fidelity needs, and verify every required field against its source image before indexing the customer workflow artifact.</p> <p>For scanned leases, inspection forms, and rent ledgers, choose the lowest render resolutio",
+      "title": "Why Deploying 'myapp:latest' in Production Is a Rollback Trap (Docker Image Tag Question)",
+      "link": "https://dev.to/no_by/why-deploying-myapplatest-in-production-is-a-rollback-trap-docker-image-tag-question-4ij5",
+      "pubDate": "2026-12-28T06:34:19.000Z",
+      "description": "<h2> \"It worked on staging, now production runs different code\" </h2> <p>A team pushes <code>myapp:latest</code> on every merge to main. Staging pulls it, tests pass, and production pulls it an hour later. Two days after a bad release, someone tries to roll back by redeploying the previous image. Bu",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Apa yang sebenarnya dibaca Claude dari papan tulis osFoundry",
-      "link": "https://dev.to/bbt-id/apa-yang-sebenarnya-dibaca-claude-dari-papan-tulis-osfoundry-2bmj",
-      "pubDate": "2026-12-27T22:12:02.000Z",
-      "description": "<p>Papan tulis digital tampak seperti gambar, tetapi disimpan sebagai daftar. Setiap kotak, panah, dan kata adalah satu entri dengan jenis, posisi, dan id. Gambar di layar dibuat ulang dari daftar itu setiap kali papan dibuka.</p> <p>Hal ini jadi penting begitu Claude diminta mengubah papan tulis me",
+      "title": "Keep meeting decisions in Git: one file per meeting, one command to find them",
+      "link": "https://dev.to/dutify/keep-meeting-decisions-in-git-one-file-per-meeting-one-command-to-find-them-2m0",
+      "pubDate": "2026-12-28T06:34:08.000Z",
+      "description": "<p>\"Didn't we decide this in November?\" If the notes live in five places, nobody knows. If they are Markdown files in the repository, <code>grep</code> knows.</p> <h2> One file per meeting </h2> <p><code>meetings/2026-11-18-billing.md</code>:<br> </p> <div class=\"highlight js-code-highlight\"> <pre c",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Half-Wave Residual Current and the Type AC RCD Blind Spot",
-      "link": "https://dev.to/zerounolightingofficial/half-wave-residual-current-and-the-type-ac-rcd-blind-spot-4049",
-      "pubDate": "2026-12-27T22:11:56.000Z",
-      "description": "<p>A residual current device protects a circuit by comparing the current leaving on the line with the current returning on the neutral. The comparison is a magnetic sum taken in a toroidal core, calibrated on a sine wave. Put a switch-mode driver on the circuit and the fault current offered to that ",
+      "title": "Calculating Exact Age from Birth Date: Formats, Timezones, and Off-by-One Bugs",
+      "link": "https://dev.to/ekamcalculatorcloud/calculating-exact-age-from-birth-date-formats-timezones-and-off-by-one-bugs-46cp",
+      "pubDate": "2026-12-28T06:34:05.000Z",
+      "description": "<p><a href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyab6ptc31swo68tieb0a.webp\" class=\"article-body-image-wrapper\"><img src=\"https://media2.dev.to/dynamic/image/width=800%2Ch",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How an empty VAST element turned an impression pixel into a redirect in VASTlint",
-      "link": "https://dev.to/aleksuix/how-an-empty-vast-element-turned-an-impression-pixel-into-a-redirect-in-vastlint-k4i",
-      "pubDate": "2026-12-27T22:11:46.000Z",
-      "description": "<p>In two VAST responses, our validator reported an empty redirect. Our inspector returned a perfectly usable URL for the next ad.</p> <p>It was the impression pixel.</p> <p>That matters if you're writing a wrapper walker. A wrapper points to another XML document. An impression pixel reports that an",
+      "title": "403 Forbidden: What It Means, Who Sent It and How to Fix It",
+      "link": "https://dev.to/kausarraza/403-forbidden-what-it-means-who-sent-it-and-how-to-fix-it-1eb4",
+      "pubDate": "2026-12-28T06:33:57.000Z",
+      "description": "<p>A <strong>403 Forbidden</strong> means the server understood exactly what you asked for and decided not to give it to you. It is not a broken link (that would be 404) and not a crashed server (that would be a 5xx). Somebody, or some rule, said no.</p> <p>The hard part is finding out <em>which</em",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Still Here: a call that shows you're there when the network can't carry video",
-      "link": "https://dev.to/unborn7g/still-here-a-call-that-shows-youre-there-when-the-network-cant-carry-video-hkl",
-      "pubDate": "2026-12-27T22:11:36.000Z",
-      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/presage-2026-12-09\">Presage SmartSpectra SDK Challenge: Round Two</a></em></p> <h2> What I Built </h2> <p><strong>The call freezes. Did they hang up, or are they still there?</strong></p> <p>Still Here lets you see the answer. Wh",
+      "title": "Modal GPU pricing review 2026: the per-second rate, plus the CPU, RAM and idle seconds nobody adds up",
+      "link": "https://dev.to/frasertests/modal-gpu-pricing-review-2026-the-per-second-rate-plus-the-cpu-ram-and-idle-seconds-nobody-adds-4oj5",
+      "pubDate": "2026-12-28T06:33:55.000Z",
+      "description": "<p>Modal's pricing page shows an RTX PRO 6000 at $0.000942 a second. That reads as cheap. Multiply it out and it's $3.39 an hour, before CPU, before RAM, and before the 60 seconds Modal keeps your container warm after every burst of work.</p> <p>None of that is hidden. It's all on the pricing page a",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "AI Daily Digest December 28, 2026: The Full BSD Proof Drops, DeepMind Locks Gemini Away From Crypto",
-      "link": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-28-2026-the-full-bsd-proof-drops-deepmind-locks-gemini-away-from-crypto-33bo",
-      "pubDate": "2026-12-27T22:10:57.000Z",
-      "description": "<p><a href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fawz3lwpjkz7syguil43k.png\" class=\"article-body-image-wrapper\"><img src=\"https://media2.dev.to/dynamic/image/",
+      "title": "Start With the Money You Can Afford to Lose. Then Let AI Plan Backwards.",
+      "link": "https://dev.to/yacine_zrk/start-with-the-money-you-can-afford-to-lose-then-let-ai-plan-backwards-4kcg",
+      "pubDate": "2026-12-28T06:33:18.000Z",
+      "description": "<p>Most people use AI in the wrong order. They ask for ideas first — ten products, ten video topics, ten hooks — and only discover what each idea actually costs after they are already emotionally committed to it. By then, the budget is not a plan. It is an apology.</p> <p>I flipped the order. Before",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "One Byte Apart: what a coding agent sends when tool output is truncated",
-      "link": "https://dev.to/balanov/one-byte-apart-what-a-coding-agent-sends-when-tool-output-is-truncated-2jk6",
-      "pubDate": "2026-12-27T22:10:38.000Z",
-      "description": "<p>A coding agent runs a command, receives a failure, and sends that failure back to the model. Between the tool and the model there is a layer that truncates or compacts the output. If two different failures survive that layer as the same string, the model cannot tell the second attempt from a repe",
+      "title": "How do you handle real-time data synchronization between a CRM system and a customer portal? \n\nWhat do you prefer REST APIs, webhooks, or scheduled syncs?",
+      "link": "https://dev.to/rachelwt/how-do-you-handle-real-time-data-synchronization-between-a-crm-system-and-a-customer-portal-a6l",
+      "pubDate": "2026-12-28T06:33:13.000Z",
+      "description": "",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "The anime girl blocking bots from websites",
-      "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-      "pubDate": "2026-12-27T19:34:00.000Z",
-      "description": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites Comments URL: https://news.ycombinator.com/item?id=51077295 Points: 62 # Comments: 76",
+      "title": "FM Radio Cartridge for Game Boy",
+      "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "pubDate": "2026-12-28T04:39:26.000Z",
+      "description": "Article URL: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html Comments URL: https://news.ycombinator.com/item?id=51081936 Points: 21 # Comments: 1",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "AI debt insurance cost surges to record level",
-      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "pubDate": "2026-12-27T19:28:49.000Z",
-      "description": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 91 # Comments: 37",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "link": "https://it.arizona.edu/incident",
+      "pubDate": "2026-12-28T03:45:35.000Z",
+      "description": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 43 # Comments: 2",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-      "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-      "pubDate": "2026-12-27T19:02:55.000Z",
-      "description": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/ Comments URL: https://news.ycombinator.com/item?id=51076992 Points: 16 # Comments: 3",
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "link": "https://chord.xerus.ai",
+      "pubDate": "2026-12-28T03:23:34.000Z",
+      "description": "I recently built Chord [https://chord.xerus.ai/], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work.I am done with the MVP which I think I can start piloting to customers. But co",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "pubDate": "2026-12-27T18:46:34.000Z",
-      "description": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 150 # Comments: 54",
+      "title": "Writing Leads to Thinking",
+      "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "pubDate": "2026-12-28T02:59:06.000Z",
+      "description": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 144 # Comments: 24",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Windows 3.1 source code leaked",
-      "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-      "pubDate": "2026-12-27T16:58:30.000Z",
-      "description": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 102 # Comments: 21",
+      "title": "My Little Software Factory",
+      "link": "https://obryant.dev/p/little-software-factory/",
+      "pubDate": "2026-12-28T02:42:00.000Z",
+      "description": "Article URL: https://obryant.dev/p/little-software-factory/ Comments URL: https://news.ycombinator.com/item?id=51080911 Points: 35 # Comments: 17",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "link": "http://chunkofcoal.com/posts/gpu-json/",
-      "pubDate": "2026-12-27T16:51:00.000Z",
-      "description": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 356 # Comments: 66",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "pubDate": "2026-12-28T02:32:15.000Z",
+      "description": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 810 # Comments: 220",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-      "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-      "pubDate": "2026-12-27T16:16:26.000Z",
-      "description": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers Comments URL: https://news.ycombinator.com/item?id=51075346 Points: 57 # Comments: 3",
+      "title": "How to make atomically precise materials",
+      "link": "https://playground.thrice.me/mbe/",
+      "pubDate": "2026-12-28T01:53:02.000Z",
+      "description": "Article URL: https://playground.thrice.me/mbe/ Comments URL: https://news.ycombinator.com/item?id=51080516 Points: 14 # Comments: 3",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "pubDate": "2026-12-27T15:05:27.000Z",
-      "description": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 180 # Comments: 85",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "link": "https://arxiv.org/abs/2612.32252",
+      "pubDate": "2026-12-28T01:49:16.000Z",
+      "description": "Article URL: https://arxiv.org/abs/2612.32252 Comments URL: https://news.ycombinator.com/item?id=51080492 Points: 68 # Comments: 32",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "pubDate": "2026-12-27T15:02:38.000Z",
-      "description": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 590 # Comments: 252",
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "link": "https://news.ycombinator.com/item?id=51080177",
+      "pubDate": "2026-12-28T01:14:56.000Z",
+      "description": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!Still early stage, lots of bugs included, but that's what we're building things like this for, right?Video: https://www.youtube.com/watch?v=cS_yhG3PGwIPS: Also, belated Merry Christmas ",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "pubDate": "2026-12-27T15:01:07.000Z",
-      "description": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 160 # Comments: 186",
+      "title": "Why people don't use RSS readers",
+      "link": "https://dynomight.net/feed-readers/",
+      "pubDate": "2026-12-28T01:08:01.000Z",
+      "description": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 92 # Comments: 42",
       "source": "Hacker News",
       "category": "Tech News"
+    },
+    {
+      "title": "What’s !important Newsletter #24",
+      "link": "https://css-tricks.com/newsletter/whats-important-24/",
+      "pubDate": "2026-12-22T15:29:10.000Z",
+      "description": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! What’s !important Newsletter #24 originally handwritten and published with love on CSS",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "pubDate": "2026-12-16T15:12:41.000Z",
+      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "pubDate": "2026-12-15T14:50:05.000Z",
+      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "pubDate": "2026-12-14T14:48:55.000Z",
+      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "pubDate": "2026-12-11T14:41:32.000Z",
+      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "::highlight()",
+      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "pubDate": "2026-12-10T15:11:28.000Z",
+      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "7 CSS Features I Use For Writing Concise Code",
+      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
+      "pubDate": "2026-12-09T15:05:36.000Z",
+      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "What’s !important Newsletter #23",
+      "link": "https://css-tricks.com/newsletter/whats-important-23/",
+      "pubDate": "2026-12-08T14:45:43.000Z",
+      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Let’s Create random() CSS Shapes",
+      "link": "https://css-tricks.com/random-css-shapes/",
+      "pubDate": "2026-12-07T15:08:32.000Z",
+      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Strings in text-overflow: A Win for Truncated Text!",
+      "link": "https://css-tricks.com/css-text-overflow-strings/",
+      "pubDate": "2026-12-04T14:58:11.000Z",
+      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
+      "source": "CSS Tricks",
+      "category": "Frontend"
     }
   ]
 }
