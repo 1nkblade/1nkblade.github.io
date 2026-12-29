@@ -1,173 +1,97 @@
 {
-  "generatedAt": "2026-12-28T22:29:15.742Z",
+  "generatedAt": "2026-12-29T07:09:06.551Z",
   "sourceCount": 4,
-  "successCount": 3,
+  "successCount": 2,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "Hacker News",
+      "error": "fetch failed"
     }
   ],
   "items": [
     {
-      "title": "254 remote job posts that name a place. Most never say if you have to live there",
-      "link": "https://dev.to/wjewell3/254-remote-job-posts-that-name-a-place-most-never-say-if-you-have-to-live-there-edd",
-      "pubDate": "2026-12-28T22:29:10.000Z",
-      "description": "<p>A job is marked remote. The location box says \"Austin, TX\". Can you apply from Ohio?</p> <p>I keep a dataset of open jobs read from employers' own career pages, and my code answered that question with a flat no. It treated the location box as a rule. Then I checked it against the postings themsel",
+      "title": "How to Crack Your MERN Stack Interview: A 4-Week Plan (2027)",
+      "link": "https://dev.to/bytegenie/how-to-crack-your-mern-stack-interview-a-4-week-plan-2027-35m4",
+      "pubDate": "2026-12-29T07:05:02.000Z",
+      "description": "<p>Most MERN stack interviews test the same four things: how well you know JavaScript itself, whether you understand what Node.js does under the hood, how you reason about React renders, and whether you can model data in MongoDB. Frameworks change; these questions don't.</p> <p>Here's a 4-week plan ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Claude built me a perfect watch in Blender. Then I took the back off.",
-      "link": "https://dev.to/zigvory/claude-built-me-a-perfect-watch-in-blender-then-i-took-the-back-off-1a06",
-      "pubDate": "2026-12-28T22:28:17.000Z",
-      "description": "<p>I asked Claude Code for a luxury wristwatch in Blender, Python only (plus a short technical note: Blender version, picture size, where to save). About eight minutes later I had 983 lines of code. I ran them without changing one, and got a picture I would have believed in a shop window: leather, s",
+      "title": "When a 90% LLM cache hit rate still costs more: a Python cost check",
+      "link": "https://dev.to/mena_modelflare/when-a-90-llm-cache-hit-rate-still-costs-more-a-python-cost-check-3non",
+      "pubDate": "2026-12-29T07:05:01.000Z",
+      "description": "<p>A 100,000-token prompt costs ¥0.28 to process in the example below. On the next run, 90,000 input tokens come from cache. The bill goes <strong>up</strong> to ¥0.3036.</p> <p>The cache did its job. The second run generated 25,000 extra billed output tokens. Only the first 22,050 fit inside the sa",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Lava reports zero-day compromise of Ansible Galaxy",
-      "link": "https://dev.to/randomchaos/lava-reports-zero-day-compromise-of-ansible-galaxy-3a53",
-      "pubDate": "2026-12-28T22:25:07.000Z",
-      "description": "<p>Ansible Galaxy has been offline since December 26, 2026, the day the security firm Lava told Red Hat that an attacker had exploited a zero-day vulnerability to compromise the registry's production infrastructure. Two days later, on December 28, the Ansible Community team publicly confirmed a secu",
+      "title": "What to get in writing before you pay a GoHighLevel expert",
+      "link": "https://dev.to/shawncarter_autoesta/what-to-get-in-writing-before-you-pay-a-gohighlevel-expert-2363",
+      "pubDate": "2026-12-29T07:04:59.000Z",
+      "description": "<p>Before you pay a GoHighLevel expert, get seven things in writing: the scope, the price tied to that scope, the support period, who owns the account, who has admin access, the documentation you will receive, and who is responsible for texting compliance. Most disputes with GoHighLevel contractors ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Convertir XML CFDI 4.0 a Excel y auditar Lista Negra SAT 69-B (EFOS) 100% offline en el navegador",
-      "link": "https://dev.to/tlonaiagentmaker/convertir-xml-cfdi-40-a-excel-y-auditar-lista-negra-sat-69-b-efos-100-offline-en-el-navegador-372g",
-      "pubDate": "2026-12-28T22:24:42.000Z",
-      "description": "<p>Working with Mexican tax XMLs (CFDI 3.3 and 4.0) during year-end closing (<code>cierre anual 2026</code>) exposes a clear privacy gap: most XML-to-Excel converters and SAT Art. 69-B (EFOS) checkers ask accountants to upload sensitive client invoices to third-party cloud servers, or rely on Window",
+      "title": "Modelling a packing-move and relocation fleet in plain JS: 3 tracks, peak-day surcharges and a damage reserve",
+      "link": "https://dev.to/dampoostudio/modelling-a-packing-move-and-relocation-fleet-in-plain-js-3-tracks-peak-day-surcharges-and-a-ocf",
+      "pubDate": "2026-12-29T07:04:46.000Z",
+      "description": "<p>A packing-move and relocation company is three businesses sharing one truck yard. Track 1 sells base moves by tonnage: 1t room and delivery-van jobs that turn twice a day, 2.5t home packing moves, 5t office and corporate relocations sold on peak days and at night. Track 2 sells add-ons that sit o",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Fred Brooks: The Mythical Man-Month, Complejidad Esencial y SDD vs. Vibe Coding",
-      "link": "https://dev.to/datalaria/fred-brooks-the-mythical-man-month-complejidad-esencial-y-sdd-vs-vibe-coding-3d03",
-      "pubDate": "2026-12-28T22:24:14.000Z",
-      "description": "<blockquote> <p><em>Publicado originalmente en <a href=\"https://datalaria.com/es/posts/frederick-brooks-mythical-man-month-complejidad-esencial-sdd/?utm_source=devto&amp;utm_medium=syndication&amp;utm_campaign=frederick-brooks-mythical-man-month-complejidad-esencial-sdd&amp;utm_content=canonical_att",
+      "title": "The transcript said a price range was fine. Then I listened and heard \"rupees\" spelled out letter by letter. Always listen to your clips.\n\n@SarvamAI @SarvamForDevs #SarvamYearEndHackathon",
+      "link": "https://dev.to/srishti_pandey_18fdfe4cdf/the-transcript-said-a-price-range-was-fine-then-i-listened-and-heard-rupees-spelled-out-letter-e41",
+      "pubDate": "2026-12-29T07:04:45.000Z",
+      "description": "",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Your Smartphone Is a Swiss Army Knife. Are You Using It?",
-      "link": "https://dev.to/atec-systems/your-smartphone-is-a-swiss-army-knife-are-you-using-it-49hn",
-      "pubDate": "2026-12-28T22:24:12.000Z",
-      "description": "<h3> Your Smartphone Is a Swiss Army Knife. Are You Using It? </h3> <p>How a missing setting on my Android phone turned into a collection of 18 everyday tools.</p> <p>It all started with a rather simple problem.</p> <p>I wanted to use my Nokia as a desktop clock.</p> <p>The phone was connected to a ",
+      "title": "How to Merge, Split, and Redact Sensitive PDFs Entirely in the Browser (Zero Server Uploads)",
+      "link": "https://dev.to/jackships/how-to-merge-split-and-redact-sensitive-pdfs-entirely-in-the-browser-zero-server-uploads-o0k",
+      "pubDate": "2026-12-29T07:04:21.000Z",
+      "description": "<p>Most \"free online PDF tools\" share the same hidden trade-off: you drag a tax return, bank statement, or signed NDA into a browser tab, and the first thing the site does is <code>POST</code> that file to someone else's cloud bucket. Even if the footer promises \"auto-deleted in 1 hour,\" the file al",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Wie man erkennt, ob ein neuer Prompt den alten wirklich schlägt, mit Claude als Prüfer in osFoundry",
-      "link": "https://dev.to/bbt-de/wie-man-erkennt-ob-ein-neuer-prompt-den-alten-wirklich-schlagt-mit-claude-als-prufer-in-osfoundry-315m",
-      "pubDate": "2026-12-28T22:23:58.000Z",
-      "description": "<div class=\"table-wrapper-paragraph\"><table> <thead> <tr> <th>Fragengruppe (je 5)</th> <th>alter Prompt (v1)</th> <th>neuer Prompt (v2)</th> </tr> </thead> <tbody> <tr> <td>Rückgabe und Umtausch</td> <td>5 von 5</td> <td>4 von 5</td> </tr> <tr> <td>Versand und Gebühren</td> <td>3 von 5</td> <td>5 vo",
+      "title": "I started by testing emotion tags. Then one stray \"&lt;\" said \"less than\" aloud, and I went down a rabbit hole of ranges, decimals and units.\n\n@SarvamAI @SarvamForDevs #SarvamYearEndHackathon",
+      "link": "https://dev.to/srishti_pandey_18fdfe4cdf/i-started-by-testing-emotion-tags-then-one-stray-said-less-than-aloud-and-i-went-down-a-4jp7",
+      "pubDate": "2026-12-29T07:04:20.000Z",
+      "description": "",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Telegram bots: long polling vs webhooks, and keeping yours alive 24/7",
-      "link": "https://dev.to/bothosting/telegram-bots-long-polling-vs-webhooks-and-keeping-yours-alive-247-275f",
-      "pubDate": "2026-12-28T22:23:16.000Z",
-      "description": "<p>I run Bothosting, so I'll deploy there in this walkthrough - but the code below is plain Node with no dependencies, and runs anywhere.</p> <h2> The two ways Telegram reaches your bot </h2> <p><strong>Long polling:</strong> your bot repeatedly asks Telegram \"anything new?\" with <code>getUpdates</c",
+      "title": "8.5-Inch Tire on a Gotrax or Xiaomi: A Decision Tree Before You Order",
+      "link": "https://dev.to/rodasyrutasmx/85-inch-tire-on-a-gotrax-or-xiaomi-a-decision-tree-before-you-order-32dh",
+      "pubDate": "2026-12-29T07:03:59.000Z",
+      "description": "<h2> Start with the symptom, not the wheel </h2> <p>You're not shopping for a tire because you woke up curious about rubber compounds. Something happened. The front end feels squirmy, there's a slow leak, or the tread is down to the cords. Each of those points somewhere different, and the fix isn't ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Why `ssh host command` Can’t Find Your CLI (and How to Fix PATH)",
-      "link": "https://dev.to/bush_ccbf6c336963d71d742c/why-ssh-host-command-cant-find-your-cli-and-how-to-fix-path-3a0c",
-      "pubDate": "2026-12-28T22:23:11.000Z",
-      "description": "<p>A command can work perfectly in an interactive SSH session and still fail when a deployment runs <code>ssh app 'node --version'</code>. One common cause is that the command runs with a different <code>PATH</code> from the one you see after logging in.</p> <p>The important distinction is not wheth",
+      "title": "Exchange Online turns off SMTP basic auth from late January 2027",
+      "link": "https://dev.to/strongthium/exchange-online-turns-off-smtp-basic-auth-from-late-january-2027-3pm3",
+      "pubDate": "2026-12-29T07:03:55.000Z",
+      "description": "<p>If a printer, script or monitoring server still sends through Exchange Online with a username and password, having <code>SmtpClientAuthenticationDisabled</code> set to <code>$false</code> will not protect it. <a href=\"https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-auth",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "SSH Dropped Mid-Deploy? Resume the Remote Session with tmux",
-      "link": "https://dev.to/bush_ccbf6c336963d71d742c/ssh-dropped-mid-deploy-resume-the-remote-session-with-tmux-3fp8",
-      "pubDate": "2026-12-28T22:22:50.000Z",
-      "description": "<p>A network drop during an interactive deployment can leave you wondering whether the command stopped, is still running, or finished with an error. If the command was running in your SSH terminal, its fate depends on how it was started and how the remote shell handles the disconnect.</p> <p>For wor",
+      "title": "Not everything broke. I checked 108 announcement clips for skipped words or a lost \"नहीं\". The transcripts showed none.\n\n@SarvamAI @SarvamForDevs #SarvamYearEndHackathon",
+      "link": "https://dev.to/srishti_pandey_18fdfe4cdf/not-everything-broke-i-checked-108-announcement-clips-for-skipped-words-or-a-lost-nhiin-the-1g0n",
+      "pubDate": "2026-12-29T07:03:39.000Z",
+      "description": "",
       "source": "Dev.to Feed",
       "category": "Development"
-    },
-    {
-      "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-      "link": "https://news.ycombinator.com/item?id=51095001",
-      "pubDate": "2026-12-28T21:52:42.000Z",
-      "description": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network.After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running.So I",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Hollywood Might Be Doomed",
-      "link": "https://moritz.so/thoughts/hollywood-might-be-doomed/",
-      "pubDate": "2026-12-28T21:43:25.000Z",
-      "description": "Article URL: https://moritz.so/thoughts/hollywood-might-be-doomed/ Comments URL: https://news.ycombinator.com/item?id=51094853 Points: 7 # Comments: 6",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Caldera – Abstract Strategy Game",
-      "link": "https://github.com/TheImmortalPython/caldera-game",
-      "pubDate": "2026-12-28T21:13:19.000Z",
-      "description": "Article URL: https://github.com/TheImmortalPython/caldera-game Comments URL: https://news.ycombinator.com/item?id=51094404 Points: 9 # Comments: 1",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Fraude – Anthropic Wall of Shame",
-      "link": "https://edison-land.github.io/fraude/?lang=en",
-      "pubDate": "2026-12-28T20:39:57.000Z",
-      "description": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 36 # Comments: 0",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "link": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "pubDate": "2026-12-28T20:39:24.000Z",
-      "description": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 59 # Comments: 8",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Check if Claude's trojan ran on your device",
-      "link": "https://github.com/LayoutXML/Umber-Finch-check",
-      "pubDate": "2026-12-28T20:36:56.000Z",
-      "description": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 313 # Comments: 102",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Beyond the Git bottleneck: scaling Git on any server",
-      "link": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-      "pubDate": "2026-12-28T20:36:38.000Z",
-      "description": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 28 # Comments: 6",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Time to DeClaude",
-      "link": "https://de-claude.net/",
-      "pubDate": "2026-12-28T20:36:07.000Z",
-      "description": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 559 # Comments: 102",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-      "link": "https://yacht-simulator.up.railway.app",
-      "pubDate": "2026-12-28T20:35:37.000Z",
-      "description": "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 27 # Comments: 5",
-      "source": "Hacker News",
-      "category": "Tech News"
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "pubDate": "2026-12-28T20:16:25.000Z",
-      "description": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 364 # Comments: 164",
-      "source": "Hacker News",
-      "category": "Tech News"
     },
     {
       "title": "What’s !important Newsletter #24",
