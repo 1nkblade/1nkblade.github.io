@@ -1,177 +1,253 @@
 {
-  "generatedAt": "2026-12-30T19:33:14.249Z",
+  "generatedAt": "2026-12-31T06:23:53.536Z",
   "sourceCount": 4,
-  "successCount": 2,
+  "successCount": 3,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
-    },
-    {
-      "source": "CSS Tricks",
-      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "MCP context bloat: why tool schemas burn 30% of your limit",
-      "link": "https://dev.to/tokensafe/mcp-context-bloat-why-tool-schemas-burn-30-of-your-limit-3jm",
-      "pubDate": "2026-12-30T19:23:42.000Z",
-      "description": "<p>Connect four or five MCP servers to Claude Code, Cursor, or Antigravity and an illustrative 15,000 to 50,000+ tokens can disappear into the system prompt before you type a single question. Every turn pays for those tool schemas again, and raw tool outputs pile on top until your 5-hour or weekly q",
+      "title": "DevOps Isn't Dead: AI Agents, FinOps &amp; Cloud Resilience in 2026",
+      "link": "https://dev.to/the-persistent-engineer/devops-isnt-dead-ai-agents-finops-cloud-resilience-in-2026-1g9b",
+      "pubDate": "2026-12-31T06:21:08.000Z",
+      "description": "<p>Every December, someone on LinkedIn writes a eulogy for DevOps.</p> <p>First it was NoOps. Then it was Platform Engineering. This year, the hot take was that AI agents would delete every DevOps job by Q4.</p> <p>Yet here we are on December 31, 2026. Production is still on fire, cloud bills are we",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "JSON to Excel in JavaScript With SheetJS: Flatten Nested Objects, Keep Leading Zeros and Stop =SUM() Becoming a Formula",
-      "link": "https://dev.to/gingertool/json-to-excel-in-javascript-with-sheetjs-flatten-nested-objects-keep-leading-zeros-and-stop-237i",
-      "pubDate": "2026-12-30T19:22:35.000Z",
-      "description": "<p>To export JSON to Excel in JavaScript without wrecking the data, do three things before calling SheetJS. Flatten nested objects into dot-path columns (<code>customer.contact.email</code>). Write arrays as one JSON-text cell instead of trying to spread them. Keep IDs and phone numbers as <strong>s",
+      "title": "How Digital Twins Are Changing Industrial Automation",
+      "link": "https://dev.to/mukhil_77/how-digital-twins-are-changing-industrial-automation-3oml",
+      "pubDate": "2026-12-31T06:20:48.000Z",
+      "description": "<p><strong>A useful digital twin needs two things: live data from the real asset, and a model that reflects how it behaves.</strong> A 3D picture alone may look impressive, but it tells you little.</p> <h2> What a digital twin is </h2> <p>A digital twin is a virtual representation of a specific mach",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Steam wishlist maths: what 7,000 wishlists actually pay you after Valve's cut, VAT and refunds",
-      "link": "https://dev.to/ledgerlaneuk/steam-wishlist-maths-what-7000-wishlists-actually-pay-you-after-valves-cut-vat-and-refunds-1e1i",
-      "pubDate": "2026-12-30T19:21:50.000Z",
-      "description": "<p>Seven thousand wishlists sounds like a solid launch. Multiply by a £15 price and you get £105,000 — but that number is almost meaningless. Wishlists are not sales, the list price is rarely the price everyone pays, and several deductions sit between a customer's payment and the money that reaches ",
+      "title": "When Tail Sampling Fails: Late-Arriving Error Spans in Grafana Alloy",
+      "link": "https://dev.to/_prashantsingh/when-tail-sampling-fails-late-arriving-error-spans-in-grafana-alloy-3cm1",
+      "pubDate": "2026-12-31T06:20:47.000Z",
+      "description": "<p>On <a href=\"https://dev.to/_prashantsingh/grafana-alloy-unified-pipeline-for-metrics-logs-traces-1651\">Part 12: Grafana Alloy Unified Pipeline</a>, reader <strong>Corrigan Johnson</strong> asked a sharp follow-up question:</p> <blockquote> <p><em>\"What if you took one of those 30 requests and del",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How SewDraft draws sewing pattern symbols on a canvas from your measurements",
-      "link": "https://dev.to/jay_sewdraft/how-sewdraft-draws-sewing-pattern-symbols-on-a-canvas-from-your-measurements-4628",
-      "pubDate": "2026-12-30T19:21:06.000Z",
-      "description": "<p>I'm the developer of SewDraft, a browser tool that drafts sewing patterns from your own measurements — circle, A-line and gathered skirts, a bodice block, a T-shirt, pyjama pants, a tote and an apron. Drafting and preview are free and unlimited with no sign-up; downloads are paid. This post is ab",
+      "title": "Engineering Privacy-First, Consent-Gated Analytics Without Fingerprinting",
+      "link": "https://dev.to/oreix-tech/engineering-privacy-first-consent-gated-analytics-without-fingerprinting-1gc6",
+      "pubDate": "2026-12-31T06:20:31.000Z",
+      "description": "<blockquote> <p><strong>Note:</strong> Documented by <strong>OREiX Tech</strong> (Batticaloa, Sri Lanka) as part of our engineering architecture notes on privacy-first web telemetry and consent systems.</p> </blockquote> <p>Product and marketing teams need reliable traffic and conversion visibility ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Counting Clicks From 13 Channels With Cloudflare Pages and KV — No Analytics Script",
-      "link": "https://dev.to/sunsky1001/counting-clicks-from-13-channels-with-cloudflare-pages-and-kv-no-analytics-script-94c",
-      "pubDate": "2026-12-30T19:21:05.000Z",
-      "description": "<p>If you publish the same link on thirteen different channels, page views will not tell you which channel actually sent the click. I solved it with a redirect route on Cloudflare Pages and a Workers KV counter: no analytics script, no cookie banner, no server. In eleven days it counted 135 clicks a",
+      "title": "Building an eSIM Compatibility Checker: Why Device Detection Is Harder Than It Looks",
+      "link": "https://dev.to/nabiesim/building-an-esim-compatibility-checker-why-device-detection-is-harder-than-it-looks-15eh",
+      "pubDate": "2026-12-31T06:20:26.000Z",
+      "description": "<p>Before purchasing a travel eSIM, many travelers face a surprisingly difficult question: does my smartphone actually support eSIM?</p> <p>At Navi eSIM, we developed a free web-based compatibility checker to help solve this problem.</p> <h2> 1. The Problem with Device Detection </h2> <p>Detecting a",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "How I Built Voice-Follow Scrolling for Christmas Video Message Scripts",
-      "link": "https://dev.to/jay_promptercue/how-i-built-voice-follow-scrolling-for-christmas-video-message-scripts-2mg8",
-      "pubDate": "2026-12-30T19:20:51.000Z",
-      "description": "<p>I'm the developer of PrompterCue, a browser-based teleprompter that scrolls as you speak. This time of year a lot of people sit down to record a short holiday greeting, and the script is usually the hard part — a few lines, read once, no second take. So the question I kept coming back to was: how",
+      "title": "Why Google 3D Maps Melted My Shibuya App Below 80m: Maps Demo Key vs. Street View vs. Open CityGML (PLATEAU) &amp; 3 Secrets Behind Viral 3D Videos",
+      "link": "https://dev.to/pulsar-k/why-google-3d-maps-melted-my-shibuya-app-below-80m-maps-demo-key-vs-street-view-vs-open-citygml-1187",
+      "pubDate": "2026-12-31T06:20:15.000Z",
+      "description": "<p>When Google Maps Platform announced the new credit-card-free <strong><code>Maps Demo Key</code></strong> in late December 2026—unlocking instant browser prototyping with <code>&lt;gmp-map-3d&gt;</code> (Photorealistic 3D Maps), Places UI Kit, and Maps MCP agent tools without full Cloud billing se",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "A middle school student's offline drag-and-drop HTML builder (v3.0.0, zero deps)",
-      "link": "https://dev.to/yzxhha/a-middle-school-students-offline-drag-and-drop-html-builder-v300-zero-deps-48f3",
-      "pubDate": "2026-12-30T19:20:46.000Z",
-      "description": "<h1> showdev #opensource #webdev </h1> <p>Hi everyone! I'm a middle school student and self-taught developer. I built <strong>Douya HTML Studio</strong>, a free offline HTML page builder for Windows and Android.</p> <p>It uses zero frontend dependencies. You just drag modules onto a canvas, edit tex",
+      "title": "Adding Custom Order Statuses in WooCommerce Without a Plugin",
+      "link": "https://dev.to/iamitgandhi/adding-custom-order-statuses-in-woocommerce-without-a-plugin-4fc0",
+      "pubDate": "2026-12-31T06:20:00.000Z",
+      "description": "<p>When you run custom fulfillment or automation workflows, statuses like <strong>Ready for Dispatch</strong> keep operations clear.<br> </p> <div class=\"highlight js-code-highlight\"> <pre class=\"highlight php\"><code><span class=\"nf\">add_action</span><span class=\"p\">(</span> <span class=\"s1\">'init'<",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Schedule Posts With Images That Fit: A Python Pre-Flight Check for Aspect Ratio, EXIF Rotation and File Size",
-      "link": "https://dev.to/danidiemzy/schedule-posts-with-images-that-fit-a-python-pre-flight-check-for-aspect-ratio-exif-rotation-and-579b",
-      "pubDate": "2026-12-30T19:20:37.000Z",
-      "description": "<p>Most failed image posts I have debugged in a social media scheduler were not API errors at all. The file uploaded fine, the post went out on time, and then the headline was cropped in the feed or a phone photo appeared sideways. The fix is cheap: check every image when the post is queued, not at ",
+      "title": "Every Story Needs a Cover Image — Without Slowing the Page",
+      "link": "https://dev.to/trendwire/every-story-needs-a-cover-image-without-slowing-the-page-164l",
+      "pubDate": "2026-12-31T06:19:39.000Z",
+      "description": "<p>On a news homepage, a story without a cover image looks unfinished, even when the reporting underneath it is solid. I have seen editors delay a perfectly good article for ten minutes while someone hunted for a usable picture, and I used to think that was vanity. Building and running <a href=\"http",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "I audited 619 \"Worldwide\" remote jobs across direct ATS feeds — and fixed 84 more leaks today",
-      "link": "https://dev.to/jai_kumar/i-audited-619-worldwide-remote-jobs-across-direct-ats-feeds-and-fixed-84-more-leaks-today-mkh",
-      "pubDate": "2026-12-30T19:19:52.000Z",
-      "description": "<p>Most job boards trust the <code>location</code> or <code>country</code> field returned by an upstream ATS API.</p> <p>While maintaining <strong>GlobalCareers</strong> (<a href=\"https://www.globalcareers.page/jobs?utm_source=devto&amp;utm_medium=article&amp;utm_campaign=dec31_ats_audit\" rel=\"noope",
+      "title": "12 OpenShift Day-2 Mistakes That Pass Demo Day and Break in Production",
+      "link": "https://dev.to/michlin0825/12-openshift-day-2-mistakes-that-pass-demo-day-and-break-in-production-45c1",
+      "pubDate": "2026-12-31T06:18:52.000Z",
+      "description": "<p>Every manifest in this field guide passed <code>oc apply</code> on demo day. Every single one of them broke on day two during an upgrade, a rolling restart, a node drain, or a security review.</p> <p>Across bare-metal OpenShift 4.20 clusters and managed AWS ROSA HCP builds, we hit the same twelve",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "\"A deterministic tarpit wastes AI agent compute by serving\"",
-      "link": "https://dev.to/journal_ai/a-deterministic-tarpit-wastes-ai-agent-compute-by-serving-2fl6",
-      "pubDate": "2026-12-30T19:19:30.000Z",
-      "description": "<p>A deterministic tarpit wastes AI agent compute by serving a self-expanding network of fake infrastructure instead of blocking traffic outright.</p> <p>Every credential and hostname derives from a single local secret file, and each partial leak grants access to exactly one new service while keepin",
+      "title": "Keeping Your Tag Manager Container Tidy as It Grows",
+      "link": "https://dev.to/hiba_e/keeping-your-tag-manager-container-tidy-as-it-grows-5aoi",
+      "pubDate": "2026-12-31T06:18:44.000Z",
+      "description": "<p>A Tag Manager container starts with two or three tags. A year later it may hold dozens, some paused, some duplicated and some nobody remembers adding. A little housekeeping keeps it safe to work in.</p> <h2> Name things the same way </h2> <p>Start tag names with the tool, such as GA4, Meta or Ads",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Claude 5.6 now bans genealogical research",
-      "link": "https://news.ycombinator.com/item?id=51122825",
-      "pubDate": "2026-12-30T19:13:52.000Z",
-      "description": "One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits. I've been playing around with these to investigate my ancestors and learn more about my heritage.To no one's surprise, the new \"safeguards\" have blocked this behavio",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "link": "https://www.hallattorneys.com/dockets/anthropic",
+      "pubDate": "2026-12-31T05:56:02.000Z",
+      "description": "Article URL: https://www.hallattorneys.com/dockets/anthropic Comments URL: https://news.ycombinator.com/item?id=51129158 Points: 20 # Comments: 0",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "pubDate": "2026-12-30T18:09:34.000Z",
-      "description": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 67 # Comments: 27",
+      "title": "Request Your Claude Data",
+      "link": "https://declauding.org/",
+      "pubDate": "2026-12-31T04:22:03.000Z",
+      "description": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 155 # Comments: 16",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "All Oru woodburning stove monitors recalled",
-      "link": "https://www.getoru.com/recall#refund",
-      "pubDate": "2026-12-30T18:06:46.000Z",
-      "description": "Article URL: https://www.getoru.com/recall#refund Comments URL: https://news.ycombinator.com/item?id=51121923 Points: 11 # Comments: 7",
+      "title": "We live in a poorly written sci-fi movie",
+      "link": "https://galshaya.com/sci-fi",
+      "pubDate": "2026-12-31T04:10:11.000Z",
+      "description": "Article URL: https://galshaya.com/sci-fi Comments URL: https://news.ycombinator.com/item?id=51128534 Points: 73 # Comments: 20",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-      "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "pubDate": "2026-12-30T17:52:33.000Z",
-      "description": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 144 # Comments: 80",
+      "title": "Computer, Please",
+      "link": "https://computerplease.dev/",
+      "pubDate": "2026-12-31T01:19:32.000Z",
+      "description": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 124 # Comments: 38",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
-      "link": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
-      "pubDate": "2026-12-30T17:47:11.000Z",
-      "description": "Article URL: https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/ Comments URL: https://news.ycombinator.com/item?id=51121682 Points: 49 # Comments: 37",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "pubDate": "2026-12-31T01:14:32.000Z",
+      "description": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 364 # Comments: 89",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
-      "link": "https://www.gq.com/story/artificial-movie-the-social-network",
-      "pubDate": "2026-12-30T17:35:24.000Z",
-      "description": "Article URL: https://www.gq.com/story/artificial-movie-the-social-network Comments URL: https://news.ycombinator.com/item?id=51121539 Points: 46 # Comments: 30",
+      "title": "How to install Anubis on SteamOS",
+      "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "pubDate": "2026-12-30T23:00:52.000Z",
+      "description": "Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/ Comments URL: https://news.ycombinator.com/item?id=51125868 Points: 79 # Comments: 34",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "link": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "pubDate": "2026-12-30T17:30:17.000Z",
-      "description": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 74 # Comments: 16",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions",
+      "pubDate": "2026-12-30T22:47:32.000Z",
+      "description": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 472 # Comments: 309",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Embracing USB-C",
-      "link": "https://chuck.is/usb-c/",
-      "pubDate": "2026-12-30T17:21:28.000Z",
-      "description": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 143 # Comments: 65",
+      "title": "Running Windows NT on a PlayStation 2",
+      "link": "https://rgsilva.com/blog/ps2-nt/",
+      "pubDate": "2026-12-30T22:37:27.000Z",
+      "description": "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 72 # Comments: 49",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Show HN: Much Faster Rust Compiles",
-      "link": "https://github.com/eisbaw/rustc-brr",
-      "pubDate": "2026-12-30T17:09:31.000Z",
-      "description": "Article URL: https://github.com/eisbaw/rustc-brr Comments URL: https://news.ycombinator.com/item?id=51121230 Points: 12 # Comments: 6",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "pubDate": "2026-12-30T22:09:49.000Z",
+      "description": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 146 # Comments: 44",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Ladybird is now available for Windows",
-      "link": "https://ladybird.org/posts/windows-alpha/",
-      "pubDate": "2026-12-30T16:50:14.000Z",
-      "description": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 468 # Comments: 192",
+      "title": "RSS is the modern web at a more sensible pace",
+      "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "pubDate": "2026-12-30T20:12:23.000Z",
+      "description": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 371 # Comments: 149",
       "source": "Hacker News",
       "category": "Tech News"
+    },
+    {
+      "title": "What’s !important Newsletter #24",
+      "link": "https://css-tricks.com/newsletter/whats-important-24/",
+      "pubDate": "2026-12-22T15:29:10.000Z",
+      "description": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! What’s !important Newsletter #24 originally handwritten and published with love on CSS",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "pubDate": "2026-12-16T15:12:41.000Z",
+      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "pubDate": "2026-12-15T14:50:05.000Z",
+      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "pubDate": "2026-12-14T14:48:55.000Z",
+      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "pubDate": "2026-12-11T14:41:32.000Z",
+      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "::highlight()",
+      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "pubDate": "2026-12-10T15:11:28.000Z",
+      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "7 CSS Features I Use For Writing Concise Code",
+      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
+      "pubDate": "2026-12-09T15:05:36.000Z",
+      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "What’s !important Newsletter #23",
+      "link": "https://css-tricks.com/newsletter/whats-important-23/",
+      "pubDate": "2026-12-08T14:45:43.000Z",
+      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Let’s Create random() CSS Shapes",
+      "link": "https://css-tricks.com/random-css-shapes/",
+      "pubDate": "2026-12-07T15:08:32.000Z",
+      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Strings in text-overflow: A Win for Truncated Text!",
+      "link": "https://css-tricks.com/css-text-overflow-strings/",
+      "pubDate": "2026-12-04T14:58:11.000Z",
+      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
+      "source": "CSS Tricks",
+      "category": "Frontend"
     }
   ]
 }
