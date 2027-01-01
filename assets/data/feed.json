@@ -1,253 +1,177 @@
 {
-  "generatedAt": "2026-12-31T19:51:45.316Z",
+  "generatedAt": "2027-01-01T06:56:50.838Z",
   "sourceCount": 4,
-  "successCount": 3,
+  "successCount": 2,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
+    },
+    {
+      "source": "CSS Tricks",
+      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "How to Simulate a Planet Crossing Its Star in JavaScript",
-      "link": "https://dev.to/logicencoder/how-to-simulate-a-planet-crossing-its-star-in-javascript-154c",
-      "pubDate": "2026-12-31T19:49:14.000Z",
-      "description": "<p>Almost three quarters of the planets we know around other stars were found the same way: the star got a little darker for a few hours, and then it did it again. You can calculate that dip yourself in under 40 lines of JavaScript, and it comes out surprisingly close to what telescopes measured.</p",
+      "title": "You Added One Cache Server and 80% of Your Keys Moved. Here Is the Fix",
+      "link": "https://dev.to/aj0070/you-added-one-cache-server-and-80-of-your-keys-moved-here-is-the-fix-1bm4",
+      "pubDate": "2027-01-01T06:53:56.000Z",
+      "description": "<p>Here is a deploy that looks completely safe. Your thumbnail cache runs on four servers, memory is getting tight, so you add a fifth. Nothing crashes. Every image is still sitting in RAM somewhere. And yet the hit rate collapses, misses pour through to the storage tier, and the origin starts falli",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "im glad ai hasnt taken my job",
-      "link": "https://dev.to/kaleman15/im-glad-ai-hasnt-taken-my-job-1g2k",
-      "pubDate": "2026-12-31T19:48:49.000Z",
-      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/new-year-2026-12-30\">DEV New Year Challenge: Build Your 2026 Archive</a></em></p> <p>Considering how much time I spent in 2026 trying to get AI to do my job for me, I should probably mention that I really like my job.</p> <p>I ha",
+      "title": "I stopped fighting the camera and started sitting properly",
+      "link": "https://dev.to/markjeff/i-stopped-fighting-the-camera-and-started-sitting-properly-1al8",
+      "pubDate": "2027-01-01T06:53:32.000Z",
+      "description": "<p>Disclosure: I built Hello Hand, so this is a maker note, not a review.</p> <p>For a while I blamed the webcam for everything. Tracking felt jumpy, my palm drifted out of frame, jumps fired late. Then I looked at how I was actually sitting: slouched sideways, hand half in shadow, elbow floating in",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Request History and the Rate Limit: How Many Attempts Should Be Allowed?",
-      "link": "https://dev.to/noor4tech/request-history-and-the-rate-limit-how-many-attempts-should-be-allowed-cai",
-      "pubDate": "2026-12-31T19:48:41.000Z",
-      "description": "<p>AI disclosure: This article was prepared with AI assistance.</p> <p><em>By Ibrahim Moustafa, Noor4Tech.</em></p> <p>The summary in three lines: the request history says what a single request cannot: which route is called too often, and which door is knocked on without pause. Session twenty-six is",
+      "title": "CRA vs NIS2 for mobile apps: which one applies to you, and how they interact",
+      "link": "https://dev.to/shipmark/cra-vs-nis2-for-mobile-apps-which-one-applies-to-you-and-how-they-interact-3lbm",
+      "pubDate": "2027-01-01T06:52:46.000Z",
+      "description": "<p><strong>The CRA regulates your app as a product. NIS2 regulates certain companies as organisations. Most app publishers are under the CRA; only some are also under NIS2.</strong></p> <ul> <li> If you publish an app under your own name, you are its manufacturer under the CRA (Article 3(13)). That ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Adding M-Pesa STK Push to a website: the parts that break in production",
-      "link": "https://dev.to/qaribuhub/adding-m-pesa-stk-push-to-a-website-the-parts-that-break-in-production-1lpn",
-      "pubDate": "2026-12-31T19:48:36.000Z",
-      "description": "<p>The M-Pesa STK Push demo works the first time in the sandbox for almost everyone. You request a token, send the push, your phone shows the PIN prompt, and the callback arrives. Then you go live, and the support messages start: \"I paid but the order still says pending\", \"I was charged twice\", \"the",
+      "title": "Website Cache Kya Hai? Cache On Karne Se Site Fast Kyun Hoti Hai? 5 Check Hindi Me",
+      "link": "https://dev.to/hindidevguide/website-cache-kya-hai-cache-on-karne-se-site-fast-kyun-hoti-hai-5-check-hindi-me-1921",
+      "pubDate": "2027-01-01T06:52:35.000Z",
+      "description": "<p>Maan lo aapki website har visitor ke liye wahi page baar-baar naye sire se banati hai, isliye slow khulti hai. Cache on karte hi wahi page taiyaar copy se turant mil jata hai — bina mehenga plan liye speed badh sakti hai.</p> <p>Maan lo Rohit ne apni dukaan ki website banayi, roz 50-100 visitor a",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Undo and Redo in a Canvas Drawing App: History Stacks, Memory, and the Snapshot Trap",
-      "link": "https://dev.to/jafar_hussain_f0f2717a369/undo-and-redo-in-a-canvas-drawing-app-history-stacks-memory-and-the-snapshot-trap-3hbc",
-      "pubDate": "2026-12-31T19:48:18.000Z",
-      "description": "<p>Every canvas drawing tool eventually needs undo. It sounds like a small feature. It is not. Undo is where a drawing app stops being a demo and starts being a product, because users draw, make a mistake, and expect one keystroke to fix it. There are three common ways to implement it, and two of th",
+      "title": "I tested OpenSpec, Plan mode and direct coding. All three raffle apps forgot the winner.",
+      "link": "https://dev.to/ulanxx/i-tested-openspec-plan-mode-and-direct-coding-all-three-raffle-apps-forgot-the-winner-46da",
+      "pubDate": "2027-01-01T06:52:31.000Z",
+      "description": "<p>Four names went into a raffle. Lin Xing won third prize. I refreshed the page and saw <strong>24 eligible people</strong>. His prize was gone.</p> <p>Here’s the 4:37 screen recording in Mandarin, with English captions on X. The side-by-side refresh starts at 2:11.</p> <p><iframe class=\"tweet-embe",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Google Play closed test link not working? Run these checks",
-      "link": "https://dev.to/almasumdev/google-play-closed-test-link-not-working-run-these-checks-2nke",
-      "pubDate": "2026-12-31T19:47:34.000Z",
-      "description": "<p>You send the closed test link to your testers. One says the app is not available. Another sees no install button. Meanwhile, Play Console shows 0 testers.</p> <p>Before you change anything in your build, check three things. Is the tester signed in with the Google account on your list? Is your rel",
+      "title": "My 2026 as a metro map: 162 commits, 15 lines and a 68-day closure",
+      "link": "https://dev.to/eztakesin1/my-2026-as-a-metro-map-162-commits-15-lines-and-a-68-day-closure-27p",
+      "pubDate": "2027-01-01T06:51:52.000Z",
+      "description": "<p><em>This is a submission for the <a href=\"https://dev.to/challenges/new-year-2026-12-30\">DEV New Year Challenge: Build Your 2026 Archive</a></em></p> <h2> What I Built </h2> <p>I drew my 2026 the way a transit authority would draw it.</p> <p><strong>yearline</strong> reads the commit history of m",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Your client's invoices hit spam because SPF broke at 12/10 lookups",
-      "link": "https://dev.to/andrebuzz61/your-clients-invoices-hit-spam-because-spf-broke-at-1210-lookups-gmc",
-      "pubDate": "2026-12-31T19:46:58.000Z",
-      "description": "<p>Most agencies find out a client's DNS is broken when the client calls asking why quotes stopped landing in inboxes.</p> <p>I built three tiny, read-only tools (free tiers on all 3) to catch that automatically:</p> <ul> <li> <strong>Domain Security &amp; Email Posture:</strong> 0 to 100 score, rec",
+      "title": "Free AI APIs Worth Trying for Side Projects in 2027 (and Their Real Limits)",
+      "link": "https://dev.to/xin_liu/free-ai-apis-worth-trying-for-side-projects-in-2027-and-their-real-limits-3gb0",
+      "pubDate": "2027-01-01T06:51:17.000Z",
+      "description": "<p>Building side projects gets expensive fast if you wire up paid LLM endpoints on day one. Fortunately, the ecosystem offers plenty of zero-dollar entry points. But \"free\" in developer tooling always comes with fine print. Let's break down how to evaluate free AI API tiers without getting burned by",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Multi-Model API Triage for Small Media Teams: 3-Queue Vendor Lock-In Avoidance",
-      "link": "https://dev.to/frosty45/multi-model-api-triage-for-small-media-teams-3-queue-vendor-lock-in-avoidance-5cd1",
-      "pubDate": "2026-12-31T19:46:09.000Z",
-      "description": "<p>Route model work through a small, observable scheduler and record cost by tenant before choosing a multi-model API. For a media support desk, the useful question is not which model wins a demo. It is which queue can be retried, drained, and explained when one tenant suddenly sends ten times its n",
+      "title": "Code Review Is Where Teams Tell the Truth",
+      "link": "https://dev.to/mierzhatierken/code-review-is-where-teams-tell-the-truth-140o",
+      "pubDate": "2027-01-01T06:49:39.000Z",
+      "description": "<p>Every team has two sets of engineering values: the ones in the onboarding document, and the ones enforced in code review. The second set is the real one. A team can declare that it values readability, but if reviewers wave through clever, opaque code whenever a deadline is near, then the team val",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "7 things to check in your APK/AAB before uploading it to Google Play",
-      "link": "https://dev.to/bulbul/7-things-to-check-in-your-apkaab-before-uploading-it-to-google-play-aag",
-      "pubDate": "2026-12-31T19:45:38.000Z",
-      "description": "<p>Small mistakes in a release build are easy to miss. Here's a short checklist to go through before you upload.</p> <ol> <li> <strong>Version code:</strong> Is it higher than the last release?</li> <li> <strong>Signing:</strong> Did you use the right key?</li> <li> <strong>Target SDK:</strong> Does",
+      "title": "Why Email-to-Sheet Parsers Break on a 14-Minute Quantity Correction and a Missing Dock",
+      "link": "https://dev.to/goalfyapp/why-email-to-sheet-parsers-break-on-a-14-minute-quantity-correction-and-a-missing-dock-1dl4",
+      "pubDate": "2027-01-01T06:49:28.000Z",
+      "description": "<p>Most email-to-Google-Sheets-and-Telegram pipelines pass initial testing because every sample message has every field in one clean email. On a real warehouse shift, two routine messages break append-only setups right away: a reply changing a carton count 14 minutes later, and a second order arrivi",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Extract Embedded Images from a PDF Document for Customer Workflow Verification (Node.js Method)",
-      "link": "https://dev.to/thalynrift3485/extract-embedded-images-from-a-pdf-document-for-customer-workflow-verification-nodejs-method-3gel",
-      "pubDate": "2026-12-31T19:45:33.000Z",
-      "description": "<p>Short answer: extract the embedded image streams, redact at the PDF object level, then reopen the produced file and prove that both the expected assets and the redaction markers are present. Rendering every page to PNG is slower and can leave the original personal data embedded in the file. For a",
+      "title": "Why a balance column is not enough",
+      "link": "https://dev.to/oluwateezzy/why-a-balance-column-is-not-enough-2bo8",
+      "pubDate": "2027-01-01T06:48:49.000Z",
+      "description": "<h2> Introduction </h2> <p>A marketplace database says Bob's balance is 500,000. Bob says he was never paid. The number is right there in the table, and it can't settle the argument.</p> <p>It can't say when it changed, why it changed or where the money came from. It can't say whether a fee was take",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-      "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-      "pubDate": "2026-12-31T19:00:34.000Z",
-      "description": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 192 # Comments: 104",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "link": "https://henrygetz.github.io/PhotoBomb3D/",
+      "pubDate": "2027-01-01T06:00:27.000Z",
+      "description": "Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.Try me here: https://henrygetz.github.io/PhotoBomb3D/I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mi",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "River-1-Base (2.66T-parameter open-weight model)",
-      "link": "https://river.ai/river-1-base",
-      "pubDate": "2026-12-31T18:35:42.000Z",
-      "description": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 47 # Comments: 5",
+      "title": "The Joy of Kintsugi",
+      "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "pubDate": "2027-01-01T04:28:53.000Z",
+      "description": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 36 # Comments: 5",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
-      "link": "https://packages.ubuntu.com/",
-      "pubDate": "2026-12-31T18:04:40.000Z",
-      "description": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 64 # Comments: 24",
+      "title": "The Rest Is Noise",
+      "link": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "pubDate": "2027-01-01T01:23:40.000Z",
+      "description": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 21 # Comments: 3",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
-      "link": "https://awfulaitools.com/blog",
-      "pubDate": "2026-12-31T17:22:05.000Z",
-      "description": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 338 # Comments: 145",
+      "title": "Keeping SSH keys off my laptop",
+      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "pubDate": "2027-01-01T01:13:03.000Z",
+      "description": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 62 # Comments: 16",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "link": "https://nimony.org/version_6_0_0.html",
-      "pubDate": "2026-12-31T16:39:45.000Z",
-      "description": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 88 # Comments: 22",
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "pubDate": "2027-01-01T00:33:49.000Z",
+      "description": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 85 # Comments: 31",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
-      "pubDate": "2026-12-31T16:22:24.000Z",
-      "description": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers Comments URL: https://ne",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "pubDate": "2026-12-31T22:33:02.000Z",
+      "description": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / ",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "pubDate": "2026-12-31T15:09:24.000Z",
-      "description": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 205 # Comments: 201",
+      "title": "Open Problems in History",
+      "link": "https://historyproblems.com/about",
+      "pubDate": "2026-12-31T22:28:34.000Z",
+      "description": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 147 # Comments: 44",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "pubDate": "2026-12-31T15:01:25.000Z",
-      "description": "https://github.com/openai/codex/issues/71902https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1034 # Comments: 373",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "pubDate": "2026-12-31T22:05:10.000Z",
+      "description": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 177 # Comments: 126",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Niri 26.12 Released",
-      "link": "https://lwn.net/Articles/1117144/",
-      "pubDate": "2026-12-31T14:58:42.000Z",
-      "description": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 126 # Comments: 67",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "pubDate": "2026-12-31T22:05:00.000Z",
+      "description": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL: https://news.ycombinator.com/item?id=51139410 Points: 46 # Comments: 11",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Home Assistant, beyond the light switch",
-      "link": "https://dr-knz.net/ha/",
-      "pubDate": "2026-12-31T14:51:14.000Z",
-      "description": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 101 # Comments: 57",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "pubDate": "2026-12-31T22:05:00.000Z",
+      "description": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, wi",
       "source": "Hacker News",
       "category": "Tech News"
-    },
-    {
-      "title": "What’s !important Newsletter #24",
-      "link": "https://css-tricks.com/newsletter/whats-important-24/",
-      "pubDate": "2026-12-22T15:29:10.000Z",
-      "description": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! What’s !important Newsletter #24 originally handwritten and published with love on CSS",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "pubDate": "2026-12-16T15:12:41.000Z",
-      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "frame-sizing",
-      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "pubDate": "2026-12-15T14:50:05.000Z",
-      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Clarifying random() Cache",
-      "link": "https://css-tricks.com/css-random-cache/",
-      "pubDate": "2026-12-14T14:48:55.000Z",
-      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
-      "link": "https://css-tricks.com/styling-audio-video-css/",
-      "pubDate": "2026-12-11T14:41:32.000Z",
-      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "::highlight()",
-      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
-      "pubDate": "2026-12-10T15:11:28.000Z",
-      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "7 CSS Features I Use For Writing Concise Code",
-      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
-      "pubDate": "2026-12-09T15:05:36.000Z",
-      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "What’s !important Newsletter #23",
-      "link": "https://css-tricks.com/newsletter/whats-important-23/",
-      "pubDate": "2026-12-08T14:45:43.000Z",
-      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Let’s Create random() CSS Shapes",
-      "link": "https://css-tricks.com/random-css-shapes/",
-      "pubDate": "2026-12-07T15:08:32.000Z",
-      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-      "source": "CSS Tricks",
-      "category": "Frontend"
-    },
-    {
-      "title": "Strings in text-overflow: A Win for Truncated Text!",
-      "link": "https://css-tricks.com/css-text-overflow-strings/",
-      "pubDate": "2026-12-04T14:58:11.000Z",
-      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
-      "source": "CSS Tricks",
-      "category": "Frontend"
     }
   ]
 }
