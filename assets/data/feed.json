@@ -1,177 +1,253 @@
 {
-  "generatedAt": "2027-01-01T19:53:19.380Z",
+  "generatedAt": "2027-01-02T06:19:23.910Z",
   "sourceCount": 4,
-  "successCount": 2,
+  "successCount": 3,
   "errors": [
     {
       "source": "Hack The Box Security Blog",
       "error": "HTTP 404 Not Found"
-    },
-    {
-      "source": "CSS Tricks",
-      "error": "HTTP 415 Unsupported Media Type"
     }
   ],
   "items": [
     {
-      "title": "How to send FluentCart orders to FacturaScripts without retyping them",
-      "link": "https://dev.to/elguitarraverde/how-to-send-fluentcart-orders-to-facturascripts-without-retyping-them-41ii",
-      "pubDate": "2027-01-01T19:51:49.000Z",
-      "description": "<p>If you sell with <strong>FluentCart</strong> on WordPress and do your invoicing in <strong>FacturaScripts</strong>, you probably know the routine: open each store order, find or create the customer in the ERP, copy the lines, check the VAT, add the shipping costs and, with some luck, not get a si",
+      "title": "Animated icons that respect prefers-reduced-motion: Lottie + animated SVG patterns",
+      "link": "https://dev.to/fazal_urrehmanshah_6ae9/animated-icons-that-respect-prefers-reduced-motion-lottie-animated-svg-patterns-51pd",
+      "pubDate": "2027-01-02T06:10:11.000Z",
+      "description": "<p>Disclosure: I build IconKing, mentioned below. Written with AI assistance and reviewed by me.</p> <p>Animated icons are nice until they are not. Some people set <code>prefers-reduced-motion</code> because motion makes them dizzy, distracted, or unwell. Respecting that setting is not removing the ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Cómo pasar los pedidos de FluentCart a FacturaScripts sin teclearlos",
-      "link": "https://dev.to/elguitarraverde/como-pasar-los-pedidos-de-fluentcart-a-facturascripts-sin-teclearlos-2822",
-      "pubDate": "2027-01-01T19:51:48.000Z",
-      "description": "<p>Si vendes con <strong>FluentCart</strong> en WordPress y llevas la facturación en <strong>FacturaScripts</strong>, seguramente conoces la rutina: abrir cada pedido de la tienda, buscar o crear el cliente en el ERP, copiar las líneas, revisar el IVA, añadir los gastos de envío y, si hay suerte, no",
+      "title": "Replacing 600 MB LibreOffice Headless with a Pure-Rust &amp; WebAssembly Office Engine (oxpage v0.9.1)",
+      "link": "https://dev.to/neatfold/replacing-600-mb-libreoffice-headless-with-a-pure-rust-webassembly-office-engine-oxpage-v091-2oif",
+      "pubDate": "2027-01-02T06:10:06.000Z",
+      "description": "<p>If you have ever built document preview or Office-to-PDF conversion into a SaaS app, you have probably run into the same three trade-offs:</p> <ol> <li> <strong>LibreOffice Headless</strong>: ~600 MB container footprint, 800–2,500 ms cold <code>soffice</code> startup latency, and profile lock con",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "5 Common JSON Syntax Errors (and How to Debug Them Fast)",
-      "link": "https://dev.to/formatterhq/5-common-json-syntax-errors-and-how-to-debug-them-fast-2koe",
-      "pubDate": "2027-01-01T19:51:41.000Z",
-      "description": "<p>Debugging a broken API response usually comes down to one tiny syntax mistake buried on line 412. <code>JSON.parse()</code> gives you a character offset, which isn't always helpful when a payload is minified onto a single line.</p> <p>Here are the 5 most common JSON errors and how to spot them qu",
+      "title": "CRM Roles and Permissions: How to Secure Sales Data and Control User Access",
+      "link": "https://dev.to/mubashira_mubi/crm-roles-and-permissions-how-to-secure-sales-data-and-control-user-access-jpj",
+      "pubDate": "2027-01-02T06:10:05.000Z",
+      "description": "<p>Role-based access control decides who can see, create, change and export CRM data. Learn how roles, record-level and field-level permissions work in Horilla CRM</p> <p>A CRM holds contact details, deal values and conversation history. Not everyone needs all of it. A new sales rep should see their",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Sampling Can Only Rule Out: Designing an Exact-Duplicate Scanner Around Full SHA-256",
-      "link": "https://dev.to/designoasisco/sampling-can-only-rule-out-designing-an-exact-duplicate-scanner-around-full-sha-256-21m1",
-      "pubDate": "2027-01-01T19:51:24.000Z",
-      "description": "<p>Exact-duplicate detection sounds trivial until you price it. Hashing every byte of every file in a large media folder is correct but slow, and most files are not duplicates at all. The design we use in the <a href=\"https://umd.designoasisco.com/tools/duplicate-file-finder\" rel=\"noopener noreferre",
+      "title": "7 Free GitHub Tools That Replace Paid AI Apps in 2027 (And What They Really Cost You)",
+      "link": "https://dev.to/rkmoniofficial/7-free-github-tools-that-replace-paid-ai-apps-in-2027-and-what-they-really-cost-you-61f",
+      "pubDate": "2027-01-02T06:09:39.000Z",
+      "description": "<p>Every month, a new paid AI app launches with a beautiful demo and a subscription price.</p> <p>And almost every month now, someone on GitHub releases a free, open source version that does a big part of the same job.</p> <p>That is the real story of 2027 so far. Not one magic tool. A pattern. Paid",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "What November's crawler data says about publishing llms.txt",
-      "link": "https://dev.to/leahwilliams/what-novembers-crawler-data-says-about-publishing-llmstxt-23ne",
-      "pubDate": "2027-01-01T19:50:38.000Z",
-      "description": "<p>I'll begin with access: an AI agent must fetch a page before discovery files become relevant. Online Web Directory's November 2026 report measured both across 92,905 sites.</p> <p>I work at Online Web Directory, which publishes that <a href=\"https://onlinewebdirectory.net/reports/ai-agent-access/",
+      "title": "Why Naive Pitch Detection Fails on Real Acoustic Pianos (And the 5 DSP Fixes We Shipped Offline)",
+      "link": "https://dev.to/yuejie/why-naive-pitch-detection-fails-on-real-acoustic-pianos-and-the-5-dsp-fixes-we-shipped-offline-5e6b",
+      "pubDate": "2027-01-02T06:08:16.000Z",
+      "description": "<p>If you have ever tried building a piano trainer with Web Audio's <code>AnalyserNode</code> FFT or a textbook pitch detector, you already know the nightmare: it works cleanly on pure sine waves and digital keyboards, then falls apart the second someone plays an acoustic upright piano in a living r",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "I Built a 100% Client-Side SMB Cybersecurity Readiness Calculator (CIS v8.1 / NIST CSF 2.0)",
-      "link": "https://dev.to/baselinesec/i-built-a-100-client-side-smb-cybersecurity-readiness-calculator-cis-v81-nist-csf-20-4nfc",
-      "pubDate": "2027-01-01T19:50:01.000Z",
-      "description": "<p>If you've ever managed IT or infrastructure for a startup or SMB, you know the pain: a prospect drops a 200-question enterprise security questionnaire on your desk—or leadership asks <em>\"How ready are we for ransomware or a SOC 2 audit?\"</em>—and every \"free\" online assessment tool forces you to",
+      "title": "YouTube Comments Analysis: Turn Product Review Comments into Customer Feedback with Python",
+      "link": "https://dev.to/forgedata/youtube-comments-analysis-turn-product-review-comments-into-customer-feedback-with-python-5hk0",
+      "pubDate": "2027-01-02T06:08:03.000Z",
+      "description": "<p><em>Disclosure: Forge Data built the <a href=\"https://apify.com/forge-data/youtube-comments-scraper?utm_source=devto&amp;utm_medium=article&amp;utm_campaign=youtube-product-feedback\" rel=\"noopener noreferrer\">YouTube Comments Scraper</a> used in this tutorial.</em></p> <p>Comments under a product",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Checking whether AI agents can read your Shopify store",
-      "link": "https://dev.to/jakegibbons/checking-whether-ai-agents-can-read-your-shopify-store-1c4",
-      "pubDate": "2027-01-01T19:49:38.000Z",
-      "description": "<p>Let's check what an AI assistant gets from a product page on your Shopify store. You may be viewing it while logged in, but the assistant sends an HTTP request and reads the response. A firewall or bot filter can challenge that request.</p> <p>I work at Online Web Directory. Our $49 Fix report co",
+      "title": "Fail-Closed External Lookups, D1 Caching, and Atomic Pack Refunds in Cloudflare Workers",
+      "link": "https://dev.to/sazerfenor/fail-closed-external-lookups-d1-caching-and-atomic-pack-refunds-in-cloudflare-workers-2igo",
+      "pubDate": "2027-01-02T06:07:55.000Z",
+      "description": "<p>When you build a compliance or pre-publish screening tool on top of a third-party API, the worst failure mode isn't a 500 error—it's a <strong>silent green</strong>.</p> <p>If an upstream lookup times out, hits a rate limit, or changes its JSON shape, a naive wrapper catches the error, returns <c",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Measuring visits from AI assistants with your own logs",
-      "link": "https://dev.to/maddisonwaters/measuring-visits-from-ai-assistants-with-your-own-logs-42k9",
-      "pubDate": "2027-01-01T19:48:39.000Z",
-      "description": "<p>Crawler requests and visits from people need separate counts. I'd check both in your access logs and analytics before changing your site for AI assistants, to see which visits they already send.</p> <p>I work at Online Web Directory, a directory that AI agents consult before fetching websites.</p",
+      "title": "A Firefox ad blocker that shows who's tracking you",
+      "link": "https://dev.to/gregchamplin/a-firefox-ad-blocker-that-shows-whos-tracking-you-3o16",
+      "pubDate": "2027-01-02T06:07:45.000Z",
+      "description": "<p>I'd judge an AI ad blocker partly by what it lets me inspect. AI CleanWeb is a Firefox ad blocker that also works as a Firefox tracker blocker. Its Tracker Map lets you see who tracks you on the page you're reading. Below is a way to check a news article yourself.</p> <p>I'm Greg. I work on AI Cl",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "250+ Visitors, 1 Brutally Honest CTO Audit, and 4 Fixes Shipped in One Night",
-      "link": "https://dev.to/isaacpintu/250-visitors-1-brutally-honest-cto-audit-and-4-fixes-shipped-in-one-night-285l",
-      "pubDate": "2027-01-01T19:48:28.000Z",
-      "description": "<p>Building a developer tool in public comes with an uncomfortable truth: polite compliments don't fix conversion leaks. Honest technical criticism does.</p> <p>In launch week, <strong><a href=\"https://slipway.slipway-cloud.workers.dev\" rel=\"noopener noreferrer\">Slipway</a></strong> (my MIT open-sou",
+      "title": "GStreamer in C#: Use an Element Your SDK Doesn't Wrap",
+      "link": "https://dev.to/roman_miniailovvisiofor/gstreamer-in-c-use-an-element-your-sdk-doesnt-wrap-5g68",
+      "pubDate": "2027-01-02T06:07:41.000Z",
+      "description": "<p>GStreamer is a free multimedia framework. You build a video program from small parts called elements: one reads a file, one turns the compressed video into pictures, one changes the pictures, one writes the result. Each element has connectors, called pads, and video flows from the output pad of o",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "I Built virtax-py: Test Python Programs for virtax Without a Server",
-      "link": "https://dev.to/sumedhlokhande/i-built-virtax-py-test-python-programs-for-virtax-without-a-server-569n",
-      "pubDate": "2027-01-01T19:48:19.000Z",
-      "description": "<p>By Sumedh Lokhande — SRE / Platform Engineer, Hyderabad<br> 2 January 2027</p> <p>I took part in the Boxd virtax Holiday Hackathon.<br> This is what I built, how I built it, and what I honestly could not test.</p> <p><strong>Watch the demo (2 minutes 7 seconds, my own voice):</strong><br> <a href",
+      "title": "ARTEX vs Shannon: Two Visions of Autonomous Pentesting",
+      "link": "https://dev.to/max_quimby/artex-vs-shannon-two-visions-of-autonomous-pentesting-2a8b",
+      "pubDate": "2027-01-02T06:06:04.000Z",
+      "description": "<p>Two autonomous penetration testing agents trended on GitHub the same week. <a href=\"https://github.com/BaaRai/ARTEX\" rel=\"noopener noreferrer\">ARTEX</a>, a multi-agent Go platform built by developer Autumn-27, was gaining roughly 897 stars per day. <a href=\"https://github.com/KeygraphHQ/shannon\" ",
       "source": "Dev.to Feed",
       "category": "Development"
     },
     {
-      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-      "link": "https://news.ycombinator.com/item?id=51150910",
-      "pubDate": "2027-01-01T19:22:16.000Z",
-      "description": "I run Checkout Page, a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain.On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every em",
+      "title": "Stewart Brand Has Died",
+      "link": "http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html",
+      "pubDate": "2027-01-02T05:40:22.000Z",
+      "description": "Article URL: http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html Comments URL: https://news.ycombinator.com/item?id=51156718 Points: 15 # Comments: 1",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "link": "https://news.ycombinator.com/item?id=51150413",
-      "pubDate": "2027-01-01T18:48:35.000Z",
-      "description": "I've been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.The competitive landscap",
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "pubDate": "2027-01-02T04:43:15.000Z",
+      "description": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51156396 Points: 17 # Comments: 4",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "OoOpsie: A new project from Matt Godbolt",
-      "link": "https://ooopsie.dev/#program=sum-array",
-      "pubDate": "2027-01-01T18:32:25.000Z",
-      "description": "Article URL: https://ooopsie.dev/#program=sum-array Comments URL: https://news.ycombinator.com/item?id=51150192 Points: 111 # Comments: 15",
+      "title": "How Many Units Should Be in the Metric System? Even NIST Experts Disagree",
+      "link": "https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree",
+      "pubDate": "2027-01-02T04:43:06.000Z",
+      "description": "Article URL: https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree Comments URL: https://news.ycombinator.com/item?id=51156393 Points: 7 # Comments: 5",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Ask HN: Print Magazines Worth Supporting?",
-      "link": "https://news.ycombinator.com/item?id=51149801",
-      "pubDate": "2027-01-01T18:06:48.000Z",
-      "description": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting. Comments URL: https://news.ycombinator.com/item?id=51149801 P",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "link": "https://ghost.hack.build",
+      "pubDate": "2027-01-02T04:13:42.000Z",
+      "description": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 64 # Comments: 16",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "SpaceX takes ownership of all inputs to Grok",
-      "link": "https://twitter.com/Senerman/status/2138786177440219534",
-      "pubDate": "2027-01-01T17:37:41.000Z",
-      "description": "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 90 # Comments: 20",
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "pubDate": "2027-01-02T02:42:33.000Z",
+      "description": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra..., https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 302 # Comments: 50",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/",
-      "pubDate": "2027-01-01T17:06:58.000Z",
-      "description": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 284 # Comments: 105",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "pubDate": "2027-01-02T01:59:26.000Z",
+      "description": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 214 # Comments: 118",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "A list of disposable email domains",
-      "link": "https://github.com/disposable-email-domains/disposable-email-domains",
-      "pubDate": "2027-01-01T17:06:39.000Z",
-      "description": "Article URL: https://github.com/disposable-email-domains/disposable-email-domains Comments URL: https://news.ycombinator.com/item?id=51148908 Points: 40 # Comments: 22",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "pubDate": "2027-01-02T01:14:47.000Z",
+      "description": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 151 # Comments: 72",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
-      "link": "https://www.workatastartup.com/jobs/130666",
-      "pubDate": "2027-01-01T17:00:54.000Z",
-      "description": "Article URL: https://www.workatastartup.com/jobs/130666 Comments URL: https://news.ycombinator.com/item?id=51148842 Points: 0 # Comments: 0",
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/",
+      "pubDate": "2027-01-02T00:52:42.000Z",
+      "description": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 63 # Comments: 31",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "pubDate": "2027-01-01T16:38:30.000Z",
-      "description": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 131 # Comments: 35",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "pubDate": "2027-01-01T23:40:58.000Z",
+      "description": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 60 # Comments: 28",
       "source": "Hacker News",
       "category": "Tech News"
     },
     {
-      "title": "Chongqing on Cyberpunk 35mm",
-      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-      "pubDate": "2027-01-01T16:32:13.000Z",
-      "description": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 124 # Comments: 22",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "pubDate": "2027-01-01T22:25:11.000Z",
+      "description": "Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/ Comments URL: https://news.ycombinator.com/item?id=51153027 Points: 83 # Comments: 137",
       "source": "Hacker News",
       "category": "Tech News"
+    },
+    {
+      "title": "What’s !important Newsletter #24",
+      "link": "https://css-tricks.com/newsletter/whats-important-24/",
+      "pubDate": "2026-12-22T15:29:10.000Z",
+      "description": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! What’s !important Newsletter #24 originally handwritten and published with love on CSS",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "link": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "pubDate": "2026-12-16T15:12:41.000Z",
+      "description": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "frame-sizing",
+      "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "pubDate": "2026-12-15T14:50:05.000Z",
+      "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Clarifying random() Cache",
+      "link": "https://css-tricks.com/css-random-cache/",
+      "pubDate": "2026-12-14T14:48:55.000Z",
+      "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should real",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Styling &#060;audio&gt; and &#060;video&gt; with CSS",
+      "link": "https://css-tricks.com/styling-audio-video-css/",
+      "pubDate": "2026-12-11T14:41:32.000Z",
+      "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newslett",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "::highlight()",
+      "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "pubDate": "2026-12-10T15:11:28.000Z",
+      "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "7 CSS Features I Use For Writing Concise Code",
+      "link": "https://css-tricks.com/7-css-features-for-concise-code/",
+      "pubDate": "2026-12-09T15:05:36.000Z",
+      "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. Yo",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "What’s !important Newsletter #23",
+      "link": "https://css-tricks.com/newsletter/whats-important-23/",
+      "pubDate": "2026-12-08T14:45:43.000Z",
+      "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Let’s Create random() CSS Shapes",
+      "link": "https://css-tricks.com/random-css-shapes/",
+      "pubDate": "2026-12-07T15:08:32.000Z",
+      "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes! Let’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+      "source": "CSS Tricks",
+      "category": "Frontend"
+    },
+    {
+      "title": "Strings in text-overflow: A Win for Truncated Text!",
+      "link": "https://css-tricks.com/css-text-overflow-strings/",
+      "pubDate": "2026-12-04T14:58:11.000Z",
+      "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should re",
+      "source": "CSS Tricks",
+      "category": "Frontend"
     }
   ]
 }
